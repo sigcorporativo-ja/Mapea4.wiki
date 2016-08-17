@@ -34,7 +34,7 @@ O combinación de ambos métodos, como [en este ejemplo funcional](http://jsfidd
 Los parámetros **url** y **name** especifican la url del servicio y el nombre de la capa en el mismo. Los otros parámetros indican:  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
 * **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
-* **tiled**: '_true_' si queremos dicidir la capa en tiles, '_false_' en caso contrario. 
+* **tiled**: '_true_' si queremos dividir la capa en tiles, '_false_' en caso contrario. 
 
 Los métodos de mapa _getWMS(layer)_ y _removeWMS(layer)_ permiten gestionar las capas WMS existentes.
 
