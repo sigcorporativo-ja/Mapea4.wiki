@@ -17,5 +17,7 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 &nbsp;&nbsp;`container:"map"`  
 `});`  
 
-Como no hemos especificado qué datos o capas queremos ver, por defecto Mapea muestra el **Callejero Digital de Andalucía Unificado**, consulta otras secciones de esta wiki para ver cómo cambiarlo y mostrar la información geográfica que quieras.  
-El resultado podemos verlo en el siguiente código funcional:  [Mapea4 básico](http://jsfiddle.net/sigcJunta/ey3b9hf4/)
+Como no hemos especificado qué datos o capas queremos ver, por defecto Mapea muestra el **Callejero Digital de Andalucía Unificado**, consulta otras secciones de esta wiki para ver cómo cambiarlo y mostrar la información geográfica que quieras. El resultado podemos verlo en el siguiente código funcional:  [Mapea4 básico](http://jsfiddle.net/sigcJunta/t8d0safo/)  
+
+Además de programarlo directamente, otra opción alternativa a este paso 3 sería llamar al API Rest, que generará el código javascript del visor por nosotros. Para este ejemplo básico, únicamente necesitaría conocer el _id_ del _div_ donde dibujar el mapa:  
+`<script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/api/js?container=map"></script>`
