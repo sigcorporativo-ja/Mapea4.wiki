@@ -44,3 +44,5 @@ var mapajs = M.map({
 **Otras capas**  
 
 Un mapa puede combinar wmc y capas (WMS, WFS, etc.) tanto como quiera. Al cambiar de contexto, seguirán respetándose las capas que se han añadido externamente al mismo.
+
+doc API: [M.layer.WMC](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.WMC.html)
