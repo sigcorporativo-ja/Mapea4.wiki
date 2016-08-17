@@ -1,6 +1,6 @@
 [Inicio](https://github.com/sigcorporativo-ja/Mapea4/wiki)   
 [Primeros pasos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Primeros-pasos)  
-Personalización del mapa  
+[Personalizar del mapa](https://github.com/sigcorporativo-ja/Mapea4/wiki/Personalizar-el-mapa)  
 &nbsp;> Capas   
 &nbsp;> Controles  
 &nbsp;> Opciones  
