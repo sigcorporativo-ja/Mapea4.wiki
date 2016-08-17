@@ -10,7 +10,7 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 `http://mapea4-sigc.juntadeandalucia.es/js/configuration.js`
 
 2.- Añade un elemento _div_ donde quieras que se muestre el mapa, asignándole un _id_:  
-`<div id="map" class="container"></div>`
+`<div id="map"></div>`
 
 3.- Crea el mapa mediante la siguiente instrucción javascript, especificando el _id_ del _div_ que hemos creado:  
 `mapajs = M.map({`  
