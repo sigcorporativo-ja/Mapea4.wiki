@@ -2,7 +2,7 @@
 
 El siguiente es un wmc que incluye 44 capas, y es el wmc que utiliza Mapea por defecto en caso de que no se le indiquen otras capas que mostrar: [http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml](http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml) 
 
-Para construir un mapa a partir de uno o varios wmc, basta con indicar al constructor su _url_, y un _nombre_ o alias para cada uno. El único requisito es que dichas url sean públicas:
+Para construir un mapa a partir de uno o varios wmc, basta con indicar al constructor su _url_, y un _nombre_ o alias para cada uno. **El único requisito es que dichas url sean públicas**:
 
 ``` javascript 
 mapajs = M.map({
