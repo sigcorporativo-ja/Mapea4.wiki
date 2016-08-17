@@ -17,5 +17,5 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 &nbsp;&nbsp;`container:"map"`  
 `});`  
 
-Como no hemos especificado qué datos o capas queremos ver, por defecto Mapea muestra el **Callejero Digital de Andalucía Unificado**, pero más adelante veremos cómo cambiarlo para ver las capas que queramos.  
+Como no hemos especificado qué datos o capas queremos ver, por defecto Mapea muestra el **Callejero Digital de Andalucía Unificado**, consulta otras secciones de esta wiki para ver cómo cambiarlo y mostrar la información geográfica que quieras.  
 El resultado podemos verlo en el siguiente código funcional:  [Mapea4 básico](http://jsfiddle.net/sigcJunta/ey3b9hf4/)
