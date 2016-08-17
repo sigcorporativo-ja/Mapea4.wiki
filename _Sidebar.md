@@ -2,7 +2,7 @@
 [**Primeros pasos**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Primeros-pasos)  
 [**Personalizar del mapa**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Personalizar-el-mapa)  
 &nbsp; [**> Capas**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Capas)  
-[WMS](https://github.com/sigcorporativo-ja/Mapea4/wiki/Capas), WMC, WFS, WMTS, GeoJSON, [KML](https://github.com/sigcorporativo-ja/Mapea4/wiki/KML)    
+[WMS](https://github.com/sigcorporativo-ja/Mapea4/wiki/Capas), [WMC](https://github.com/sigcorporativo-ja/Mapea4/wiki/WMC), WFS, WMTS, GeoJSON, [KML](https://github.com/sigcorporativo-ja/Mapea4/wiki/KML)    
 &nbsp;> Controles  
 &nbsp;> Opciones  
 Plugins  
