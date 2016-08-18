@@ -3,29 +3,14 @@
 Un ejmplo de GeoJSON:
 ```json
 {
-	"type": "FeatureCollection",
-	"features": [{
-		"properties": {
-			"estado": 1,
-			"vendor": {
-				"mapea": {}
-			},
-			"sede": "/Sevilla/CHGCOR003-Oficina de la zona regable del Genil",
-			"tipo": "ADSL",
-			"name": "/Sevilla/CHGCOR003-Oficina de la zona regable del Genil"
-		},
-		"type": "Feature",
-		"geometry": {
-			"type": "Point",
-			"coordinates": [-5.278075, 37.69374444444444]
-		}
-	}],
-	"crs": {
-		"properties": {
-			"name": "EPSG:4326"
-		},
-		"type": "name"
-	}
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [125.6, 10.1]
+  },
+  "properties": {
+    "name": "Dinagat Islands"
+  }
 }
 ```
 
