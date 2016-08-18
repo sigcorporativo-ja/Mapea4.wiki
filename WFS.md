@@ -15,11 +15,11 @@ var mapajs = M.map({
 2.- O añadiéndolas con el método correspondiente:
 ``` javascript
 var layer = new M.layer.WFS({
-url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
-namespace: "tematicos",
-name: "Provincias",
-legend: "Provincias",
-ids:"3,4"
+  url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
+  namespace: "tematicos",
+  name: "Provincias",
+  legend: "Provincias",
+  ids:"3,4"
 });
 
 mapajs.addWFS(layer);
