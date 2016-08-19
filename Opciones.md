@@ -1,6 +1,6 @@
 **Opciones de personalización**
 
-Mapea4 implementa por defecto una sería de propiedades que permiten personalizar el mapa a visualizar. Estas opciones son:
+Mapea4 implementa por defecto una serie de propiedades que permiten personalizar el mapa a visualizar. Estas opciones son:
 
 Parámetro | Descripción 
 --- | --- |
