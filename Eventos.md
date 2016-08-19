@@ -1,0 +1,70 @@
+Los **eventos** son disparadores que permiten al programador conocer cuándo ha ocurrido un suceso determinado, de manera que pueda actuar en consecuencia. Estos son los eventos que maneja Mapea:  
+
+**Asociados al mapa y a las capas**
+  
+Evento | Descripción | Evento | Descripción
+--- | --- | --- | --- |
+_M.evt.ADDED_LAYER_ | Se ha añadido una capa  | _M.evt.ADDED_WFS_ | Se ha añadido una capa WFS   
+_M.evt.ADDED_WMC_ | Se ha añadido un wmc | _M.evt.ADDED_WMT_ | Se ha añadido una capa WMTS  
+_M.evt.ADDED_KML_ | Se ha añadido una capa KML | _M.evt.LOAD_ | Se han cargado los features de la capa  
+_M.evt.ADDED_WMS_ | Se ha añadido una capa WMS | _M.evt.COMPLETED_ | Se ha completado el elemento  
+
+Ejemplo  
+``` javascript
+mapajs.on(M.evt.ADDED_LAYER, function() {
+  console.log('Evento M.evt.ADDED_LAYER: se ha añadido una capa al mapa');
+});
+
+mapajs.on(M.evt.ADDED_WFS, function() {
+  console.log('Evento M.evt.ADDED_WFS: se ha añadido una capa WFS');
+});
+
+wfslayer.getImpl().on(M.evt.LOAD, function() {
+  console.log("Evento M.evt.LOAD: se ha cargado la capa WFS en el mapa");
+});
+```
+[Ver ejemplo en JSFiddle](http://jsfiddle.net/sigcJunta/epmnnyoo/)
+  
+**Asociados a los paneles**
+
+Evento | Descripción
+--- | --- | ---  
+M.evt.ADDED_TO_MAP | El panel se ha añadido al mapa
+M.evt.SHOW | El panel se ha abierto 
+M.evt.HIDE | El panel se ha ocultado
+
+**Asociados a los controles**  
+
+Evento | Descripción
+--- | --- | ---
+M.evt.ADDED_TO_PANEL  | El control se ha añadido al panel
+M.evt.ACTIVATED | El control se ha activado 
+M.evt.DEACTIVATED | El control se ha desactivado
+
+Ejemplo
+``` javascript
+newControl.on(M.evt.ACTIVATED,function(){console.log('Control Activado');});
+```
+[Ver ejemplo en JSFiddle](http://jsfiddle.net/sigcJunta/hxj87wdd/)
+
+**Asociados a la interacción con features**  
+
+Evento | Descripción
+--- | --- | ---
+M.evt.SELECT_FEATURES | Se ha seleccionado un feature
+M.evt.UNSELECT_FEATURES | Un feature ha perdido la selección
+
+Ejemplo
+``` javascript
+var capaKML = new M.layer.KML(
+"KML*Arboleda*http://mapea4-sigc.juntadeandalucia.es/files/kml/*arbda_sing_se.kml*true");
+ 
+capaKML.getImpl().on(M.evt.SELECT_FEATURES, function() { 
+alert("Se ha seleccionado un feature"); });
+```
+
+**Otros**  
+
+Evento | Descripción
+--- | --- | ---
+M.evt.DESTROY | Se ha lanzado el método Destroy del elemento
