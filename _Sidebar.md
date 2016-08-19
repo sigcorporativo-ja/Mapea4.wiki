@@ -7,5 +7,5 @@
 &nbsp;> Opciones  
 Plugins  
 Proxys  
-[Eventos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Eventos),  
+[**Eventos**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Eventos),  
 Estilos, gestión de paneles
