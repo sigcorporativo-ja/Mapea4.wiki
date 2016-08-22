@@ -67,4 +67,4 @@ mapajs.removeLabel();
 var label = mapajs.getLabel();
 ```
 
-Se puede ver un ejemplo funcional en [jsFiddle](https://jsfiddle.net/sigcJunta/s5Ls1dj5/)
+Se puede ver un ejemplo funcional en [jsFiddle](http://jsfiddle.net/sigcJunta/s5Ls1dj5/)
