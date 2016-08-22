@@ -13,14 +13,18 @@ _M.evt.ADDED_WMS_ | Se ha añadido una capa WMS | _M.evt.COMPLETED_ | Se ha comp
 
 Ejemplo  
 ``` javascript
+// Declaramos directamente las acciones que realizar en el evento
 mapajs.on(M.evt.ADDED_LAYER, function() {
   console.log('Evento M.evt.ADDED_LAYER: se ha añadido una capa al mapa');
 });
 
-mapajs.on(M.evt.ADDED_WFS, function() {
-  console.log('Evento M.evt.ADDED_WFS: se ha añadido una capa WFS');
-});
+// O mediante una funcion definida
+function mostrarMensajeEvento() {
+    M.dialog.info('el evento ha ocurrido');
+}
+mapajs.on(M.evt.ADDED_WFS, mostrarMensajeEvento);
 
+// El evento de carga de WFS es util cuando queremos procesar los features
 wfslayer.getImpl().on(M.evt.LOAD, function() {
   console.log("Evento M.evt.LOAD: se ha cargado la capa WFS en el mapa");
 });
