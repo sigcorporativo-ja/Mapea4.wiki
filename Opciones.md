@@ -48,6 +48,7 @@ mapajs.setCenter({x:211000,
 
 ```
 > <img src="http://www.juntadeandalucia.es/servicios/madeja/sites/all/themes/madeja/images/main-message-img.png" width="8" height="12"><a> El parámetro _draw_ indica si queremos añadir una chincheta en el punto central establecido</a>
+
 ```javascript
 var center mapajs.getCenter();
 
