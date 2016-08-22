@@ -18,7 +18,7 @@ Estos son los controles básicos que incluye Mapea:
 - **Panzoombar**: Añade una barra de desplazamiento para acercarse/alejarse del mapa.
 - **LayerSwitcher**: Incluye un árbol de contenidos (TOC) replegable al mapa. En ese árbol se mostrarán las capas según el nombre público que se les haya dado en su construcción. Para las capas WMS, mostrará además la leyenda que la operación _GetLegendGraphic_. 
  
-> <img src="http://www.juntadeandalucia.es/servicios/madeja/sites/all/themes/madeja/images/main-message-img.png" width="8" height="12"><a> En los WMC, la presencia o no de una capa en el TOC viene establecida por el tag _**displayInLayerSwitcher**_, así como su leyenda por _**LegendURL**_.</a>
+> <img src="http://www.juntadeandalucia.es/servicios/madeja/sites/all/themes/madeja/images/main-message-img.png" width="8" height="12"><a> En los [WMC](https://github.com/sigcorporativo-ja/Mapea4/wiki/WMC), la presencia o no de una capa en el TOC viene establecida por el tag _**displayInLayerSwitcher**_, así como su leyenda por _**LegendURL**_.</a>
 
 - **OverviewMap**: añade un mapa de ubicación, donde se representa la capa base a una escala menor.  
 - **Scale**, **ScaleLine**: añade escalas numérica y gráfica respectivamente.    
