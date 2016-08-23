@@ -6,6 +6,6 @@
 &nbsp;[**> Controles**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles)  
 &nbsp;[**> Opciones**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones)    
 [**Plugins**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Plugins)  
-Proxys  
+[**Proxys**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Proxys)    
 [**Eventos**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Eventos),  
 Estilos, gestión de paneles
