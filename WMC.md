@@ -11,7 +11,7 @@ mapajs = M.map({
   wmcfiles: ['http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*Mapa']
 });
 ```  
-> <img src="http://www.juntadeandalucia.es/servicios/madeja/sites/all/themes/madeja/images/main-message-img.png" width="8" height="12"><a> Este ejemplo tiene el control de **leyenda**! permite activar/desactivar las capas, y muestra la imagen de la leyenda que cada una tenga asociada. Consulta la sección de **controles** para saber más. </a>
+> <img src="http://www.juntadeandalucia.es/servicios/madeja/sites/all/themes/madeja/images/main-message-img.png" width="8" height="12"><a> Este ejemplo tiene el control de **leyenda**! permite activar/desactivar las capas, y muestra la imagen de la leyenda que cada una tenga asociada. Consulta la sección de [**Controles**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles) para saber más. </a>
 
 También puede añadirse mediante el método _addWMC_:
 ``` javascript 
