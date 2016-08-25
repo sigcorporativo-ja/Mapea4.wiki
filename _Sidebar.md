@@ -8,4 +8,4 @@
 [**Plugins**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Plugins)  
 [**Proxys**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Proxys)    
 [**Eventos**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Eventos),  
-Estilos, gestión de paneles
+[**Paneles**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Paneles)
