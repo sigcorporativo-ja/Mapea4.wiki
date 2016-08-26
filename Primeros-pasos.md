@@ -31,7 +31,7 @@ Además de programarlo directamente, otra alternativa al paso 3 sería llamar al
 ```
 Y en caso de que queramos manipular el objeto mapa después de que nos sea devuelto, podemos indicar como parámetro opcional una función de **callback**:  
 ```javascript  
-<script src="http://www.juntadeandalucia.es/sandetel/publicacion/mapea/api/js?container=map&callback=mifuncion">
+<script src="http://mapea4-sigc.juntadeandalucia.es/api/js?container=map&callback=mifuncion">
 </script>
 function mifuncion(json) {
   var mapajs = json;
