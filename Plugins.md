@@ -8,3 +8,5 @@ Los plugins existentes están disponibles en la siguiente carpeta del repositori
 En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.
 
 Existen unas normas y pautas establecidas para el desarrollo de plugins, que garantizan homogeneidad en su estructura interna, y facilitan el desarrollo de nuevos componentes. Estas normas y pautas están recogidas con detalle en la  **guía de desarrollo de plugins**.
+
+doc API: [M.Plugin](http://mapea4-sigc.juntadeandalucia.es/doc/M.Plugin_.html)
