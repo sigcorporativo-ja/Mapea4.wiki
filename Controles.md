@@ -32,3 +32,6 @@ Estos son los controles básicos que incluye Mapea:
 ```javascript
 mapajs.addControls(new M.control.GetFeatureInfo('gml'));
 ``` 
+
+
+doc API: [M.Control](http://mapea4-sigc.juntadeandalucia.es/doc/M.Control.html)
