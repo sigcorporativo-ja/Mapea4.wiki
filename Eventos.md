@@ -9,7 +9,7 @@ _M.evt.ADDED_WMC_ | Se ha añadido un wmc | _M.evt.ADDED_WMT_ | Se ha añadido u
 _M.evt.ADDED_KML_ | Se ha añadido una capa KML | _M.evt.LOAD_ | Se han cargado los features de la capa  
 _M.evt.ADDED_WMS_ | Se ha añadido una capa WMS | _M.evt.COMPLETED_ | Se ha completado la definición interna del mapa. Requiere capa base.  
 
-> <img src="http://www.juntadeandalucia.es/servicios/madeja/sites/all/themes/madeja/images/main-message-img.png" width="8" height="12"><a> Para asociar un evento, se usa el método _**.on(evento,accion)**_, y para desasociarlo, se usa _**.un(evento,accion)**_</a>
+> :bulb: <a> Para asociar un evento, se usa el método _**.on(evento,accion)**_, y para desasociarlo, se usa _**.un(evento,accion)**_</a>
 
 Ejemplo  
 ``` javascript
