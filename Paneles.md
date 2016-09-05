@@ -12,7 +12,7 @@ mapajs.addPanels([panelExtra]);
 ```
 * **collapsible:** indica si se podrá contraer (true) o no (false).
 * **className:** clase CSS que se usará para los estilos del panel.  
-Es posible especificar varias clases de manera que se puedan extender las existentes con las personalizaciones que se deseen, por ejemplo podemos cambiar el color del botón de la siguiente manera:  
+Es posible especificar varias clases de manera que se puedan extender las existentes con las personalizaciones que se deseen, por ejemplo podemos cambiar el color del botón  y del fondo de la siguiente manera:  
 
     ```javascript
     "className": 'm-tools m-tools-extra'
@@ -20,6 +20,7 @@ Es posible especificar varias clases de manera que se puedan extender las existe
     ```css
     .m-tools-extra > button.m-panel-btn {
       color: #f00819 !important;
+      background-color: #ffffff !important;
     }
     ```
 * **collapsedButtonClass:** clase CSS que definirá el icono del panel contraído. No es obligatorio y si no se indica, por defecto mostrará una flecha en la dirección de despligue.
