@@ -14,7 +14,7 @@ Un ejmplo de GeoJSON:
 }
 ```
 Dependiendo la fuente del GeoJSON, para añadirlo a Mapea:
-> <img src="http://www.juntadeandalucia.es/servicios/madeja/sites/all/themes/madeja/images/main-message-img.png" width="8" height="12"><a> En el caso de las capas de tipo GeoJSON, se diferencia si el mismo es servido (_url_) o si por el contrario lo tenemos en local (_source_). </a>
+> :bulb: <a> En el caso de las capas de tipo GeoJSON, se diferencia si el mismo es servido (_url_) o si por el contrario lo tenemos en local (_source_). </a>
 
 1.- GeoJSON local:  
 ``` javascript
