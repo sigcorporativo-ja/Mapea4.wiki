@@ -33,6 +33,6 @@ Donde:
 
 [Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/7uabpz1z/)  
 
-> <img src="http://www.juntadeandalucia.es/servicios/madeja/sites/all/themes/madeja/images/main-message-img.png" width="8" height="12"><a> Una capa WFS puede ser editada si el servidor tiene habilitadas las operaciones transaccionales sobre la misma. Consulta el plugin de **edición WFST** de Mapea para saber más. </a>
+> :bulb: <a> Una capa WFS puede ser editada si el servidor tiene habilitadas las operaciones transaccionales sobre la misma. Consulta el plugin de **edición WFST** de Mapea para saber más. </a>
 
 Doc API: [M.Layer.WFS](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.WFS.html)
