@@ -19,6 +19,7 @@ var layer = new M.layer.WFS({
   namespace: "tematicos",
   name: "Provincias",
   legend: "Provincias",
+  geometry: 'MPOLYGON',
   ids:"3,4"
 });
 
@@ -29,6 +30,7 @@ Donde:
 * **namespace**: workspace asociado a la capa.   
 * **name**: nombre de la capa en el servidor.  
 * **legend**: indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.  
+* **geometry**: Tipo de geometría: POINT, MPOINT, LINE, MLINE, POLYGON o MPOLYGON.
 * **ids**: _Opcional_ - identificadores por los que queremos filtrar los features.  
 
 [Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/7uabpz1z/)  
