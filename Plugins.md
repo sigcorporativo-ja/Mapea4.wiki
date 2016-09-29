@@ -2,8 +2,19 @@ Los **plugins** ofrecen funcionalidades específicas que, a diferencia de los [c
 
 Por esa razón, cada plugin tiene sus propios ficheros de recursos, que deben importarse junto a los del core de Mapea, tal como se indica en la sección de [primeros pasos de esta wiki](https://github.com/sigcorporativo-ja/Mapea4/wiki/Primeros-pasos).
 
-Los plugins existentes están disponibles en la siguiente carpeta del repositorio:  
-[https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins)  
+El [catálogo de plugins](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins) actual es:
+
+Plugin | Descripción
+---|---
+[autocomplete](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/autocomplete) | Autocompletado en base a un servicio REST
+[geosearch](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/geosearch) | Buscador de elementos espaciales a través de un servicio de Geobúsquedas
+[geosearchbylocation](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/geosearchbylocation) | Buscador de elementos espaciales a través de un servicio de Geobúsquedas basado en la ubicación del usuario
+[measurebar](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/measurebar) | Herramienta de medición de áreas y distancias  
+[printer](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/printer) | Impresión en alta resolución del mapa
+[searchstreet](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/searchstreet) | Buscador de vías y portales  
+[searchstreetgeosearch](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/searchstreetgeosearch) | Integra el plugin de geosearch y el de searchstreet, permitiendo realizar búsquedas naturales  
+[streetview](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/streetview) | Permite visualizar la posición mediante el servicio StreetView de Google
+[wfstcontrols](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/wfstcontrols) | Herramientas de edición WFST
 
 En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.
 
