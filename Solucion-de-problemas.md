@@ -9,7 +9,7 @@ Presentamos a continuación una lista con algunos de estos problemas que puede e
    <script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/vendor/browser-polyfill.js"></script>
   ```
 
-- Problema: al usar mapea junto con JQuery Mobile, se cambian los estilos de algunos controles.
+- Problema: al usar mapea junto con JQuery Mobile, se cambian los estilos de algunos controles.  
   Solución: modificar la plantilla html del control y añadirle la etiqueta _data-role="none"_, quedando así:
 ```html
    <select class="m-wmcselector-select" data-role="none">
