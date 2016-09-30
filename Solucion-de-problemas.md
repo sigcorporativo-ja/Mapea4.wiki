@@ -3,7 +3,7 @@ Cuando se presenta un problema o la aplicación no funciona como debiera, lo pri
 Presentamos a continuación una lista con algunos de estos problemas que puede encontrar el desarrollador, junto a las posibles soluciones:
 
 - Problema: El mapa se queda en blanco. La consola de error muestra el mensaje '_Promise is not defined_ '.  
-  Causa: El navegador  [no es compatible](https://kangax.github.io/compat-table/es6/) con la versión de javascript [ES2015](https://en.wikipedia.org/wiki/ECMAScript), se necesita importar la librería:  
+  Solución: El navegador  [no es compatible](https://kangax.github.io/compat-table/es6/) con la versión de javascript [ES2015](https://en.wikipedia.org/wiki/ECMAScript), se necesita importar la librería:  
 
   ```javascript
    <script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/vendor/browser-polyfill.js"></script>
