@@ -31,7 +31,8 @@ Donde:
 * **name**: nombre de la capa en el servidor.  
 * **legend**: indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.  
 * **geometry**: Tipo de geometría: POINT, MPOINT, LINE, MLINE, POLYGON o MPOLYGON.
-* **ids**: _Opcional_ - identificadores por los que queremos filtrar los features.  
+* **ids**: _Opcional_ - identificadores por los que queremos filtrar los features.
+* **cql**: _Opcional_ - Sentencia CQL para filtrar los features. El método _setCQL(cadena_cql)_ refresca la capa aplicando el nuevo predicado CQL que reciba.  
 
 [Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/7uabpz1z/)  
 
