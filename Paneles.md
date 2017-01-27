@@ -23,10 +23,6 @@ Es posible especificar varias clases de manera que se puedan extender las existe
       background-color: #ffffff;
     }
     ```  
-Se puede manipular el estilo del panel accediendo directamente a los atributos:  
- ```javascript
-    panelExtra.getTemplatePanel().style.backgroundColor = "red";
- ```
 * **collapsedButtonClass:** clase CSS que definirá el icono del panel contraído. No es obligatorio y si no se indica, por defecto mostrará una flecha en la dirección de despligue.
 * **position:** establece la posición del panel y puede tomar los siguientes valores:
 
@@ -36,7 +32,17 @@ Se puede manipular el estilo del panel accediendo directamente a los atributos:
      M.ui.position.TR | Arriba a la derecha
      M.ui.position.BR | Abajo a la derecha
      M.ui.position.BL | Abajo a la izquierda
+  
+**Gestión de paneles**  
+En cualquier momento pueden recuperarse los paneles existentes en el mapa, filtrando por el nombre si así se desea:  
+ ```javascript
+    var panel = mapajs.getPanels('miPanel')[0];
+ ```
 
+Además de en el constructor, se puede manipular el estilo del panel accediendo directamente su template:    
+ ```javascript
+    panel.getTemplatePanel().style.backgroundColor = "red";
+ ```  
 Los paneles pueden abrirse/cerrarse mediante instrucciones a través de sus métodos **_open()_** y **_collapse()_** respectivamente.
 
 [Ejemplo en jsFiddle](http://jsfiddle.net/sigcJunta/d26r3v74/)
