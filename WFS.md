@@ -36,6 +36,21 @@ Donde:
 
 [Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/7uabpz1z/)  
 
-> :bulb: <a> Una capa WFS puede ser editada si el servidor tiene habilitadas las operaciones transaccionales sobre la misma. Consulta el plugin de **edición WFST** de Mapea para saber más. </a>
+> :bulb: <a> Una capa WFS puede ser editada si el servidor tiene habilitadas las operaciones transaccionales sobre la misma. Consulta el plugin de **edición WFST** de Mapea para saber más. </a>  
+  
+**Formato de salida**  
+Mapea pide las capas WFS al servidor OGC en formato geojson usando por defecto como outputFormat '_application/json_'. Sin embargo, en función del tipo de servidor OGC que esté atendiendo las peticiones (Geoserver, Mapserver, etc.), puede que tenga asignando un nombre diferente. En ese caso, se puede establecer el nombre del outputFormat para las peticiones getFeature y describeFeature, se usan los parámetros de usuario '**getFeatureOutputFormat**' y '**describeFeatureTypeOutputFormat**':  
+
+``` javascript
+lAguasSupRediam = new M.layer.WFS({
+  url: 'http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_WFS_RN_Aguas?bbox=508887.12101065,4131323.42844933,509462.159552335,4131744.12235486',
+  legend: 'Cursos de Agua Rediam',
+  name: 'a_red_hidrografica',
+  geometry: 'MLINE'
+}, {
+  getFeatureOutputFormat: 'geojson',
+  describeFeatureTypeOutputFormat: 'geojson'
+});
+```
 
 Doc API: [M.Layer.WFS](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.WFS.html)
