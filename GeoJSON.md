@@ -1,6 +1,6 @@
 **GeoJSON**, pese a no ser un estándar OGC (está [camino de convertirse en ello](http://www.opengeospatial.org/pressroom/pressreleases/2299)), es un formato de intercambio de información geográfica muy extendido que, al igual que [WFS](https://github.com/sigcorporativo-ja/Mapea4/wiki/WFS), permite tener todos los elementos en el cliente.
 
-Un ejmplo de GeoJSON:
+Un ejemplo de GeoJSON:
 ```json
 {
   "type": "Feature",
