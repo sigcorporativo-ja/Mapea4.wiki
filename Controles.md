@@ -27,10 +27,12 @@ Estos son los controles básicos que incluye Mapea:
 > :bulb: <a> Las coordenadas no aparecen en dispositivo móviles, ya que se manejan con eventos táctiles, no con ratón.</a>  
 
 - **Location**: Añade un botón de centrado en la posición del usuario.
-- **GetFeatureInfo**: Añade la herramienta de consulta de información sobre capas WMS a través de su servicio getFeatureInfo. Por defecto, espera Html como formato de respuesta. Otros formatos soportados son '_gml_' y '_plain_':
+- **GetFeatureInfo**: Añade la herramienta de consulta de información sobre capas WMS a través de su servicio getFeatureInfo. Por defecto, espera Html como formato de respuesta. Otros formatos soportados son '_gml_' y '_plain_'. Admite también un buffer en pixeles opcional:
 
 ```javascript
-mapajs.addControls(new M.control.GetFeatureInfo('gml'));
+mapajs.addControls(new M.control.GetFeatureInfo(
+ 'gml', 
+ {buffer: 1000}));
 ``` 
 
 
