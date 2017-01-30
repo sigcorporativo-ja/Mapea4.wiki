@@ -48,7 +48,8 @@ mapajs.addLayers(new M.layer.GeoJSON({
 ```
 Donde:
 * **name**: nombre de la capa en la leyenda.   
-* **source**: el propio GeoJSON. 
+* **source**: el propio GeoJSON.  
+* **extract**: _opcional_ Activa la consulta por click en el feature.
 
 2.- GeoJSON servido:
 ``` javascript
@@ -61,7 +62,9 @@ mapajs.addLayers(layer);
 Donde:
 * **name**: nombre de la capa en la leyenda.   
 * **url**: url del fichero o servicio que genera el GeoJSON.   
+* **extract**: _opcional_ Activa la consulta por click en el feature.
 
+Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo **extract** a _false_, para que no sólo se active nuestro manejador.
 
 [Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/5f84ubdy/)  
 
