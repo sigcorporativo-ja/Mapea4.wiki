@@ -39,7 +39,7 @@ Donde:
 > :bulb: <a> Una capa WFS puede ser editada si el servidor tiene habilitadas las operaciones transaccionales sobre la misma. Consulta el plugin de **edición WFST** de Mapea para saber más. </a>  
   
 **Formato de salida**  
-Mapea pide las capas WFS al servidor OGC en formato geojson usando por defecto como outputFormat '_application/json_'. Sin embargo, en función del tipo de servidor OGC que esté atendiendo las peticiones (Geoserver, Mapserver, etc.), puede que tenga asignando un nombre diferente. En ese caso, se puede establecer el nombre del outputFormat para las peticiones getFeature y describeFeature, se usan los parámetros de usuario '**getFeatureOutputFormat**' y '**describeFeatureTypeOutputFormat**':  
+Mapea pide las capas WFS al servidor OGC en formato geojson usando por defecto como outputFormat '_application/json_'. Sin embargo, en función del tipo de servidor OGC que esté atendiendo las peticiones (Geoserver, Mapserver, etc.), puede que tenga asignando un nombre diferente. En ese caso, se puede establecer el nombre del outputFormat para las peticiones getFeature y describeFeature, se usan las opciones de usuario '**getFeatureOutputFormat**' y '**describeFeatureTypeOutputFormat**':  
 
 ``` javascript
 lAguasSupRediam = new M.layer.WFS({
@@ -52,5 +52,6 @@ lAguasSupRediam = new M.layer.WFS({
   describeFeatureTypeOutputFormat: 'geojson'
 });
 ```
+[Ejemplo outputFormat en JSFiddle](http://jsfiddle.net/sigcJunta/yomm68uk/)  
 
 Doc API: [M.Layer.WFS](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.WFS.html)
