@@ -13,3 +13,29 @@ M.dialog.info('Mensaje informativo').then(function(){
   	alert("botón de diálogo pinchado");
   });
 ```
+***
+  
+**Popups**  
+El mapa dispone de un objeto Popup que puede gestionarse de la siguiente manera:  
+```javascript  
+// Acceso
+var popup = mapajs.getPopup();
+// Eliminación
+mapajs.removePopup();
+```
+Para construirlo, necesitamos una pestaña con el contenido, y unas coordenadas para añadirlo al mapa:  
+```javascript  
+// Creamos un objeto tab 
+  var featureTabOpts = {
+    'icon': 'g-cartografia-pin',
+    'title': 'Título de la pestaña',
+    'content': 'Código html que se quiere mostrar en la pestaña'
+  };
+  // Creamos el Popup y le añadimos la pestaña
+  popup = new M.Popup();
+  popup.addTab(featureTabOpts);
+  // Finalmente se añade al mapa, especificando las Coordenadas
+  mapajs.addPopup(popup, [240829,4143088]);
+});
+```
+Un popup puede tener tantas pestañas como se desee.  
