@@ -39,3 +39,4 @@ Para construirlo, necesitamos una pestaña con el contenido, y unas coordenadas 
 });
 ```
 Un popup puede tener tantas pestañas como se desee.  
+doc API: [M.Popup](http://mapea4-sigc.juntadeandalucia.es/doc/M.Popup.html)  
