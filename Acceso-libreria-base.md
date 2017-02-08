@@ -1,0 +1,24 @@
+**Acceso a la librería base**  
+Mapea es una capa en forma de API que se coloca sobre una librería de mapas base, como pueden ser Open Layers o Leaflet, con el fin, entre otros, de independizar el uso directo de las mismas. Esto facilita por ejemplo la migración o actualización de las librerías de mapas subyacientes de una manera transparente al usuario, que si usa únicamente el api de Mapea, ve como actualizar su código a esas nuevas versiones se convierte en una tarea trivial,  beneficiándose de las mejoras que ello conlleva.  
+
+Para ello, Mapea ofrece en su API las operaciones de construcción y manipulación de mapas y orígenes de datos más comunes en los visualizadores web. Sin embargo, para que esto no suponga una limitación, el programador siempre podrá acceder a los objetos mapa y layer de la librería que use, y manipularlos directamente.  
+
+Esta práctica **no es recomendable** porque estará generando una dependencia directa de nuestro código con la librería base, pero en caso de ser necesario, puede hacerse tal como muestra el siguiente ejemplo:  
+
+```javascript  
+// Construimos un mapa de Mapea
+mapajs = M.map({
+     container:"map",
+     controls:['scale','location','layerswitcher','mouse']
+});
+
+// Accedemos al OL
+var mapaOL = mapajs.getMapImpl();
+
+// Puede hacerse lo mismo con los objetos de tipo Layer
+// En este caso, estamos usando la implementación de OL de Mapea
+var layerOL = layerMapea.getImpl().getOL3Layer();
+```
+En el desarrollo de una página web que accede y manipula directamente los objetos de la librería de mapas base, se recomienda que el código que lo hace se encuentre claramente independizado del resto, aplicando un enfoque **fachada/implementación**, de manera que sea fácil identificarlo en el caso de que se tenga que tratar. Es por ejemplo lo que se hace en los plugins de Mapea.
+
+
