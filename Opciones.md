@@ -10,6 +10,7 @@ Parámetro | Descripción
 **projection** | proyección de visualización del mapa
 **center** | punto central del mapa 
 **label** | popup con el texto indicado en una coordenada especificada o, en su defecto, en el centro (_center_) establecido del mapa
+**resolutions** | array con las resoluciones asociadas a cada nivel de zoom del mapa
 Cada uno de estos parámetros puede especificarse directamente en el constructor o bien a través de su método _setter_ correspondiente, al igual que puede obtenerse su valor actual con su método _getter_
 
 ### zoom
@@ -66,5 +67,24 @@ mapajs.removeLabel();
 ```javascript
 var label = mapajs.getLabel();
 ```
+### resolutions  
+Las resoluciones del mapa establecen las escalas a las que se visualizan las capas en cada nivel de zoom. Si fijamos manualmente las resoluciones, hay que tener en cuenta dos factores:  
+* Estaremos indirectamente estableciendo el número de niveles de zoom.
+* Si usamos capas cacheadas compatibles con resoluciones específicas, pueden no mostrarse si no casan con las que establezcamos  
 
-Se puede ver un ejemplo funcional en [jsFiddle](http://jsfiddle.net/sigcJunta/s5Ls1dj5/)
+El siguiente ejemplo establece resoluciones explícitas para el mapa:
+```javascript
+// Dos resoluciones = dos niveles de zoom
+mapajs.setResolutions([490.4640841686878, 296.4735539465016]);  
+
+// Podemos consultar las resoluciones del mapa
+console.log(mapajs.getResolutions());
+
+// También podemos definir las resoluciones en el constructor
+mapajs = M.map({
+     container: 'map',
+     resolutions: [490.4640841686878, 296.4735539465016, 179.21101876124024],
+     projection : 'EPSG:25830*m'
+});
+```  
+Se puede ver un ejemplo funcional con algunos de estos parámetros en [jsFiddle](http://jsfiddle.net/sigcJunta/s5Ls1dj5/)
