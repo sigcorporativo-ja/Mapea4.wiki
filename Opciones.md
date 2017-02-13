@@ -34,20 +34,21 @@ mapajs.setMaxExtent ([323020,4126873,374759,4152013]);
 ```javascript
 var maxExtent = mapajs.getMaxExtent();
 ```
-### projection
+### projection  
 ```javascript
 mapajs.setProjection ("EPSG:4326*d");
 ```
 ```javascript
 var projection = mapajs.getProjection();
-```
+```  
+Hay que tener en cuenta que si se cambia el sistema de referencia del mapa, las coordenadas que usemos a partir de ese momento deben ser las del nuevo sistema.  
 ### center
 ```javascript
 mapajs.setCenter({x:211000,
 		          y:4040000,
                   draw: true});
 
-```
+```  
 > :bulb: <a> El parámetro _draw_ indica si queremos añadir una chincheta en el punto central establecido</a>
 
 ```javascript
