@@ -1,4 +1,4 @@
-Mapea proporciona una serie de paneles que facilitan la distribución de herramientas y controles sobre el mapa. Para crear uno de estos paneles se proporciona el objeto del tipo _M.ui.Panel_:
+Mapea proporciona una serie de paneles que facilitan la organización de plugins y controles sobre el mapa. Para crear uno de estos paneles se proporciona el objeto del tipo _M.ui.Panel_:
 
 ```javascript
 var panelExtra = new M.ui.Panel('toolsExtra', {
@@ -43,7 +43,13 @@ Además de en el constructor, se puede manipular el estilo del panel accediendo 
  ```javascript
     panel.getTemplatePanel().style.backgroundColor = "red";
  ```  
-Los paneles pueden abrirse/cerrarse mediante instrucciones a través de sus métodos **_open()_** y **_collapse()_** respectivamente.
+Los paneles pueden abrirse/cerrarse mediante instrucciones a través de sus métodos **_open()_** y **_collapse()_** respectivamente.  
+
+Los paneles son contendores directos de [controles](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos), ya sean básicos o de plugins, y pueden obtenerse así:  
+ ```javascript
+    var controles = panel.getControls();
+ ```
+
 
 [Ejemplo en jsFiddle](http://jsfiddle.net/sigcJunta/d26r3v74/)
 
