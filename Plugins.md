@@ -1,4 +1,4 @@
-Los **plugins** ofrecen funcionalidades específicas que, a diferencia de los [controles básicos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles), suelen usarse sólo en escenarios concretos, por lo que se separan del _core_ o núcleo principal de Mapea para no penalizar con su descarga a quien no los necesite. Algunos ejemplos son el plugin de impresión, búsquedas en lenguaje natural, o edición wfst.
+Los **plugins** son organizaciones funcionales de uno o más controles que ofrecen utilidades específicas que, a diferencia de los [controles básicos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles), suelen usarse sólo en escenarios concretos, por lo que se separan del _core_ o núcleo principal de Mapea para no penalizar con su descarga a quien no los necesite. Algunos ejemplos son el plugin de impresión, búsquedas en lenguaje natural, o edición wfst.
 
 Por esa razón, cada plugin tiene sus propios ficheros de recursos, que deben importarse junto a los del core de Mapea, tal como se indica en la sección de [primeros pasos de esta wiki](https://github.com/sigcorporativo-ja/Mapea4/wiki/Primeros-pasos).
 
