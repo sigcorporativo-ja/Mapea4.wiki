@@ -18,6 +18,19 @@ Plugin | Descripción
 
 En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.
 
-Existen unas normas y pautas establecidas para el desarrollo de plugins, que garantizan homogeneidad en su estructura interna, y facilitan el desarrollo de nuevos componentes. Estas normas y pautas están recogidas con detalle en la  **guía de desarrollo de plugins**.
+Existen unas normas y pautas establecidas para el desarrollo de plugins, que garantizan homogeneidad en su estructura interna, y facilitan el desarrollo de nuevos componentes. Estas normas y pautas están recogidas con detalle en la  **guía de desarrollo de plugins**.  
+
+El mapa gestiona los plugins a través de los siguientes métodos:  
+```javascript
+// Añadir plugin al mapa
+var p = new M.plugin.NombrePlugin();
+mapajs.addPlugin(p);
+
+// Obtener plugins del mapa
+var arrayPlugins = mapajs.getPlugins();
+
+// Eliminar plugin del mapa
+mapajs.removePlugins(p);
+```
 
 doc API: [M.Plugin](http://mapea4-sigc.juntadeandalucia.es/doc/M.Plugin_.html)
