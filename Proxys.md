@@ -1,4 +1,4 @@
-La [**política del mismo origen**](https://en.wikipedia.org/wiki/Same-origin_policy) establece que, por motivos de seguridad, un script de una página web no puede acceder a contenido de dominios web diferentes de aquel en el que residen, salvo contenido de tipo imagen. Es decir, no se permite **cross domain**.
+La [**política del mismo origen**](https://en.wikipedia.org/wiki/Same-origin_policy) establece que, por motivos de seguridad, un script de una página web no puede acceder a contenido de dominios web diferentes de aquel en el que residen, salvo algunas excepciones, como contenido de tipo imagen. Es decir, no se permite **cross domain**.
 
 La lógica del visualizador está implementada en javascript, por lo que está supeditada a dicha política del mismo origen. Eso significa que peticiones _getMap_ o _getLegendGraphic_ del estándar WMS pueden realizarse sin problemas ya que están solicitando imágenes, pero no ocurre lo mismo con peticiones como _getCapabilities_, _getFeatures_, _getFeatureInfo_, o cualquiera que devuelva contenido de otro tipo (GML/XML en estos casos).
 
