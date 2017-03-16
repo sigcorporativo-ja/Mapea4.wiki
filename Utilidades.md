@@ -63,3 +63,4 @@ mapajs.getMapImpl().on('click',function(e){
   });
 });
 ```
+Ejemplo de uso: http://jsfiddle.net/sigcJunta/uh3gp5h1/
