@@ -34,16 +34,16 @@ wfslayer.getImpl().on(M.evt.LOAD, function() {
   
 **Asociados a los paneles**
 
-Evento | Descripción
---- | --- | ---  
-M.evt.ADDED_TO_MAP | El panel se ha añadido al mapa
-M.evt.SHOW | El panel se ha abierto 
-M.evt.HIDE | El panel se ha ocultado
+Evento | Descripción  
+--- | --- |
+M.evt.ADDED_TO_MAP | El panel se ha añadido al mapa  
+M.evt.SHOW | El panel se ha abierto  
+M.evt.HIDE | El panel se ha ocultado  
 
 **Asociados a los controles**  
 
 Evento | Descripción
---- | --- | ---
+--- | --- |
 M.evt.ADDED_TO_PANEL  | El control se ha añadido al panel
 M.evt.ACTIVATED | El control se ha activado 
 M.evt.DEACTIVATED | El control se ha desactivado
@@ -57,7 +57,7 @@ newControl.on(M.evt.ACTIVATED,function(){console.log('Control Activado');});
 **Asociados a la interacción con features**  
 
 Evento | Descripción
---- | --- | ---
+--- | --- |
 M.evt.SELECT_FEATURES | Se ha seleccionado un feature
 M.evt.UNSELECT_FEATURES | Un feature ha perdido la selección
 
