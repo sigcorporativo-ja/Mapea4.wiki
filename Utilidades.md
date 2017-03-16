@@ -40,3 +40,23 @@ Para construirlo, necesitamos una pestaña con el contenido, y unas coordenadas 
 ```
 Un popup puede tener tantas pestañas como se desee.  
 doc API: [M.Popup](http://mapea4-sigc.juntadeandalucia.es/doc/M.Popup.html)  
+
+**Remote**
+
+Mapea incluye un mecanismo para realizar peticiones AJAX, haciendo uso de proxy si este está configurado, evitando de esta forma tener que escribir todo el código para hacer la petición o tener que hacer uso de más librerías que facilitan esta tarea.
+
+```javascript
+//Creamos el mapa
+var mapajs = M.map({
+  container: "map",
+  wmcfiles: ["cdau"]
+});
+
+mapajs.getMapImpl().on('click',function(e){
+
+//Hacemos una peticón get con M.remote
+  M.remote.get("http://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR",{'SRS':mapajs.getProjection().code,'Coordenada_X':e.coordinate[0],'Coordenada_Y':e.coordinate[1]}).then(function(res){
+  	alert(res.text);
+  });
+});
+```
