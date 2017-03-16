@@ -73,5 +73,5 @@ alert("Se ha seleccionado un feature"); });
 **Otros**  
 
 Evento | Descripción
---- | --- | ---
+--- | --- |
 M.evt.DESTROY | Se ha lanzado el método Destroy del elemento
