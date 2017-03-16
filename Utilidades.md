@@ -55,7 +55,10 @@ var mapajs = M.map({
 mapajs.getMapImpl().on('click',function(e){
 
 //Hacemos una peticón get con M.remote
-  M.remote.get("http://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR",{'SRS':mapajs.getProjection().code,'Coordenada_X':e.coordinate[0],'Coordenada_Y':e.coordinate[1]}).then(function(res){
+  M.remote.get("http://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR",
+{'SRS':mapajs.getProjection().code,
+'Coordenada_X':e.coordinate[0],
+'Coordenada_Y':e.coordinate[1]}).then(function(res){
   	alert(res.text);
   });
 });
