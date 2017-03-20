@@ -1,4 +1,4 @@
-**Mapea** es una librería javascript que ofrece un nivel de abstracción por encima de librerías base como Open Layers o Leaflet. A ese nivel más abstracto de Mapea se le conoce como 'fachada', y al nivel correspondiente a la librería específica se le llama 'implementación'. Como norma general, para importar los recursos de Mapea, solicitaremos los siguientes ficheros:  
+**Mapea** es una librería javascript que ofrece un nivel de abstracción por encima de librerías base como Open Layers o Leaflet. A ese nivel más abstracto de Mapea se le conoce como 'fachada', y al nivel correspondiente a la librería específica se le llama 'implementación'. Para importar los recursos de Mapea, solicitaremos los siguientes ficheros:  
 ```html
 <!-- fichero estilos -->
 <link href="http://mapea4-sigc.juntadeandalucia.es/assets/css/mapea.ol.min.css" rel="stylesheet" />
@@ -7,9 +7,7 @@
 <script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/js/mapea.ol.min.js"></script>
 <script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/js/configuration.js"></script>
 ```  
-Hacerlo así garantiza que siempre estamos consumiendo la última versión de Mapea, que incluye una versión específica de la librería de mapas subyaciente.  
-
-Como cualquier otra librería javascript, Mapea evoluciona a lo largo del tiempo, añadiendo nuevas funcionalidades, eliminando bugs, etc. Como regla general, las nuevas versiones de Mapea serán siempre retro compatibles con las versiones anteriores.  
+Hacerlo así garantiza que siempre estamos consumiendo la última versión de Mapea, que incluye una versión específica de la librería de mapas subyaciente. Como regla general, las nuevas versiones de Mapea serán siempre retro compatibles con las versiones anteriores.  
 
 Pero puede que la librería de mapas usada, al evolucionar, no cumpla esta premisa. Esto tendría la siguiente implicación: una nueva versión de Mapea que incluya nueva versión de la librería de mapas subyaciente, puede presentar incompatibilidades en un sistema que la integra, si en dicha integración se hubo accedido directamente al api de mapas de la implementación.  
 
