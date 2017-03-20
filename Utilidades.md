@@ -40,7 +40,7 @@ Para construirlo, necesitamos una pestaña con el contenido, y unas coordenadas 
 ```
 Un popup puede tener tantas pestañas como se desee.  
 doc API: [M.Popup](http://mapea4-sigc.juntadeandalucia.es/doc/M.Popup.html)  
-
+***
 **Remote**
 
 Mapea incluye un mecanismo para realizar peticiones AJAX, haciendo uso de proxy si este está configurado, evitando de esta forma tener que escribir todo el código para hacer la petición o tener que hacer uso de más librerías que facilitan esta tarea.
