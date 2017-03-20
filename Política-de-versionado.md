@@ -9,7 +9,7 @@
 ```  
 Hacerlo así garantiza que **siempre estamos consumiendo la última versión de Mapea**, que incluye una versión específica de la librería de mapas subyaciente. Como regla general, las nuevas versiones de Mapea serán siempre retro compatibles con las versiones anteriores.  
 
-Pero puede que la librería de mapas usada, al evolucionar, no cumpla esta premisa. Esto tendría la siguiente implicación: una nueva versión de Mapea que incluya nueva versión de la librería de mapas subyaciente, puede presentar incompatibilidades en un sistema que la integra, **si en dicha integración se hubo accedido directamente al api de mapas de la implementación**.  
+Pero puede que la librería de mapas usada, en sus nuevas versiones, no cumpla esta premisa. Esto tendría la siguiente implicación: una nueva versión de Mapea que incluya nueva versión de la librería de mapas subyaciente, puede presentar incompatibilidades en un sistema que la integra, **si en dicha integración se hubo accedido directamente al api de mapas de la implementación**.  
 
 Para ese escenario, Mapea presenta una política de versionado que asegura que sus recursos siempre estarán disponibles a través de esta **segunda opción**: _con el número de versión incluido en el nombre_. Así, la importación de los recursos de una versión concreta de Mapea en nuestra página web podría ser por ejemplo la siguiente:  
 ```html
