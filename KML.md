@@ -31,6 +31,27 @@ Los parametros indicados corresponden a:
 
 Se puede ver un ejemplo funcional en [jsFiddle - Mapea4 KML](http://jsfiddle.net/sigcJunta/nj4kspjd/)
 
-Los métodos de mapa _getKML(layer)_ y _removeKML(layer)_ permiten gestionar las capas KML existentes.
+Los métodos de mapa _getKML(layer)_ y _removeKML(layer)_ permiten gestionar las capas KML existentes.  
+
+**Simbologia**  
+
+Algunas indicaciones respecto a la simbología de los KML:  
+* Si la capa es puntual y dispone de simbología que usa imágenes externas, en el mapa se mostrarán las imágenes con su tamaño real. Puede reducirse o ampliarse definiendo un 'scale' en su estilo asociado.  
+* Cada elemento de la capa KML se etiqueta por defecto con el valor de su atributo 'name'. Se puede modificar el estilo del etiquetado mediante un 'LabelStyle'. Para eliminarlo por completo, basta con especificar un scale 0.  
+
+```XML
+<Style id="estilo1">
+ <IconStyle>
+  <scale>0.5</scale>
+  <Icon>
+    <href>url_imagen.png</href>
+  </Icon>
+ </IconStyle>
+ <LabelStyle>
+   <scale>0</scale>
+ </LabelStyle>
+</Style>
+```
+Ejemplo de estilo que reduce a la mitad el tamaño del icono, y elimina el etiquetado.  
 
 doc API: [M.layer.KML](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.KML.html)
