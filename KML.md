@@ -2,7 +2,7 @@
 
 Las capas KML pueden ser estáticas o dinámicas
 * **estática**: fichero servido a través de un servidor de aplicaciones (p.ej. http://mapea4-sigc.juntadeandalucia.es/files/kml/museos_utf.kml)
-* **dinámica**: servicio que genera el KML al vuelo (p.ej. http://mapea-sigc.juntadeandalucia.es/sepim_server/api/datos/kml/1273/item/329) 
+* **dinámica**: servicio que genera el KML al vuelo (p.ej. http://mapea-sigc.juntadeandalucia.es/sepim_server/api/datos/kml/1193/item/341) 
 
 Hay varias formas de añadir capas KML en Mapea:
 
