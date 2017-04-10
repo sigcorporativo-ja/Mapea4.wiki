@@ -23,11 +23,12 @@ mapajs.addWMC(miWmc);
 ```  
 [Ejemplo funcional en JSFiddle](http://jsfiddle.net/9m0evedb/)
 
-Si navegamos por el mapa y nos vamos acercando, podremos ver como hay capas que aparecen/desaparecen según la escala, como es el caso de las calles y los portales, que no tienen sentido mostrar en escalas pequeñas. Esto es posible como comentábamos gracias al uso de _maxScaleDenominator_ y _minScaleDenominator_ dentro del wmc.
+**Personalización de capas**  
+En el ejemplo funcional del jsfiddle aterior, si navegamos por el mapa y nos vamos acercando, podremos ver como hay capas que aparecen/desaparecen según la escala, como es el caso de las calles y los portales, que no tienen sentido mostrar en escalas pequeñas. Esto es posible como comentábamos gracias al uso de _maxScaleDenominator_ y _minScaleDenominator_ dentro del wmc.
 
 Como se ve también en el ejemplo anterior, si en un mapa se añade más de un contexto, aparece un **selector de contextos** con el que el usuario puede seleccionar el que desea activar en cada momento.
 
-**Contextos predefinidos**
+**Contextos predefinidos en Mapea**
 
 Mapea incluye como contextos predefinidos los tres contextos creados para el Callejero Digital de Andalucía Unificado. Para usarlos, basta con indicar su nombre, no es necesario conocer las urls de los mismos:
 * CDAU : cdau 
@@ -39,6 +40,28 @@ var mapajs = M.map({
 	container:"map",
   wmcfiles:["cdau","cdau_satelite","cdau_hibrido"],
 });
+```
+**Capas definidas en el wmc y el objeto mapa**  
+Las capas WMC, al ser en realidad una agrupación de capas, tienen un comportamiento especial respecto al mapa: cuando se añade una capa WMC, se activa un proceso que genera, una a una, las capas que incluye dicho WMC, que podrán ser gestionadas individualmente.
+
+Este proceso de generación de las capas internas es **asíncrono**, lo que significa que las capas internas no estarán disponibles hasta que se lance el evento M.evt.COMPLETED del mapa.  
+
+``` javascript 
+// cdau_satelite contiene la definicion de 44 capas WMS
+mapajs = M.map({
+  container: 'map',
+  controls: ["layerswitcher"],
+  wmcfiles: ['cdau_satelite']
+});
+
+console.log(mapajs.getLayers().length);
+// 1: el wmc
+
+mapajs.on(M.evt.COMPLETED, function(evt) {
+  console.log(mapajs.getLayers().length);
+  // 45: 1 wmc + 44 wms
+});
+
 ```
 
 **Otras capas**  
