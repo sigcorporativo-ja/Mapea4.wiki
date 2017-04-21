@@ -40,6 +40,12 @@ mapajs.addControls(new M.control.GetFeatureInfo(
  'gml', 
  {buffer: 1000}));
 ``` 
+Los controles también pueden activarse o desactivarse por código:
+```javascript
+var ctrlLocation = mapajs.getControls({name:'location'})[0];
+ctrlLocation.activate(); //para activarlo
+ctrlLocation.deactivate(); //para desactivarlo
+``` 
 
 
 doc API: [M.Control](http://mapea4-sigc.juntadeandalucia.es/doc/M.Control.html)
