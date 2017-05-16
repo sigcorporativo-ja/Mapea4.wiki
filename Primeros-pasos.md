@@ -3,10 +3,10 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 1.- Importa los siguientes ficheros en tu html:
 ```html
 <!-- fichero estilos -->
-<link href="http://mapea4-sigc.juntadeandalucia.es/assets/css/mapea.ol3.min.css" rel="stylesheet" />
+<link href="http://mapea4-sigc.juntadeandalucia.es/assets/css/mapea.ol.min.css" rel="stylesheet" />
 
 <!-- ficheros javascript -->
-<script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/js/mapea.ol3.min.js"></script>
+<script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/js/mapea.ol.min.js"></script>
 <script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/js/configuration.js"></script>
 ```
 
