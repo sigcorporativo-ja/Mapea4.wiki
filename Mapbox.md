@@ -21,3 +21,5 @@ Donde:
 * **accesToken**: token de acceso mapbox.
 * **legend**:  _Opcional_ - Nombre a mostrar en el TOC.
 * **transparent**: _Opcional_ - Si es capa base o no.
+
+[Ejemplo funcional](http://jsfiddle.net/sigcJunta/bn2koduc/)
