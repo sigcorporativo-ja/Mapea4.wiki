@@ -38,4 +38,15 @@ function mifuncion(json) {
   mapajs.addControls(['scale', 'location', 'layerswitcher']);
 }
 ```
-[JSFiddle](http://jsfiddle.net/sigcJunta/hzrmo3pf/)
+[JSFiddle](http://jsfiddle.net/sigcJunta/hzrmo3pf/)  
+
+**Versionado de Mapea**  
+Existe la posibilidad de fijar una versión x.y.z específica de Mapea, añadiendo la versión al nombre del recurso. Por ejemplo, para usar la versión 4.0.3:  
+```javascript 
+<!-- fichero estilos -->
+<link href="http://mapea4-sigc.juntadeandalucia.es/assets/css/mapea-4.0.3.ol.min.css" rel="stylesheet" />
+
+<!-- ficheros javascript -->
+<script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/js/mapea-4.0.3.ol.min.js"></script>
+<script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/js/configuration.js"></script>
+```
