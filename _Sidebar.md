@@ -2,7 +2,7 @@
 [**Primeros pasos**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Primeros-pasos)  
 [**Personalizar del mapa**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Personalizar-el-mapa)  
 &nbsp; [**> Capas**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Capas)  
-[WMS](https://github.com/sigcorporativo-ja/Mapea4/wiki/WMS), [WMC](https://github.com/sigcorporativo-ja/Mapea4/wiki/WMC), [WFS](https://github.com/sigcorporativo-ja/Mapea4/wiki/WFS), [WMTS](https://github.com/sigcorporativo-ja/Mapea4/wiki/WMTS), [GeoJSON](https://github.com/sigcorporativo-ja/Mapea4/wiki/GeoJSON), [KML](https://github.com/sigcorporativo-ja/Mapea4/wiki/KML), [Mapbox](https://github.com/sigcorporativo-ja/Mapea4/wiki/Mapbox)    
+[WMS](https://github.com/sigcorporativo-ja/Mapea4/wiki/WMS), [WMC](https://github.com/sigcorporativo-ja/Mapea4/wiki/WMC), [WFS](https://github.com/sigcorporativo-ja/Mapea4/wiki/WFS), [WMTS](https://github.com/sigcorporativo-ja/Mapea4/wiki/WMTS), [GeoJSON](https://github.com/sigcorporativo-ja/Mapea4/wiki/GeoJSON), [KML](https://github.com/sigcorporativo-ja/Mapea4/wiki/KML), [Mapbox](https://github.com/sigcorporativo-ja/Mapea4/wiki/Mapbox), [OSM](https://github.com/sigcorporativo-ja/Mapea4/wiki/OSM)    
 &nbsp;[**> Controles básicos**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos)  
 &nbsp;[**> Opciones**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones)  
 &nbsp;[**> Paneles**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Paneles)    
