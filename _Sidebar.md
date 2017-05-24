@@ -11,4 +11,5 @@
 [**Eventos**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Eventos)  
 [**Utilidades**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Utilidades)  
 [**Acceso librerías base**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Acceso-libreria-base)  
+[> versionado](https://github.com/sigcorporativo-ja/Mapea4/wiki/Acceso-libreria-base#versionado)  
 [**Solución de problemas**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Solucion-de-problemas)  
