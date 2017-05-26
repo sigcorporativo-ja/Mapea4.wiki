@@ -32,7 +32,7 @@ Estos son los controles básicos que incluye Mapea:
 
 > :bulb: <a> Las coordenadas no aparecen en dispositivo móviles, ya que se manejan con eventos táctiles, no con ratón.</a>  
 
-- **Location**: Añade un botón de centrado en la posición del usuario.
+- **Location**: Añade un botón de centrado en la posición del usuario. Se le puede indicar si se desea posicionamiento continuo (_tracking_, por defecto a _true_) y alta precisión (_highAccuracy_, por defecto a false)
 - **GetFeatureInfo**: Añade la herramienta de consulta de información sobre capas WMS a través de su servicio getFeatureInfo. Por defecto, espera Html como formato de respuesta. Otros formatos soportados son '_gml_' y '_plain_'. Admite también un buffer en pixeles opcional:
 
 ```javascript
