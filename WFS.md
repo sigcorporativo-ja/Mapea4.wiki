@@ -33,6 +33,7 @@ Donde:
 * **geometry**: Tipo de geometría: POINT, MPOINT, LINE, MLINE, POLYGON o MPOLYGON.
 * **ids**: _Opcional_ - identificadores por los que queremos filtrar los features.
 * **cql**: _Opcional_ - Sentencia CQL para filtrar los features. El método _setCQL(cadena_cql)_ refresca la capa aplicando el nuevo predicado CQL que reciba.  
+* **version**: _Opcional_ - Versión del estandar a usar. Por defecto es 1.0.0.  
 
 [Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/7uabpz1z/)  
 
