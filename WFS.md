@@ -53,6 +53,29 @@ lAguasSupRediam = new M.layer.WFS({
   describeFeatureTypeOutputFormat: 'geojson'
 });
 ```
-[Ejemplo outputFormat en JSFiddle](http://jsfiddle.net/sigcJunta/yomm68uk/)  
+[Ejemplo outputFormat en JSFiddle](http://jsfiddle.net/sigcJunta/yomm68uk/)   
+
+**Parámetros vendor**  
+Algunos servidores de mapas son capaces de procesar en las peticiones OGC parámetros adicionales propios, conocidos como *vendor parameters*. En las capas WFS podemos especificar cualquier parámetro de este tipo si lo incluimos dentro de la estructura correspondiente en el segundo parámetro del constructor: 'vendor -> request OGC asociado -> parametro:valor', por ejemplo:  
+
+``` javascript
+lAguasSupRediam = new M.layer.WFS({
+  url: 'http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_WFS_RN_Aguas?bbox=508887.12101065,4131323.42844933,509462.159552335,4131744.12235486',
+  legend: 'Cursos de Agua Rediam',
+  name: 'a_red_hidrografica',
+  geometry: 'MLINE'
+ },{
+  vendor:{
+    getFeature: {
+       'parametro1': 'valor1',
+       'parametro2': 'valor2'
+    }
+ }
+});
+```  
+El ejemplo anterior crearía peticiones getFeatures que incluirían los parámetros vendor especificados:  
+``` javascript
+http://...?request=getFeature&....&parametro1=valor1&parametro2=valor2
+```  
 
 Doc API: [M.Layer.WFS](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.WFS.html)
