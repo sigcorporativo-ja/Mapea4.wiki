@@ -23,7 +23,7 @@ layer.on(M.evt.LOAD, function() {
 ```  
 Dispone de métodos para obtener/establecer su id, sus atributos y su geometría, como puede verse en este [Jsfiddle](http://jsfiddle.net/fbma/5rm0unks/)  
 
-También es posible definir un feature desde cero:  
+También es posible definir un feature desde cero mediante la [especificación GeoJSON](http://geojson.org/) correspondiente:  
 ``` javascript
 var miFeature = new M.Feature("featurePrueba002", {
                   "type": "Feature",
@@ -41,10 +41,10 @@ var miFeature = new M.Feature("featurePrueba002", {
                   },
                   "geometry_name": "geometry",
                   "properties": {
-                    "cod_ine_municipio": "41091",
-                    "cod_ine_provincia": "-",
+                    "cod_ine_municipio": "41091", 
+                    "cod_ine_provincia": "-", 
                     "area": 1234,
-                    "perimetro": 345,
+                    "perimetro": 345, 
                     "cod_ine_comunidad": "-",
                     "nombre": "feature2",
                     "nom_provincia": "Cádiz",
