@@ -1,6 +1,6 @@
 Con Mapea4 se pueden establecer **filtros en las capas vectoriales** que permiten comprobar si los elementos (features) cumplen o no con determinadas condiciones. Los filtros actualmente implementados son:
 
-### Filtros alfanuméricos
+##### Filtros alfanuméricos
 
 Filtro | Descripción | 
 --- | --- |
@@ -14,7 +14,7 @@ _M.filter.GT_ | Condición MAYOR QUE
 _M.filter.LTE_ | Condición MENOR O IGUAL QUE
 _M.filter.GTE_ | Condición MAYOR O IGUAL QUE
 
-### Filtros espaciales
+##### Filtros espaciales
 
 Filtro | Descripción | 
 --- | --- |
