@@ -6,6 +6,7 @@ El [catálogo de plugins](https://github.com/sigcorporativo-ja/Mapea4/tree/maste
 
 Plugin | Descripción
 ---|---
+[attributetable](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/attributetable) | Muestra los elementos de las capas vectoriales en una tabla
 [autocomplete](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/autocomplete) | Autocompletado en base a un servicio REST
 [geosearch](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/geosearch) | Buscador de elementos espaciales a través de un servicio de Geobúsquedas
 [geosearchbylocation](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/geosearchbylocation) | Buscador de elementos espaciales a través de un servicio de Geobúsquedas basado en la ubicación del usuario
