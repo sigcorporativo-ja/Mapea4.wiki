@@ -16,7 +16,7 @@ var bbox = capaVectorial.getFeaturesExtent();
 // O eliminarlos todos
 capaVectorial.clear();
 
-```
-Ejemplo funcional en Jsfiddle.  
-
-En las secciones de [features](https://github.com/sigcorporativo-ja/Mapea4/wiki/features) y [filtros](https://github.com/sigcorporativo-ja/Mapea4/wiki/filtros) puede obtener más información relativa a este tipo de capas.
+``` 
+En las secciones de [features](https://github.com/sigcorporativo-ja/Mapea4/wiki/features) y [filtros](https://github.com/sigcorporativo-ja/Mapea4/wiki/filtros) puede obtener más información relativa a este tipo de capas.  
+    
+doc API: [M.layer.Vector](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.Vector.html)
