@@ -26,7 +26,7 @@ function mostrarMensajeEvento() {
 mapajs.on(M.evt.ADDED_WFS, mostrarMensajeEvento);
 
 // El evento de carga de WFS es util cuando queremos procesar los features
-wfslayer.getImpl().on(M.evt.LOAD, function() {
+wfslayer.on(M.evt.LOAD, function() {
   console.log("Evento M.evt.LOAD: se ha cargado la capa WFS en el mapa");
 });
 ```
@@ -66,7 +66,7 @@ Ejemplo
 var capaKML = new M.layer.KML(
 "KML*Arboleda*http://mapea4-sigc.juntadeandalucia.es/files/kml/*arbda_sing_se.kml*true");
  
-capaKML.getImpl().on(M.evt.SELECT_FEATURES, function() { 
+capaKML.on(M.evt.SELECT_FEATURES, function() { 
 alert("Se ha seleccionado un feature"); });
 ```
 
