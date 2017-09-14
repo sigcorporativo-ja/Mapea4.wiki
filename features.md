@@ -70,5 +70,5 @@ var capaGeoJSON = new M.layer.GeoJSON({
        //capaGeoJSON.addFeatures(miFeature);
 
 ```  
-Más información en el doc API: [M.Feature](http://mapea4-sigc.juntadeandalucia.es/doc/M.Feature.html)
+doc API: [M.Feature](http://mapea4-sigc.juntadeandalucia.es/doc/M.Feature.html)
 
