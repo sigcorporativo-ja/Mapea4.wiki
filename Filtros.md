@@ -95,7 +95,7 @@ lyProvincias.setFilter(filter);
 ```
 Aquí puede verse un [ejemplo funcional](http://jsfiddle.net/sigcJunta/836zbqLp/)
 
-También se ofrece la posibilidad de transformar cualquier de estos filtro al estándar CQL, por si se quiere hacer uso de filtrado desde el servidor
+También se ofrece la posibilidad de transformar cualquier de estos filtros al estándar CQL, por si se quiere hacer uso de filtrado desde el servidor
 
 ``` javascript
 let filtroCQL = filter.toCQL(); //devuelve un string con el filtro en formato CQL
