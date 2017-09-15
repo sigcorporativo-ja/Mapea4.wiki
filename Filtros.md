@@ -34,7 +34,9 @@ let lyProvincias = new M.layer.WFS({
  });
 
 //Filtro por atributo nombre
-let filter = M.filter.OR([M.filter.EQUAL("nombre", "Sevilla"),M.filter.EQUAL("nombre", "Málaga")]);
+let filter = M.filter.OR(
+                     [M.filter.EQUAL("nombre", "Sevilla"),
+                      M.filter.EQUAL("nombre", "Málaga")]);
 lyProvincias.setFilter(filter); //lyProvincias.removeFilter(); eliminaría el filtro
 
 mapajs.addLayers(lyProvincias);
@@ -49,3 +51,45 @@ _M.filter.spatial.DISJOINT_ | Comprueba que los elementos A y B no tengan ningú
 _M.filter.spatial.WITHIN_ | Comprueba que el elemento B esté dentro de A
 _M.filter.spatial.INTERSECT_ | Comprueba si los elementos A y B tienen puntos en común
 
+``` javascript
+let mapajs = M.map({
+   container: "map",
+   wmcfile: "callejero",
+   controls: ["layerswitcher"]
+ });
+
+ var lyProvincias = new M.layer.WFS({
+   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
+   namespace: "tematicos",
+   name: "Provincias",
+   legend: "Provincias",
+   geometry: 'MPOLYGON'
+ });
+ var miFeature = new M.Feature("featurePrueba002", {
+   "type": "Feature",
+   "id": "prueba_pol_wfst.1985",
+   "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+       [
+         [263770.72265536943, 4085361.4590256726],
+         [230910.00600234355, 4031901.3328427672],
+         [288293.77947248437, 4017678.0840030923],
+         [263770.72265536943, 4085361.4590256726]
+       ]
+     ]
+   },
+   "properties": {
+     "nombre": "feature2"
+   }
+ });
+ lyProvincias.addFeatures(miFeature);
+ mapajs.addLayers(lyProvincias);
+
+//Filtro los features de la capa que intersecten con miFeature
+ let filter = M.filter.spatial.INTERSECT(miFeature);
+ lyProvincias.setFilter(filter);
+
+```
+
+Aquí puede verse un [ejemplo funcional](http://jsfiddle.net/sigcJunta/836zbqLp/)
