@@ -96,7 +96,8 @@ lyProvincias.setFilter(filter);
 También se ofrece la posibilidad de transformar cualquier de estos filtro al estándar CQL, por si se quiere hacer uso de filtrado desde el servidor
 
 ``` javascript
-filter.toCQL(); //devuelve un string con el filtro en formato CQL
+let filtroCQL = filter.toCQL(); //devuelve un string con el filtro en formato CQL
+lyProvincias.setCQL(filtroCQL);
 ```
 
 
