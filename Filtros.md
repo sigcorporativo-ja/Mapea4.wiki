@@ -37,7 +37,8 @@ let lyProvincias = new M.layer.WFS({
 let filter = M.filter.OR(
                      [M.filter.EQUAL("nombre", "Sevilla"),
                       M.filter.EQUAL("nombre", "Málaga")]);
-lyProvincias.setFilter(filter); //lyProvincias.removeFilter(); eliminaría el filtro
+lyProvincias.setFilter(filter); 
+//lyProvincias.removeFilter(); eliminar el filtro
 
 mapajs.addLayers(lyProvincias);
 ```
@@ -56,40 +57,47 @@ let mapajs = M.map({
    container: "map",
    wmcfile: "callejero",
    controls: ["layerswitcher"]
+});
+
+var lyProvincias = new M.layer.WFS({
+  url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
+  namespace: "tematicos",
+  name: "Provincias",
+  legend: "Provincias",
+  geometry: 'MPOLYGON'
  });
 
- var lyProvincias = new M.layer.WFS({
-   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
-   namespace: "tematicos",
-   name: "Provincias",
-   legend: "Provincias",
-   geometry: 'MPOLYGON'
- });
- var miFeature = new M.Feature("featurePrueba002", {
-   "type": "Feature",
-   "id": "prueba_pol_wfst.1985",
-   "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-       [
-         [263770.72265536943, 4085361.4590256726],
-         [230910.00600234355, 4031901.3328427672],
-         [288293.77947248437, 4017678.0840030923],
-         [263770.72265536943, 4085361.4590256726]
-       ]
-     ]
-   },
-   "properties": {
-     "nombre": "feature2"
-   }
- });
- lyProvincias.addFeatures(miFeature);
- mapajs.addLayers(lyProvincias);
+var miFeature = new M.Feature("featurePrueba002", {
+  "type": "Feature",
+  "id": "prueba_pol_wfst.1985",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [263770.72265536943, 4085361.4590256726],
+        [230910.00600234355, 4031901.3328427672],
+        [288293.77947248437, 4017678.0840030923],
+        [263770.72265536943, 4085361.4590256726]
+      ]
+    ]
+  },
+  "properties": {
+    "nombre": "feature2"
+  }
+});
+lyProvincias.addFeatures(miFeature);
+mapajs.addLayers(lyProvincias);
 
 //Filtro los features de la capa que intersecten con miFeature
- let filter = M.filter.spatial.INTERSECT(miFeature);
- lyProvincias.setFilter(filter);
+let filter = M.filter.spatial.INTERSECT(miFeature);
+lyProvincias.setFilter(filter);
 
 ```
+También se ofrece la posibilidad de transformar cualquier de estos filtro al estándar CQL, por si se quiere hacer uso de filtrado desde el servidor
+
+``` javascript
+filter.toCQL(); //devuelve un string con el filtro en formato CQL
+```
+
 
 Aquí puede verse un [ejemplo funcional](http://jsfiddle.net/sigcJunta/836zbqLp/)
