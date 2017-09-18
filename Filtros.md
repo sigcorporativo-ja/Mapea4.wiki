@@ -52,6 +52,8 @@ _M.filter.spatial.DISJOINT_ | Comprueba que los elementos A y B no tengan ningú
 _M.filter.spatial.WITHIN_ | Comprueba que el elemento B esté dentro de A
 _M.filter.spatial.INTERSECT_ | Comprueba si los elementos A y B tienen puntos en común
 
+> :bulb: <a> Para los filtros espaciales, se ha implementado la librería [jsts](http://bjornharrtell.github.io/jsts/). Esto permite acceder a ella y realizar multitud de operaciones espaciales adicionales.  [Ejemplo funcional](http://jsfiddle.net/sigcJunta/836zbqLp/)</a>
+
 ``` javascript
 let mapajs = M.map({
    container: "map",
