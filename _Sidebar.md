@@ -7,6 +7,7 @@
 [WFS](https://github.com/sigcorporativo-ja/Mapea4/wiki/WFS),  [GeoJSON](https://github.com/sigcorporativo-ja/Mapea4/wiki/GeoJSON), [KML](https://github.com/sigcorporativo-ja/Mapea4/wiki/KML)  
 [Features](https://github.com/sigcorporativo-ja/Mapea4/wiki/features)  
 [Filtros](https://github.com/sigcorporativo-ja/Mapea4/wiki/filtros)   
+[Simbología](https://github.com/sigcorporativo-ja/Mapea4/wiki/simbologia)  
 &nbsp;[**> Controles básicos**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos)  
 &nbsp;[**> Opciones**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones)  
 &nbsp;[**> Paneles**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Paneles)    
