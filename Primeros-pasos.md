@@ -27,7 +27,7 @@ Como no hemos especificado qué datos o capas queremos ver, por defecto Mapea mu
 
 Además de programarlo directamente, otra alternativa al paso 3 sería llamar al API Rest, que generará el código javascript del visor por nosotros. Para este ejemplo básico, únicamente necesitaría conocer el _id_ del _div_ donde dibujar el mapa:
 ```html  
-<script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/api/js?container=map"></script>
+<script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/api/js?container=map"></script>
 ```
 Y en caso de que queramos manipular el objeto mapa después de que nos sea devuelto, podemos indicar como parámetro opcional una función de **callback**:  
 ```javascript  
