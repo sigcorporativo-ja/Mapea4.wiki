@@ -3,11 +3,11 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 1.- Importa los siguientes ficheros en tu html:
 ```html
 <!-- fichero estilos -->
-<link href="http://mapea4-sigc.juntadeandalucia.es/assets/css/mapea.ol.min.css" rel="stylesheet" />
+<link href="https://mapea4-sigc.juntadeandalucia.es/assets/css/mapea.ol.min.css" rel="stylesheet" />
 
 <!-- ficheros javascript -->
-<script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/js/mapea.ol.min.js"></script>
-<script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/js/configuration.js"></script>
+<script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/js/mapea.ol.min.js"></script>
+<script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/js/configuration.js"></script>
 ```
 
 2.- Añade un elemento _div_ donde quieras que se muestre el mapa, asignándole un _id_:
@@ -31,7 +31,7 @@ Además de programarlo directamente, otra alternativa al paso 3 sería llamar al
 ```
 Y en caso de que queramos manipular el objeto mapa después de que nos sea devuelto, podemos indicar como parámetro opcional una función de **callback**:  
 ```javascript  
-<script src="http://mapea4-sigc.juntadeandalucia.es/api/js?container=map&callback=mifuncion">
+<script src="https://mapea4-sigc.juntadeandalucia.es/api/js?container=map&callback=mifuncion">
 </script>
 function mifuncion(json) {
   var mapajs = json;
