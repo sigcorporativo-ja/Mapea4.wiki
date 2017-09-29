@@ -6,7 +6,7 @@ Presentamos a continuación una lista con algunos de estos problemas que puede e
   Solución: El navegador  [no es compatible](https://kangax.github.io/compat-table/es6/) con la versión de javascript [ES2015](https://en.wikipedia.org/wiki/ECMAScript), se necesita importar la librería:  
 
   ```javascript
-   <script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/vendor/browser-polyfill.js"></script>
+   <script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/vendor/browser-polyfill.js"></script>
   ```
 
 - Problema: al usar mapea junto con JQuery Mobile, se cambian los estilos de algunos controles.  
