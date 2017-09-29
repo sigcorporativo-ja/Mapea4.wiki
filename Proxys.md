@@ -8,7 +8,7 @@ Un **proxy** es una lógica o servicio que se encarga de realizar las peticiones
 
 **Proxy JSONP**
 
-Este proxy devuelve el recurso solicitado en formato [JSONP](https://en.wikipedia.org/wiki/JSONP). Esto permite llamarlo directamente desde un script, en su atributo "_src_", **al que no afecta la política del mismo origen**. Es por eso que _este proxy no necesita estar desplegado en el mismo dominio que la aplicación web que lo llama_. Cualquier aplicación puede usar por tanto el de Mapea4:  
+Este proxy devuelve el recurso solicitado en formato [JSONP](https://en.wikipedia.org/wiki/JSONP). Esto permite ejecutarlo directamente desde un script, en su atributo "_src_", mediante la función de callback definida en el cliente, sin que afecte así la política del mismo origen. Es por eso que _este proxy no necesita estar desplegado en el mismo dominio que la aplicación web que lo llama_. Cualquier aplicación puede usar por tanto el de Mapea4:  
 
 https://mapea4-sigc.juntadeandalucia.es/mapea/api/proxy?url=http://mapea4-sigc.juntadeandalucia.es/mapea/files/wmc/contextCallejero.xml&callback=mifuncion
 
