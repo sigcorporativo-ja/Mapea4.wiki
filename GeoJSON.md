@@ -46,7 +46,7 @@ mapajs.addLayers(new M.layer.GeoJSON({
     }
 }));
 ```
-> :warning: <a> Hay que tener en cuenta de que, en el caso de no establecer el crs, se tomará el establecido por defecto en el estándar: EPSG:4326 </a>
+> :warning: <a> Hay que tener en cuenta que, en el caso de no establecer el crs, se tomará el establecido por defecto en el estándar: EPSG:4326 </a>
 
 Donde:
 * **name**: nombre de la capa en la leyenda.   
