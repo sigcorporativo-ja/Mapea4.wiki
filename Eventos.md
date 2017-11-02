@@ -8,7 +8,8 @@ _M.evt.ADDED_LAYER_ | Se ha añadido una capa  | _M.evt.ADDED_WFS_ | Se ha añad
 _M.evt.ADDED_WMC_ | Se ha añadido un wmc | _M.evt.ADDED_WMT_ | Se ha añadido una capa WMTS  
 _M.evt.ADDED_KML_ | Se ha añadido una capa KML | _M.evt.LOAD_ | Se han cargado los features de la capa  
 _M.evt.ADDED_WMS_ | Se ha añadido una capa WMS | _M.evt.COMPLETED_ | Se ha completado la definición interna del mapa. Requiere capa base.  
-_M.evt.CHANGE_ | Ha cambiado la proyección del mapa | _M.evt.CHANGE_WMC_ | Ha cambiado el wmc activo. | |  
+_M.evt.CHANGE_ | Ha cambiado la proyección del mapa | _M.evt.CHANGE_WMC_ | Ha cambiado el wmc activo. 
+_M.evt.CLICK_ | Se ha hecho click en el mapa (captura coordenadas) | |  
 
 > :bulb: <a> Para asociar un evento, se usa el método _**.on(evento,accion)**_, y para desasociarlo, se usa _**.un(evento,accion)**_</a>
 
