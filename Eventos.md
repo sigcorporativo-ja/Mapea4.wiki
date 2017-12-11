@@ -61,6 +61,8 @@ Evento | Descripción
 --- | --- |
 M.evt.SELECT_FEATURES | Se ha seleccionado un feature
 M.evt.UNSELECT_FEATURES | Un feature ha perdido la selección
+M.evt.HOVER_FEATURES | El cursor pasa por encima de un feature
+M.evt.LEAVE_FEATURES | El cursor abandona un feature
 
 Ejemplo
 ``` javascript
