@@ -3,14 +3,14 @@ Las capa vectoriales están formadas por elementos o features que poseen informa
 Dichos estilos pueden ser:
 
 1. **Básicos** - el usuario define las características de la simbología que quiera establecer, según el tipo de geometría de la capa: colores de relleno, transparencias, etiquetado, etc.   
-* Simbología para puntos.
-* Simbología para líneas.
-* Simbología para polígonos.
+* [Simbología para puntos](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Point).
+* [Simbología para líneas](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Line).
+* [Simbología para polígonos](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Polygon).
 
 2. **Temáticos** -  el usuario establece unos parámetros de configuración en base a los cuales Mapea genera la simbología automáticamente:  
 * Símbolos proporcionales.
 * Simbología por categorización.
-* Símbología por coropletas.
+* [Símbología por coropletas](https://github.com/sigcorporativo-ja/Mapea4/wiki/Coropletas).
 * Simbología estadística.
 * Clusters.
 
