@@ -2,7 +2,7 @@ Un capa categorizada es una capa cuya simbología se establece asociando un esti
 
 Por tanto, para definir ese tipo de simbología, es necesario especificar al menos los siguientes parámetros:
  * Atributo del feature por el cual se va a realizar la categorización.
- * Estilos para la representación de los diferentes valores del atributo.
+ * Relación de Valores/Estilos para la representación de los diferentes valores del atributo.
 
 Así, para categorizar por ejemplo una capa poligonal de municipios de Andalucía, de modo que a cada elemento se le diera un color en función de la provincia a la que pertenece:
 
