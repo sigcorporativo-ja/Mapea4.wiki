@@ -9,7 +9,7 @@ Dichos estilos pueden ser:
 
 2. **Temáticos** -  el usuario establece unos parámetros de configuración en base a los cuales Mapea genera la simbología automáticamente:  
 * Símbolos proporcionales.
-* Simbología por categorización.
+* [Simbología por categorías](https://github.com/sigcorporativo-ja/Mapea4/wiki/Categor%C3%ADas).
 * [Símbología por coropletas](https://github.com/sigcorporativo-ja/Mapea4/wiki/Coropletas).
 * Simbología estadística.
 * Clusters.
