@@ -4,7 +4,7 @@ Por tanto, para definir ese tipo de simbología, es necesario especificar al men
  * Atributo del feature por el cual se va a realizar la categorización.
  * Relación de Valores/Estilos para la representación de los diferentes valores del atributo.
 
-Así, para categorizar por ejemplo una capa poligonal de municipios de Andalucía, de modo que a cada elemento se le diera un color en función de la provincia a la que pertenece:
+Así, para categorizar por ejemplo una capa poligonal de municipios de Andalucía, de modo que a cada elemento se le diera un color en función de la provincia a la que pertenece, que viene indicado en uno de sus atributos:
 
 ```javascript
 // Definimos los estilos de cada categoría. Como queremos diferenciar entre
