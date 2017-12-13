@@ -85,7 +85,12 @@ capaPuntual.setStyle(estiloPoint, true);
 ```  
 > :bulb: Los estilos temáticos siempre propagan a los features, es decir, cada uno de ellos tendrá un estilo propio resultado de la aplicación del temático.
 
-## Modificar estilos ya existentes  
+## Acceder y modificar estilos ya existentes  
+Podemos acceder al estilo de una capa o feature, y en caso de ser un estilo temático, tener acceso a través del mismo a sus propiedades, para consultarlas, modificarlas, etc.  
+```javascript
+let estiloCapa = capa.getStyle();  
+let estiloFeature = feature.getStyle();
+```  
 Como norma general, siempre aplicará el último estilo que se asigne. Por lo tanto, la opción más directa para modificar la simbología de una capa o feature es establecer una nueva.  
 
 Sin embargo, es posible también cambiar directamente el atributo que se desee, de la siguiente manera:  
