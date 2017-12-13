@@ -48,4 +48,18 @@ No es necesario especificar estilo para todos los diferentes valores que pueda a
 * Si el valor del atributo de un feature no aparece en la lista de categoryStyles, ese feature se pintará con la simbología por defecto que tenga la capa.  
 *  El valor **"other"** en la lista de categoryStyles recogerá a todos los features cuyo atributo 'attributeName' tenga un valor que no se corresponda con ningún otro de la lista.  
 
+### Acceso y modificación de las propiedades del estilo  
+Se puede acceder a las propidades de un estilo Category ya existente, y modificar aquellos aspectos de la misma que se desee:  
+```javascript
+// La capa ya tiene el estilo asignado
+let estiloCategory = capa.getStyle();
+
+// Obtenemos las categorías existentes, y el atributo de categorización
+// Podrían modificarse con los métodos 'set' equivalentes
+let categorías = estiloCategory.getCategories();
+let atributo = estiloCategory.getAttributeName();
+
+// Cambiamos únicamente el estilo asociado a la categoría de "Sevilla"
+estiloCategory.setStyleForCategory("Sevilla",amarillo);
+```
 
