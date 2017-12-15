@@ -3,6 +3,7 @@ Entre la información alfanumérica que tenga una capa, pueden existir atributos
 Para representar gráficamente esos datos mediante estadísticas asociadas a los elementos geométricos, a través del estilo M.style.Chart, podemos configurar los siguientes parámetros:  
 
 **Constructor**  
+Con el constructor de la gráfica, estableceremos los parámetros globales de la misma
 
 Parámetro | Descripción 
 --- | --- |
@@ -16,6 +17,16 @@ Parámetro | Descripción
 **scheme** | {string\|Array<string>\|M.style.chart.schemes} - conjunto de colores que se usa para representar el gráfico. Implementados: classic, dark, pale, pastel, neon, custom. Si el numero de variables es menor que el numero de colores, se cogen los n primeros colores. En caso contrario se repiten colores volviendo a empezar por el primero hasta el último.  
 **rotateWithView** | {bool} - Determina si el gráfico rota con el mapa
 **variables** | {object\|M.style.chart.Variable\|string\|Array<string>\|Array<M.style.chart.Variable> } - Son las variables que representará la grafica.  
+
+**M.style.chart.Variable**  
+Con este constructor, definiremos las caraterísticas de las variables a representar, que serán pasadas al constructor anterior a través de su parámetro '_variables_'.  
+
+Parámetro | Descripción 
+--- | --- |
+**attribute** | {string} - nombre del atributo que representa la variable, **debe ser numérico**
+**legend** | {string} - descripción de la variable que aparecerá en la leyenda del mapa, si hay control TOC  
+**fill** | {string} - color para representar la variable
+**label** | {object} - Etiqueta para la variable, para gráficas que no sean de tipo barras. Compuesta por: <br> **text** {string}: etiqueta - puede ser texto, atributo, o funcion especial(*) <br>**radiusIncrement**: Separación del texto respecto al borde <br> **stroke** {object}: borde asociado al label, con 'color' y 'width' <br>**fill** {number}: Color de relleno representar alo label <br>**font** {string}: Fuente para representar el label ('Comic Sans MS',...) <br>**scale** {number}: Escala para el label
 
 > :bulb: Solo pueden etiquetarse las estadísticas en capas con geometrías no multiparte.
 
