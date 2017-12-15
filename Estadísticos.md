@@ -26,12 +26,22 @@ Parámetro | Descripción
 **attribute** | {string} - nombre del atributo que representa la variable, **debe ser numérico**
 **legend** | {string} - descripción de la variable que aparecerá en la leyenda del mapa, si hay control TOC  
 **fill** | {string} - color para representar la variable
-**label** | {object} - Etiqueta para la variable, para gráficas que no sean de tipo barras. Compuesta por: <br> **text** {string}: etiqueta - puede ser texto, atributo, o funcion especial(*) <br>**radiusIncrement**: Separación del texto respecto al borde <br> **stroke** {object}: borde asociado al label, con 'color' y 'width' <br>**fill** {number}: Color de relleno representar alo label <br>**font** {string}: Fuente para representar el label ('Comic Sans MS',...) <br>**scale** {number}: Escala para el label
+**label** | {object} - Etiqueta para la variable, para gráficas que no sean de tipo barras. Compuesta por: <br> **text** {string}: etiqueta - puede ser texto, atributo, o funcion especial (*) <br>**radiusIncrement**: Separación del texto respecto al borde <br> **stroke** {object}: borde asociado al label, con 'color' y 'width' <br>**fill** {string}: Color de relleno representar alo label <br>**font** {string}: Fuente para representar el label ('Comic Sans MS',...) <br>**scale** {number}: Escala para el label
 
 > :bulb: Solo pueden etiquetarse las estadísticas en capas con geometrías no multiparte.
 
+(*) La función especial que puede recibir el parámetro 'label.text' de la etiqueta, recibe los siguientes tres parámetros, con el objetivo de dar al programador toda la información que pueda necesitar para hacer los cálculos necesarios que generen una etiqueta, en caso de que no quiera etiquetar simplemente el valor:    
+```javascript
+// value - el valor del atributo. Similar a {{attributo}}
+// values - los valores que recibe la gráfica
+// feature - el feature representado
+text {string}: function(value, values, feature) {
+       // Se calcula el porcentaje de este valor respecto a los demas de la grafica
+       return Math.round(value / values.reduce((tot, curr) => tot + curr) * 100) + '%'
+      }
+```
 
-Por ejemplo, supongamos que tenemos una capa de provincias con información sobre el número de habitantes clasificada por rangos de edad, cada rango es un atributo de la capa. En ese caso:  
+Por ejemplo, supongamos que tenemos una capa de provincias con información sobre el número de habitantes clasificada por rangos de edad, donde cada rango es un atributo de la capa. En ese caso:  
 ```javascript
 // Definimos une stilo estadistico de tipo tarta
 let stylechart = new M.style.Chart({
@@ -39,11 +49,11 @@ let stylechart = new M.style.Chart({
   type: 'pie',
   radius: 25,
   stroke: {color: 'black',width: 1},
-  scheme: M.style.chart.schemes.Custom,
+  scheme: M.style.chart.schemes.Custom, // usaremos nuestros propios colores
   
   // Variables que queremos representar 
   variables: [{
-    attribute: '0_15_es',
+    attribute: '0_15_es', // poblacion entre 0 y 15 años
     legend: '0-15 años',
     fill: '#F2F2F2',
     label: {
@@ -51,10 +61,10 @@ let stylechart = new M.style.Chart({
       radiusIncrement: 10,
       fill: 'black',
       text: '{{0_15_es}}',
-      font: 'Comic Sans MS',
+      font: 'Comic Sans MS'
     }
   }, {
-    attribute: '16_45_es',
+    attribute: '16_45_es', // poblacion entre 16 y 45 años
     legend: '16-45 años',
     fill: 'blue',
     label: {
@@ -62,51 +72,33 @@ let stylechart = new M.style.Chart({
         return value.toString();
       },
       radiusIncrement: 10,
-      stroke: {
-        color: '#fff',
-        width: 2
-      },
+      stroke: {color: '#fff',width: 2},
       fill: 'blue',
-      font: 'Comic Sans MS',
-      //scale: 1.25
+      font: 'Comic Sans MS'
     }
   }, {
-    attribute: '45_65_es',
+    attribute: '45_65_es', // poblacion entre 45 y 65 años
     legend: '45-65 años',
     fill: 'pink',
     label: {
-      text: function(value, values, feature) {
-        // return new String(value).toString();
-        return value.toString();
-      },
-      //radiusIncrement: 10,
-      stroke: {
-        color: '#fff',
-        width: 2
-      },
+      text: '{{45_65_es}}',
+      stroke: {color: '#fff',width: 2},
       fill: 'red',
       font: 'Comic Sans MS',
-      //scale: 1.25
     }
   }, {
-    attribute: '65_es',
+    attribute: '65_es', // poblacion mayor de 65 años
     legend: '65 años o más',
     fill: 'orange',
     label: {
-      text: function(value, values, feature) {
-        return value.toString();
-      },
-      radiusIncrement: 10,
-      stroke: {
-        color: '#fff',
-        width: 2
-      },
+      text: {{65_es}},
+      stroke: {color: '#fff',width: 2},
       fill: '#886A08',
-      font: 'Comic Sans MS',
-      //scale: 1.25
+      font: 'Comic Sans MS'
     }
   }]
 });
 
 layer.setStyle(stylechart);
-```
+```  
+Podemos ver este ejemplo funcionando en [este enlace]().
