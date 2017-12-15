@@ -91,7 +91,7 @@ let stylechart = new M.style.Chart({
     legend: '65 años o más',
     fill: 'orange',
     label: {
-      text: {{65_es}},
+      text: '{{65_es}}',
       stroke: {color: '#fff',width: 2},
       fill: '#886A08',
       font: 'Comic Sans MS'
