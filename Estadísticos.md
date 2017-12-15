@@ -14,9 +14,10 @@ Parámetro | Descripción
 **offsetY** | {number} - desplazamiento en el eje Y  
 **stroke** | {object} - borde del gráfico, con color y width.
 **fill3DColor** | {string} - color de relleno del cilindro en tartas 3D
-**scheme** | {string\|Array<string>\|M.style.chart.schemes} - conjunto de colores que se usa para representar el gráfico. Implementados: classic, dark, pale, pastel, neon, custom. Si el numero de variables es menor que el numero de colores, se cogen los n primeros colores. En caso contrario se repiten colores volviendo a empezar por el primero hasta el último.  
+**scheme** | {string\|Array\<string\>\|M.style.chart.schemes} - conjunto de colores que se usa para representar el gráfico. Implementados: classic, dark, pale, pastel, neon, custom. Si el numero de variables es menor que el numero de colores, se cogen los n primeros colores. En caso contrario se repiten colores volviendo a empezar por el primero hasta el último.  
+**label** | {object} - Etiqueta opcional para la gráfica en sí, compuesta por:<br> **text** {string}: etiqueta <br>**color**: Color de relleno <br> **stroke** {object}: borde asociado al label, con 'color' y 'width' <br>**font** {string}: Fuente para representar el label ('Comic Sans MS',...) <br>**scale** {number}: Escala para el tamaño<br>**offset** {Array\<number\>}: Desplazamiento respecto a la gráfica
 **rotateWithView** | {bool} - Determina si el gráfico rota con el mapa
-**variables** | {object\|M.style.chart.Variable\|string\|Array<string>\|Array<M.style.chart.Variable> } - Son las variables que representará la grafica.  
+**variables** | {object\|M.style.chart.Variable\|string\|Array\<string\>\|Array\<M.style.chart.Variable\> } - Son las variables que representará la grafica.  
 
 **M.style.chart.Variable**  
 Con este constructor, definiremos las caraterísticas de las variables a representar, que serán pasadas al constructor anterior a través de su parámetro '_variables_'.  
