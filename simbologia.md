@@ -102,4 +102,25 @@ capaPuntual.getStyle().set("fill.color","blue");
 ```  
 Es importante tener en cuenta que, **si hemos asignado un estilo a una capa sin propagación a los features, estos no tienen estilo propio**, por lo que el ejemplo anterior funcionaría a nivel de capa, pero no a nivel de feature.
 
-> :bulb: Cuidado con las **referencias**. Si asignamos un mismo objeto estilo a una capa y a uno de sus features, y se cambia posteriormente un atributo del estilo en el feature, cambiará en toda la capa, ya que ambos comparten el mismo estilo. Podemos clonar estilos a través de su método _.clone()_.
+> :bulb: Cuidado con las **referencias**. Si asignamos un mismo objeto estilo a una capa y a uno de sus features, y se cambia posteriormente un atributo del estilo en el feature, cambiará en toda la capa, ya que ambos comparten el mismo estilo. Podemos clonar estilos a través de su método _.clone()_.  
+
+## Otros métodos de interés  
+Todo estilo tiene **la capacidad de generar su leyenda automáticamente** en formato base64 a través de la función **_toImage_**. Si el estilo es autocontenido, obtendremos directamente la imagen, pero si el estilo incluye iconos o imágenes externas (por ejemplo urls), obtendremos el _Promise_ correspondiente, que al finalizar podrá devolver la imagen. Esto es útil para incrustar la leyenda en un elemento img de html, en nuestra página, etc:  
+
+```javascript
+capa.on(M.evt.LOAD, function(){
+  // Obtenemos la leyenda
+  let estilo = capa.getStyle();
+  let leyenda =  estilo.toImage();
+  
+  // La leyenda puede ser un Promise
+ if(leyenda instanceof Promise){
+      leyenda.then(function(response){
+         console.log('Promise finalizado',response);
+      });
+ } else {
+      console.log('Tenemos la imagen directamente',leyenda);
+ }
+});
+```  
+
