@@ -101,4 +101,6 @@ let stylechart = new M.style.Chart({
 
 layer.setStyle(stylechart);
 ```  
-Podemos ver este ejemplo funcionando en [este enlace](http://jsfiddle.net/sigcJunta/v3cb4pjt/).
+Podemos ver este ejemplo funcionando en [este enlace](http://jsfiddle.net/sigcJunta/v3cb4pjt/). Las variables que se hayan añadido a la gráfica aparecerán en la leyenda con la descripción asociada, en caso de que el mapa contenga el control layerswitcher.  
+
+![estadisticas](https://raw.githubusercontent.com/wiki/sigcorporativo-ja/Mapea4/images/estadisticos1.png)  
