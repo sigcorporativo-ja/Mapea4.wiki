@@ -11,7 +11,7 @@ Dichos estilos pueden ser:
 * Símbolos proporcionales.
 * [Simbología por categorías](https://github.com/sigcorporativo-ja/Mapea4/wiki/Categor%C3%ADas).
 * [Símbología por coropletas](https://github.com/sigcorporativo-ja/Mapea4/wiki/Coropletas).
-* Simbología estadística.
+* [Simbología estadística](https://github.com/sigcorporativo-ja/Mapea4/wiki/Estad%C3%ADsticos).
 * Clusters.
 
 Puede obtenerse más información de cada uno de estos tipos en sus secciones correspondientes de esta wiki.  
