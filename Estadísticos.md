@@ -28,7 +28,7 @@ Parámetro | Descripción
 **fill** | {string} - color para representar la variable
 **label** | {object} - Etiqueta para la variable, para gráficas que no sean de tipo barras. Compuesta por: <br> **text** {string}: etiqueta - puede ser texto, atributo, o funcion especial (*) <br>**radiusIncrement**: Separación del texto respecto al borde <br> **stroke** {object}: borde asociado al label, con 'color' y 'width' <br>**fill** {string}: Color de relleno representar alo label <br>**font** {string}: Fuente para representar el label ('Comic Sans MS',...) <br>**scale** {number}: Escala para el label
 
-> :bulb: Solo pueden etiquetarse las estadísticas en capas con geometrías no multiparte.
+> :bulb: Solo pueden etiquetarse las estadísticas en capas con geometrías **no multiparte**. En los casos de capas poligonales o lineales, la gráfica asociada a cada elemento aparecerá dibujada en el centroide del mismo.
 
 (*) La función especial que puede recibir el parámetro 'label.text' en la etiqueta, recibe los siguientes tres parámetros, con el objetivo de dar al programador toda la información que pueda necesitar para hacer los cálculos necesarios que generen una etiqueta, en caso de que no quiera etiquetar simplemente el valor:    
 ```javascript
