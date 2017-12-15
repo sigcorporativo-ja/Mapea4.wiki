@@ -101,4 +101,4 @@ let stylechart = new M.style.Chart({
 
 layer.setStyle(stylechart);
 ```  
-Podemos ver este ejemplo funcionando en [este enlace]().
+Podemos ver este ejemplo funcionando en [este enlace](http://jsfiddle.net/sigcJunta/v3cb4pjt/).
