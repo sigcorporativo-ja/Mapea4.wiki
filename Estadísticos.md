@@ -30,7 +30,7 @@ Parámetro | Descripción
 
 > :bulb: Solo pueden etiquetarse las estadísticas en capas con geometrías no multiparte.
 
-(*) La función especial que puede recibir el parámetro 'label.text' de la etiqueta, recibe los siguientes tres parámetros, con el objetivo de dar al programador toda la información que pueda necesitar para hacer los cálculos necesarios que generen una etiqueta, en caso de que no quiera etiquetar simplemente el valor:    
+(*) La función especial que puede recibir el parámetro 'label.text' en la etiqueta, recibe los siguientes tres parámetros, con el objetivo de dar al programador toda la información que pueda necesitar para hacer los cálculos necesarios que generen una etiqueta, en caso de que no quiera etiquetar simplemente el valor:    
 ```javascript
 // value - el valor del atributo. Similar a {{attributo}}
 // values - los valores que recibe la gráfica
