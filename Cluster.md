@@ -54,7 +54,7 @@ El estilo cluster, al no ser más que una forma de visualización, puede utiliza
 [ejemplo funcional](http://jsfiddle.net/sigcJunta/e8fs01gs/)
 
 ### Eventos
-A la hora de interaccionar mediante con elementos de una capa que ha sido _clusterizada_, nos encontramos con el problema de poder identificar si el elemento seleccionado es un cluster o no lo es; para ello, en Mapea se ha tipado el cluster como _M.ClusteredFeature_ pudiendo distinguir en cualquier evento si es o no un cluster:
+A la hora de interaccionar con elementos de una capa que ha sido _clusterizada_, nos encontramos con el problema de poder identificar si el elemento seleccionado es un cluster o no lo es; para ello, en Mapea se ha tipado el cluster como _M.ClusteredFeature_ pudiendo distinguir en cualquier evento si es o no un cluster:
 
 ```javascript
 campamentos.on(M.evt.SELECT_FEATURES, function(features, evt) {
