@@ -1,0 +1,65 @@
+Cuando tenemos muchos elementos en un mapa, si el zoom es demasiado alejado, no conseguiremos distinguir unos elementos de otros. Para solucionar esto, una de las técnicas más utilizadas es la generación de _clusters_ que agrupan los elementos dependiendo del nivel de zoom, desplegándose a medida que vamos acercando el mismo.
+
+En Mapea, se ha hecho una implementación completa de los _clusters_ a través del API de estilos y, siendo muy simple la generación de los _clusters_ por defecto:
+
+```javascript
+    var mapajs = M.map({
+      'container': 'map',
+      "controls": ["layerswitcher"]
+    });
+
+    var campamentos = new M.layer.WFS({
+      name: "Centros ASSDA",
+      url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/wfs",
+      namespace: "sepim",
+      name: "campamentos",
+      geometry: 'POINT',
+      extract: true
+    });
+    
+    mapajs.addLayers(campamentos);
+    campamentos.setStyle(new M.style.Cluster());
+```
+
+No obstante, también es posible su completa personalización, definiendo tanto los posibles rangos como su estilo concreto, así como parámetros generales de animación, muestra de número de elementos, etc.
+
+```javascript
+      let options = {
+       ranges: [
+                  {min: 2, max: 3, style: new M.style.Point({}),
+                  {min: 4, max: 8, style: new M.style.Point({}),
+                  ...
+       	       ],
+       animated: true,
+       hoverInteraction: true,
+       displayAmount: true,
+       selectedInteraction: true,
+       distance: 80
+     };    
+    
+    let styleCluster = M.style.Cluster(options);
+```
+Dónde:
+
+Parámetro | Descripción 
+--- | --- |
+**ranges** | array del objetos con el valor mínimo, el máximo y un _M.style.Point_
+**animated** | booleano que indica si se quiere animación o no al desplegar el cluster
+**hoverInteraction** | booleano que indica si se quiere mostrar el polígono que engloba los elementos al situarse sobre el cluster
+**displayAmount** | booleano que indica si se muestra el número de elementos que componen el cluster
+**selectedInteraction** | ?¿
+**distance** | distancia (en píxeles) de agrupación de elementos
+
+El estilo cluster, al no ser más que una forma de visualización, puede utilizarse en conjunción con otros estilos, por ejemplo con elementos categorizados, como puede verse en este 
+[ejemplo funcional](http://jsfiddle.net/sigcJunta/e8fs01gs/)
+
+### Eventos
+A la hora de interaccionar mediante con elementos de una capa que ha sido _clusterizada_, nos encontramos con el problema de poder identificar si el elemento seleccionado es un cluster o no lo es; para ello, en Mapea se ha tipado el cluster como _M.ClusteredFeature_ pudiendo distinguir en cualquier evento si es o no un cluster:
+
+```javascript
+campamentos.on(M.evt.SELECT_FEATURES, function(features, evt) {
+      if (features[0] instanceof M.ClusteredFeature) {
+        console.log('Es un cluster');
+      }
+});
+```
