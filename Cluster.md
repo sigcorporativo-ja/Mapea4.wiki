@@ -9,7 +9,7 @@ En Mapea, se ha hecho una implementación completa de los _clusters_ a través d
     });
 
     var campamentos = new M.layer.WFS({
-      name: "Centros ASSDA",
+      name: "Campamentos",
       url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/wfs",
       namespace: "sepim",
       name: "campamentos",
