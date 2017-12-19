@@ -61,6 +61,24 @@ Parámetro | Descripción
 **distanceSelectFeatures** | distancia (en píxeles) entre los elementos desplegados de un cluster
 **convexHullStyle** | estilo del polígono que engloba los elementos (si _hoverInteraction_ es _true_)
 
+```javascript
+let vendorParameters = {
+      distanceSelectFeatures: 25,
+      convexHullStyle: {
+        fill: {
+          color: '#000000',
+          opacity: 0.5
+        },
+        stroke: {
+          color: '#000000',
+          width: 1
+        }
+      }
+    }
+    let clusterStyle = new M.style.Cluster(clusterOptions, vendorParameters);
+```
+
+
 ### Eventos
 A la hora de interaccionar con elementos de una capa que ha sido _clusterizada_, nos encontramos con el problema de poder identificar si el elemento seleccionado es un cluster o no lo es; para ello, en Mapea se ha tipado el cluster como _M.ClusteredFeature_ pudiendo distinguir en cualquier evento si es o no un cluster:
 
