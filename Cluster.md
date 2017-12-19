@@ -47,11 +47,20 @@ Parámetro | Descripción
 **animated** | booleano que indica si se quiere animación o no al desplegar el cluster
 **hoverInteraction** | booleano que indica si se quiere mostrar el polígono que engloba los elementos al situarse sobre el cluster
 **displayAmount** | booleano que indica si se muestra el número de elementos que componen el cluster
-**selectedInteraction** | ?¿
+**maxFeaturesToSelect** | Número máximo de elementos agrupados a partir de los cuales, al hacer click, se hará zoom en lugar de desplegar el cluster
 **distance** | distancia (en píxeles) de agrupación de elementos
 
 El estilo cluster, al no ser más que una forma de visualización, puede utilizarse en conjunción con otros estilos, por ejemplo con elementos categorizados, como puede verse en este 
 [ejemplo funcional](http://jsfiddle.net/sigcJunta/e8fs01gs/)
+
+### Vendor params
+Este conjunto de opciones está ligado a la implementación, por lo que se han separado de la configuración base. Actualmente solo existe la implementación de OpenLayers, por lo que los parámetros posibles serán:
+
+Parámetro | Descripción 
+--- | --- |
+**distanceSelectFeatures** | distancia (en píxeles) entre los elementos desplegados de un cluster
+**animationDuration** | duración de la animación de despliegue
+**convexHullStyle** | estilo del polígono que engloba los elementos (si _hoverInteraction_ es _true_)
 
 ### Eventos
 A la hora de interaccionar con elementos de una capa que ha sido _clusterizada_, nos encontramos con el problema de poder identificar si el elemento seleccionado es un cluster o no lo es; para ello, en Mapea se ha tipado el cluster como _M.ClusteredFeature_ pudiendo distinguir en cualquier evento si es o no un cluster:
