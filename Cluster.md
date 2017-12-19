@@ -59,7 +59,6 @@ Este conjunto de opciones está ligado a la implementación, por lo que se han s
 Parámetro | Descripción 
 --- | --- |
 **distanceSelectFeatures** | distancia (en píxeles) entre los elementos desplegados de un cluster
-**animationDuration** | duración de la animación de despliegue
 **convexHullStyle** | estilo del polígono que engloba los elementos (si _hoverInteraction_ es _true_)
 
 ### Eventos
