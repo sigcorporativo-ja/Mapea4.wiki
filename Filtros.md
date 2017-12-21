@@ -123,13 +123,11 @@ let mapajs = M.map({
 
  mapajs.addLayers(lyProvincias);
 
- function filtrar() {
-   let filter = new M.filter.Function(feature => {
-     return feature.getAttribute('nombre').indexOf('C') >= 0;
-   });
-
-   lyProvincias.setFilter(filter);
- }
+ let filter = new M.filter.Function(feature => {
+   return feature.getAttribute('nombre').indexOf('C') >= 0;
+ });
+ 
+ lyProvincias.setFilter(filter);
 ```
 
 [Ejemplo filtro personalizado](http://jsfiddle.net/sigcJunta/zLm0bd60/)
