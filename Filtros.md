@@ -103,4 +103,38 @@ También se ofrece la posibilidad de transformar cualquier de estos filtros al e
 let filtroCQL = filter.toCQL(); //devuelve un string con el filtro en formato CQL
 lyProvincias.setCQL(filtroCQL);
 ```
+
+Si ninguno de los filtros disponibles se adaptan a nuestras necesidades, Mapea también ofrece la posibilidad de definir cualquier filtro mediante una función, de forma que no quedamos limitados a la hora de poder realizar cualquier filtro:
+
+``` javascript
+let mapajs = M.map({
+   container: "map",
+   wmcfile: "callejero",
+   controls: ["layerswitcher"]
+ });
+
+ var lyProvincias = new M.layer.WFS({
+   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
+   namespace: "tematicos",
+   name: "Provincias",
+   legend: "Provincias",
+   geometry: 'MPOLYGON'
+ });
+
+ mapajs.addLayers(lyProvincias);
+
+ function filtrar() {
+
+   let filter = new M.filter.Function(feature => {
+     return feature.getAttribute('nombre').indexOf('C') >= 0;
+   });
+
+   lyProvincias.setFilter(filter);
+ }
+```
+
+[Ejemplo filtro personalizado](http://jsfiddle.net/sigcJunta/zLm0bd60/)
+
+
+
 Documentación API: [M.filter](http://mapea4-sigc.juntadeandalucia.es/doc/M.filter.html)
