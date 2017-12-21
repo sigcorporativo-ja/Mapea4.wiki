@@ -124,7 +124,6 @@ let mapajs = M.map({
  mapajs.addLayers(lyProvincias);
 
  function filtrar() {
-
    let filter = new M.filter.Function(feature => {
      return feature.getAttribute('nombre').indexOf('C') >= 0;
    });
