@@ -103,7 +103,7 @@ También se ofrece la posibilidad de transformar cualquier de estos filtros al e
 let filtroCQL = filter.toCQL(); //devuelve un string con el filtro en formato CQL
 lyProvincias.setCQL(filtroCQL);
 ```
-
+#### Filtros personalizados
 Si ninguno de los filtros disponibles se adaptan a nuestras necesidades, Mapea también ofrece la posibilidad de definir cualquier filtro mediante una función, de forma que no quedamos limitados a la hora de poder realizar cualquier filtro:
 
 ``` javascript
