@@ -9,7 +9,10 @@ Por tanto, para construir un mapa con simbología proporcional, necesitaremos lo
 Mapea ofrece una manera simple de establecer la simbología proporcional, haciendo uso de [[M.style.Point]]:
 
 ```javascript
-let styleProp = new M.style.Proportional(valueField, sizeMin, sizeMax, stylePoint);
+let styleProp = new M.style.Proportional(valueField, 
+                                         sizeMin, 
+                                         sizeMax, 
+                                         stylePoint);
 ```
 Donde:
 
@@ -41,7 +44,8 @@ let layer = new M.layer.WFS({
 mapajs.addLayers(layer);
 
 //definimos un estilo proporcional 
-let styleProp = new M.style.Proportional('nregin', 5, 20, new M.style.Point({
+let styleProp = new M.style.Proportional('nregin', 5, 20, 
+ new M.style.Point({ //estilo del punto
   fill: {
     color: '#000000'
   },
