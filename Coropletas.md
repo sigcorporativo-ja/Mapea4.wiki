@@ -41,7 +41,10 @@ let lyProv = new M.layer.WFS({
 });
 
 //se crea el estilo y se aplica a la capa
-let choropleth = new M.style.Choropleth('u_cod_prov', ['#000000', '#FFFFFF'], M.style.quantification.JENKS(4));
+let choropleth = new M.style.Choropleth(
+                     'u_cod_prov', 
+                     ['#000000', '#FFFFFF'], 
+                     M.style.quantification.JENKS(4));
 lyProv.setStyle(choropleth);
 
 //se añade la capa al mapa
