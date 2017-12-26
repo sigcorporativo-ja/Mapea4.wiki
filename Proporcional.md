@@ -45,15 +45,16 @@ mapajs.addLayers(layer);
 
 //definimos un estilo proporcional 
 let styleProp = new M.style.Proportional('nregin', 5, 20, 
- new M.style.Point({ //estilo del punto
-  fill: {
-    color: '#000000'
-  },
-  stroke: {
-    color: '#FFFFFF',
-    width: 2
-  }
-}));
+   new M.style.Point({ //estilo del punto
+     fill: {
+       color: '#000000'
+     },
+     stroke: {
+       color: '#FFFFFF',
+       width: 2
+     }
+   })
+);
 
 //lo establecemos a la capa
 layer.setStyle(styleProp);
