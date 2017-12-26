@@ -3,41 +3,49 @@ Cuando tenemos muchos elementos en un mapa, si el zoom es demasiado alejado, no 
 En Mapea, se ha hecho una implementación completa de los _clusters_ a través del API de estilos y, siendo muy simple la generación de los _clusters_ por defecto:
 
 ```javascript
-    var mapajs = M.map({
-      'container': 'map',
-      "controls": ["layerswitcher"]
-    });
+var mapajs = M.map({
+    'container': 'map',
+    "controls": ["layerswitcher"]
+});
 
-    var campamentos = new M.layer.WFS({
-      name: "Campamentos",
-      url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/wfs",
-      namespace: "sepim",
-      name: "campamentos",
-      geometry: 'POINT',
-      extract: true
-    });
-    
-    mapajs.addLayers(campamentos);
-    campamentos.setStyle(new M.style.Cluster());
+var campamentos = new M.layer.WFS({
+    name: "Campamentos",
+    url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/wfs",
+    namespace: "sepim",
+    name: "campamentos",
+    geometry: 'POINT',
+    extract: true
+});
+
+mapajs.addLayers(campamentos);
+//se aplica un cluster por defecto
+campamentos.setStyle(new M.style.Cluster());
 ```
 
 No obstante, también es posible su completa personalización, definiendo tanto los posibles rangos como su estilo concreto, así como parámetros generales de animación, muestra de número de elementos, etc.
 
 ```javascript
-      let options = {
-       ranges: [
-                  {min: 2, max: 3, style: new M.style.Point({}),
-                  {min: 4, max: 8, style: new M.style.Point({}),
-                  ...
-       	       ],
-       animated: true,
-       hoverInteraction: true,
-       displayAmount: true,
-       selectedInteraction: true,
-       distance: 80
-     };    
-    
-    let styleCluster = M.style.Cluster(options);
+let clusterOptions = {
+    ranges: [{
+            min: 2,
+            max: 3,
+            style: new M.style.Point({}),
+        }, {
+            min: 4,
+            max: 8,
+            style: new M.style.Point({}),
+
+        }
+        ...
+    ],
+    animated: true,
+    hoverInteraction: true,
+    displayAmount: true,
+    selectedInteraction: true,
+    distance: 80
+};
+//generamos un cluster personalizado
+let styleCluster = M.style.Cluster(clusterOptions);      
 ```
 Dónde:
 
@@ -63,19 +71,21 @@ Parámetro | Descripción
 
 ```javascript
 let vendorParameters = {
-      distanceSelectFeatures: 25,
-      convexHullStyle: {
+    distanceSelectFeatures: 25,
+    convexHullStyle: {
         fill: {
-          color: '#000000',
-          opacity: 0.5
+            color: '#000000',
+            opacity: 0.5
         },
         stroke: {
-          color: '#000000',
-          width: 1
+            color: '#000000',
+            width: 1
         }
-      }
     }
-    let clusterStyle = new M.style.Cluster(clusterOptions, vendorParameters);
+}
+//generamos un cluster personalizado al que, además, le indicamos 
+//configuraciones de la implemetnación
+let clusterStyle = new M.style.Cluster(clusterOptions, vendorParameters);
 ```
 
 
@@ -84,6 +94,7 @@ A la hora de interaccionar con elementos de una capa que ha sido _clusterizada_,
 
 ```javascript
 campamentos.on(M.evt.SELECT_FEATURES, function(features, evt) {
+      //se puede comprobar si el elemento seleccionado es un cluster o no
       if (features[0] instanceof M.ClusteredFeature) {
         console.log('Es un cluster');
       }
