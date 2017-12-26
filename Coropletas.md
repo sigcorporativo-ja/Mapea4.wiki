@@ -10,7 +10,9 @@ Puesto que definir cada uno de los rangos, y establecer un estilo para cada uno 
 El uso más común sería:
 
 ```javascript
-let choropleth = new M.style.Choropleth(valueField, [firstColor, lastColor], quantification); 
+let choropleth = new M.style.Choropleth(valueField, 
+                                        [firstColor, lastColor], 
+                                        quantification); 
 ```
 Dónde:
 
@@ -45,6 +47,7 @@ let choropleth = new M.style.Choropleth(
                      'u_cod_prov', 
                      ['#000000', '#FFFFFF'], 
                      M.style.quantification.JENKS(4));
+
 lyProv.setStyle(choropleth);
 
 //se añade la capa al mapa
