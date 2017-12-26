@@ -18,12 +18,12 @@ Donde:
 
 Parámetro | Descripción 
 --- | --- |
-**valueField** | atributo que contiene el dato 
-**sizeMin** | tamaño mínimo del símbolo
-**sizeMax** | tamaño máximo del símbolo
-**stylePoint** | objeto _M.style.Point_
+**valueField** | {string} - atributo que contiene el dato 
+**sizeMin** | {number} - tamaño mínimo del símbolo
+**sizeMax** | {number} - tamaño máximo del símbolo
+**stylePoint** | {M.style.Point} - objeto _M.style.Point_ que define el estilo
 
-> :bulb: Puesto que se hace uso de _M.style.Point_ se podrá definir cualquier opción que acepte dicho estilo, como por ejemplo un icono o un símbolo vectorial. Para más información consultar la documentación asociada
+> :bulb: Puesto que se hace uso de _[[M.style.Point]]_ se podrá definir cualquier opción que acepte dicho estilo, como por ejemplo un icono o un símbolo vectorial. Para más información consultar la documentación asociada
 
 
 ```javascript
