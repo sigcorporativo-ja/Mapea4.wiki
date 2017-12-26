@@ -123,6 +123,8 @@ let mapajs = M.map({
 
  mapajs.addLayers(lyProvincias);
 
+ //se crea un filtro personalizado que sólo devuelve las features 
+ //que tengan la letra 'C' en el atributo nombre
  let filter = new M.filter.Function(feature => {
    return feature.getAttribute('nombre').indexOf('C') >= 0;
  });
