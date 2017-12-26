@@ -51,12 +51,12 @@ Dónde:
 
 Parámetro | Descripción 
 --- | --- |
-**ranges** | array del objetos con el valor mínimo, el máximo y un _M.style.Point_
-**animated** | booleano que indica si se quiere animación o no al desplegar el cluster
-**hoverInteraction** | booleano que indica si se quiere mostrar el polígono que engloba los elementos al situarse sobre el cluster
-**displayAmount** | booleano que indica si se muestra el número de elementos que componen el cluster
-**maxFeaturesToSelect** | Número máximo de elementos agrupados a partir de los cuales, al hacer click, se hará zoom en lugar de desplegar el cluster
-**distance** | distancia (en píxeles) de agrupación de elementos
+**ranges** | {Array\<Object\>} - array de objetos con el valor mínimo, el máximo y un _M.style.Point_
+**animated** | {boolean} - booleano que indica si se quiere animación o no al desplegar el cluster
+**hoverInteraction** | {boolean} - booleano que indica si se quiere mostrar el polígono que engloba los elementos al situarse sobre el cluster
+**displayAmount** | {boolean} - booleano que indica si se muestra el número de elementos que componen el cluster
+**maxFeaturesToSelect** | {number} - Número máximo de elementos agrupados a partir de los cuales, al hacer click, se hará zoom en lugar de desplegar el cluster
+**distance** | {number} - distancia (en píxeles) de agrupación de elementos
 
 El estilo cluster, al no ser más que una forma de visualización, puede utilizarse en conjunción con otros estilos, por ejemplo con elementos categorizados, como puede verse en este 
 [ejemplo funcional](http://jsfiddle.net/sigcJunta/e8fs01gs/)
@@ -66,8 +66,8 @@ Este conjunto de opciones está ligado a la implementación, por lo que se han s
 
 Parámetro | Descripción 
 --- | --- |
-**distanceSelectFeatures** | distancia (en píxeles) entre los elementos desplegados de un cluster
-**convexHullStyle** | estilo del polígono que engloba los elementos (si _hoverInteraction_ es _true_)
+**distanceSelectFeatures** | {number} - distancia (en píxeles) entre los elementos desplegados de un cluster
+**convexHullStyle** | {Object} - estilo del polígono que engloba los elementos (si _hoverInteraction_ es _true_)
 
 ```javascript
 let vendorParameters = {
