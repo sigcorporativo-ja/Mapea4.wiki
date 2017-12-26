@@ -18,10 +18,10 @@ Dónde:
 
 Parámetro | Descripción 
 --- | --- |
-**valueField** | atributo que contiene el dato 
-**firsColor** | color del rango inferior (opcional)
-**lastColor** | color del rango superior (opcional)
-**quantification** | algoritmo de cuantificación y número de rangos. Puede ser una función personalizada o utilizar lo ya definidos ```M.style.quantification.JENKS(rangos)``` y ```M.style.quantification.QUANTILE(rangos)``` (opcional)
+**valueField** | {string} - atributo que contiene el dato 
+**firsColor** | {string} - color del rango inferior (opcional)
+**lastColor** | {string} - color del rango superior (opcional)
+**quantification** | {M.style.quantification \| function()} - algoritmo de cuantificación y número de rangos. Puede ser una función personalizada o utilizar lo ya definidos ```M.style.quantification.JENKS(rangos)``` y ```M.style.quantification.QUANTILE(rangos)``` (opcional)
 
 > :bulb: Como se puede observar, el _firstColor_ y _lastColor_ van dentro de un array. Esto es para permitir poder definir tantos estilos (_M.style_) como rangos se quieran en lugar de pasar únicamente los colores extremos, ignorando en este caso los rangos pasados al algoritmo de cuantificación. [Ejemplo](http://jsfiddle.net/sigcJunta/5dwue5bn/)
 
