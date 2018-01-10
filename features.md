@@ -24,6 +24,8 @@ layer.on(M.evt.LOAD, function() {
 Dispone de métodos para obtener/establecer su id, sus atributos y su geometría.
 [Ejemplo funcional](http://jsfiddle.net/sigcJunta/o5jd90o8/)  
 
+> :bulb: Dos features serán iguales si tienen el mismo id. 
+
 También es posible definir un feature desde cero mediante la [especificación GeoJSON](http://geojson.org/) correspondiente:  
 ``` javascript
 var miFeature = new M.Feature("featurePrueba002", {
