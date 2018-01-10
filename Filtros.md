@@ -1,4 +1,6 @@
-Con Mapea4 se pueden establecer **filtros en las capas vectoriales** que permiten comprobar si los elementos (features) cumplen o no con determinadas condiciones. Hay que tener en cuenta que una vez se aplica un filtro a una capa, este queda aplicado hasta que el mismo se elimine o se modifique, por lo que la capa es como si tuviese únicamente aquellos features que cumplen la condición.
+Con Mapea4 se pueden establecer **filtros en las capas vectoriales** que permiten comprobar si los elementos (features) cumplen o no con determinadas condiciones. Estos filtros se aplican **en memoria**, es decir, estando la capa cargada ya con todos sus elementos en el cliente, aplicar un filtro **no supone realizar ninguna nueva petición al servidor**. 
+
+Hay que tener en cuenta que una vez se aplica un filtro a una capa, este queda aplicado **hasta que el mismo se elimine o se modifique**, por lo que a todos los efectos, es como si la capa tuviese únicamente aquellos features que cumplen el filtro: dibujado en el mapa, recorrido por sus features, etc.
 
 Los filtros actualmente implementados son:
 
