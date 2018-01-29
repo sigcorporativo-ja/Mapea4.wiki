@@ -14,6 +14,21 @@ Parámetro | Descripción
 
 Cada uno de estos parámetros **puede especificarse directamente en el constructor o bien a través de su método _setter_ correspondiente**, al igual que puede obtenerse su valor actual con su método _getter_
 
+### En tiempo de construcción
+```javascript
+var mapajs = M.map({
+  container: "map",
+  controls: ["mouse", "layerswitcher"],
+  center: {
+    x: 311000,
+    y: 4040000,
+    draw: true
+  },
+  projection: "EPSG:25830*m",
+  zoom: 5
+});
+```
+
 ### zoom
 ```javascript
 mapajs.setZoom(5);
