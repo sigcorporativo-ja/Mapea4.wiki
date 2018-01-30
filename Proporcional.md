@@ -33,18 +33,17 @@ let mapajs = M.map({
 });
 
 let layer = new M.layer.WFS({
-  name: "Centros ASSDA - Subtipos",
-  url: "https://clientes.guadaltel.es/desarrollo/geossigc/wfs?",
-  namespace: "mapea",
-  name: "centrosassda_subtipo",
-  legend: "centrosassda_subtipo",
-  geometry: 'POINT',
+  name: "Municipios Indicadores",
+  url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/wfs?",
+  namespace: "tematicos",
+  name: "ind_mun_simp",  
+  geometry: 'POLYGON',
 });
 
 mapajs.addLayers(layer);
 
 //definimos un estilo proporcional 
-let styleProp = new M.style.Proportional('nregin', 5, 20, 
+let styleProp = new M.style.Proportional('tot_ibi', 5, 20, 
    new M.style.Point({ //estilo del punto
      fill: {
        color: '#000000'
@@ -65,7 +64,7 @@ layer.setStyle(styleProp);
 También es posible no definir un estilo, en cuyo caso se representará el símbolo proporcional con el estilo por defecto:
 
 ```javascript
-let styleProp = new M.style.Proportional('nregin', 5, 20);
+let styleProp = new M.style.Proportional('tot_ibi', 5, 20);
 ```
 
 [Ejemplo funcional](http://jsfiddle.net/sigcJunta/vw4vs949/)
