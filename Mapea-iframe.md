@@ -8,8 +8,23 @@ Esto puede integrarse directamente en un iframe, como se hacía anteriormente:
 ```html
 <iframe height="350px" width="500px" src="http://mapea4-sigc.juntadeandalucia.es/?wmcfile=callejero,cdau_satelite&controls=mouse,panzoombar,panzoom,navtoolbar,layerswitcher,overviewmap,scale,scaleline,location&layers=WMS*Redes*http://www.ideandalucia.es/wms/mta400v_2008?*Redes_energeticas*true,WMTS*http://www.ideandalucia.es/geowebcache/service/wmts?*toporaster&getfeatureinfo=html"></iframe>
 ```
-[Tabla]
-
+Parámetro | Descripción
+---|---
+action |
+operations |
+wmcfile |
+layers |
+center |
+bbox |
+zoom |
+maxextent |
+controls |
+getfeatureinfo |
+projection |
+label |
+locality |
+geosearch |
+geosearchbylocation |
 
 :bulb: Para la correcta visualización y funcionamiento del mashup incrustado en el iframe el tamaño mínimo de este iframe debe de ser width="600" height="400" 
 
