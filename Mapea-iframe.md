@@ -10,6 +10,9 @@ Esto puede integrarse directamente en un iframe, como se hacía anteriormente:
 ```
 [Tabla]
 
+
+:bulb: Para la correcta visualización y funcionamiento del mashup incrustado en el iframe el tamaño mínimo de este iframe debe de ser width="600" height="400" 
+
 Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM del mismo, así como de políticas de origen. 
 
 
