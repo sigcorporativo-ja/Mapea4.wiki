@@ -8,6 +8,8 @@ Esto puede integrarse directamente en un iframe, como se hacía anteriormente:
 ```html
 <iframe height="350px" width="500px" src="http://mapea4-sigc.juntadeandalucia.es/?wmcfile=callejero,cdau_satelite&controls=mouse,panzoombar,panzoom,navtoolbar,layerswitcher,overviewmap,scale,scaleline,location&layers=WMS*Redes*http://www.ideandalucia.es/wms/mta400v_2008?*Redes_energeticas*true,WMTS*http://www.ideandalucia.es/geowebcache/service/wmts?*toporaster&getfeatureinfo=html"></iframe>
 ```
+Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustable mediante un iframe. Los parámetros posibles a configurar son: 
+
 Parámetro | Descripción
 ---|---
 **wmcfile** | indica el/los ficheros WMC a cargar. _**wmcfile**=[url\*nombre \| wmcPredefinido],..._
