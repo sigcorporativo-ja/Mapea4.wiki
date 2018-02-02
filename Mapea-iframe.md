@@ -88,6 +88,17 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
             <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?center=235061.9,4141933.04*true&zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?center=235061.9,4141933.04*true&zoom=6</a></td>
           </tr>
 <tr>
+            <td rowspan="3"><b>label</b></td>
+            <td colspan="2">cadena de texto que será visualizada como texto html en un popup en el centro del mapa o en las coordenadas indicadas mediante center</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td>- <u>texto</u>: texto a mostrar. soporta código html
+          </tr>
+          <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?label=texto con <b>html</b>'>http://mapea4-sigc.juntadeandalucia.es/?label=texto con <b>html</b></a></td>
+          </tr>
+<tr>
             <td rowspan="3"><b>bbox</b></td>
             <td colspan="2">encuadre de visualización del mapa</td>
           </tr>
@@ -141,7 +152,19 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
 - <u>html</u>: respuesta en HTML<br>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html'/></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html'>http://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html</a></td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>projection</b></td>
+            <td colspan="2">permite configurar el sistema de referencia en el cual se visualiza el mapa. </td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td>- <u>EPSG</u>: código EPSG a utilizar<br>
+- <u>unidades</u>: 'm' para metros y 'd' para grados
+          </tr>
+          <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Capa%20wms*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false&projection=EPSG:4326*d'>http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Capa%20wms*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false&projection=EPSG:4326*d</a></td>
           </tr>
         </tbody>
       </table>
