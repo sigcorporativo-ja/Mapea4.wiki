@@ -25,7 +25,7 @@ Parámetro | Descripción
 **geosearch** | buscador de elementos espaciales a través de un servicio de Geobúsquedas. Si no se indica un servicio/core distinto, se usará el de por defecto del SIGC. _**geosearch**=url_geobusquedas\*core\*manejador]_
 **geosearchbylocation** | buscador de elementos espaciales cercano a la posición del usuario. _**geosearchbylocation**=url_geobusquedas/core/manejador\*distancia]_
 **searchstreet** | control para búsqueda de direcciones.
-**locality** | especifica el municipio sobre el cuál se realizarán las búsquedas de la operación _searchstreet_. _**locality**=codigoINE
+**locality** | especifica el municipio sobre el cuál se realizarán las búsquedas de la operación _searchstreet_. _**locality**=codigoINE_
 
 > :bulb: <a> En la mayoría de los mapas, puede utilizarse cualquier tamaño de iframe, pero para la correcta visualización y funcionamiento del mismo cuando hay bastantes controles el tamaño mínimo de este iframe debe de ser width="600" height="400" </a>
 
