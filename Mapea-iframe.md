@@ -124,10 +124,10 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
 - <u>mouse</u>: coordenadas del ratón<br>
 - <u>overviewmap</u>: mapa miniatura<br>
 - <u>location</u>: representa la posición del usuario<br>
->:bulb: Más información en <a href='https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
+  :bulb: Más información en <a href='https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?zoom=6</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse'>ttp://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse</a></td>
           </tr>
         </tbody>
       </table>
