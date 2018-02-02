@@ -81,11 +81,33 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
           </tr>
           <tr>
             <td>Parámetros</td>
-            <td>- <u>coordX</u>: coordenada X<br>- <u>coordY</u>: coordenadaY<br>ó<br>-
+            <td>- <u>coordX</u>: coordenada X<br>- <u>coordY</u>: coordY<br>-
  <u>dibujar chincheta</u>: 'false' para solo centrar y 'true' para dibujar una chincheta</td>
           </tr>
           <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?center=235061.9,4141933.04*true&zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?center=235061.9,4141933.04*true&zoom=6</a></td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>bbox</b></td>
+            <td colspan="2">encuadre de visualización del mapa</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td>- <u>minX</u>: coordenada menor eje X<br>- <u>minY</u>: coordenada menor eje Y<br>- <u>maxX</u>: coordenada mayor eje X<br>- <u>maxY</u>: coordenada mayor eje Y
+          </tr>
+          <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?bbox=323020.1,4126873.2,374759.9,4152013.3'>http://mapea4-sigc.juntadeandalucia.es/?bbox=323020.1,4126873.2,374759.9,4152013.3</a></td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>maxextent</b></td>
+            <td colspan="2">máxima extensión permitida; a diferencia del bbox, no se dibujará el mapa fuera de los límites establecidos</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td>- <u>minX</u>: coordenada menor eje X<br>- <u>minY</u>: coordenada menor eje Y<br>- <u>maxX</u>: coordenada mayor eje X<br>- <u>maxY</u>: coordenada mayor eje Y
+          </tr>
+          <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?maxextent=323020.1,4126873.2,374759.9,4152013.3'>http://mapea4-sigc.juntadeandalucia.es/?maxextent=323020.1,4126873.2,374759.9,4152013.3</a></td>
           </tr>
         </tbody>
       </table>
