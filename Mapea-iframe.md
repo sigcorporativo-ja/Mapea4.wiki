@@ -141,7 +141,7 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
 - <u>html</u>: respuesta en HTML<br>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html' /></td>
+            <td colspan="2"><u>Ejemplo:</u> <a>http://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html'</a></td>
           </tr>
         </tbody>
       </table>
