@@ -43,10 +43,26 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
           </tr>
           <tr>
             <td>Parámetros</td>
-            <td>-<u>url</u>: url del WMC<br>-<u>nombre</u>: nombre que aparecerá en el selector<br>ó<br>-<u>nombrePredefinido</u>: nombre de uno de los contextos predefinidos disponibles</td>
+            <td>- <u>url</u>: url del WMC<br>- <u>nombre</u>: nombre que aparecerá en el selector<br>ó<br>-
+ <u>nombrePredefinido</u>: nombre de uno de los contextos predefinidos disponibles</td>
           </tr>
           <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?wmcfile=http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*mapa,cdau_satelite'>http://mapea4-sigc.juntadeandalucia.es/?wmcfile=http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*mapa,cdau_satelite</a></td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>layers</b></td>
+            <td colspan="2">indica el/las capas a cargar</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td>- <u>tipoCapa</u>: tipo capa OGC<br>- <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
+ <u>urlServicio</u>: url al servicio OGC<br>- 
+ <u>nombreCapa</u>: nombre de la capa OGC<br>- 
+ <u>transparent</u>: 'false' si es una capa base, 'true' en caso contrario<br>- 
+ <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario </td>
+          </tr>
+          <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true'>http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true</a></td>
           </tr>
         </tbody>
       </table>
