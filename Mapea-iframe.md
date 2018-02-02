@@ -31,4 +31,30 @@ Parámetro | Descripción
 
 Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM del mismo, así como de políticas de origen. 
 
+<table>
+  <tr>
+    <td><b>Parámetro</b></td>
+    <td><b>Descripción</b></td>
+  </tr>
+   <tr>
+    <td><b>zoom</b></td>
+    <td>Establece el nivel de zoom inicial del mapa.</td>
+  </tr>
+  <tr>
+    <td colspan="2">> Parámetros: nivel_zoom (entero)</td>
+  </tr>
+  <tr>
+    <td colspan="2">> Ej: zoom=5</td>
+  </tr>
+  <tr>
+    <td><b>projection</b></td>
+    <td>Establece el sistema de referencia</td>
+  </tr>
+  <tr>
+    <td colspan="2">> Parámetros: EPSG_CODE*unidad_medida (m|d)</td>
+  </tr>
+  <tr>
+    <td colspan="2">> Ejemplo: projection=EPSG:25830*m</td>
+  </tr>
+</table>
 
