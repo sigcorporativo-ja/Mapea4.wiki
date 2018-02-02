@@ -43,6 +43,116 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
           </tr>
           <tr>
             <td>Parámetros</td>
+            <td><ul><li>url: </li><li>p2</li><li>p3</li></ul></td>
+          </tr>
+          <tr>
+            <td colspan="2"><b>Ejemplo:</b> xxdxdxdxd</td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>wmcfile</b></td>
+            <td colspan="2">indica el/los ficheros WMC a cargar</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td><ul><li>url: url del WMC</li></ul>o<ul></li><li>nombre: nombre predefinido del WMC</li></ul></td>
+          </tr>
+          <tr>
+            <td colspan="2"><b>Ejemplo:</b> xxdxdxdxd</td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>wmcfile</b></td>
+            <td colspan="2">indica el/los ficheros WMC a cargar</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
+          </tr>
+          <tr>
+            <td colspan="2"><b>Ejemplo:</b> xxdxdxdxd</td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>wmcfile</b></td>
+            <td colspan="2">indica el/los ficheros WMC a cargar</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
+          </tr>
+          <tr>
+            <td colspan="2"><b>Ejemplo:</b> xxdxdxdxd</td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>wmcfile</b></td>
+            <td colspan="2">indica el/los ficheros WMC a cargar</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
+          </tr>
+          <tr>
+            <td colspan="2"><b>Ejemplo:</b> xxdxdxdxd</td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>wmcfile</b></td>
+            <td colspan="2">indica el/los ficheros WMC a cargar</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
+          </tr>
+          <tr>
+            <td colspan="2"><b>Ejemplo:</b> xxdxdxdxd</td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>wmcfile</b></td>
+            <td colspan="2">indica el/los ficheros WMC a cargar</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
+          </tr>
+          <tr>
+            <td colspan="2"><b>Ejemplo:</b> xxdxdxdxd</td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>wmcfile</b></td>
+            <td colspan="2">indica el/los ficheros WMC a cargar</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
+          </tr>
+          <tr>
+            <td colspan="2"><b>Ejemplo:</b> xxdxdxdxd</td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>wmcfile</b></td>
+            <td colspan="2">indica el/los ficheros WMC a cargar</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
+          </tr>
+          <tr>
+            <td colspan="2"><b>Ejemplo:</b> xxdxdxdxd</td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>wmcfile</b></td>
+            <td colspan="2">indica el/los ficheros WMC a cargar</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
+          </tr>
+          <tr>
+            <td colspan="2"><b>Ejemplo:</b> xxdxdxdxd</td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>wmcfile</b></td>
+            <td colspan="2">indica el/los ficheros WMC a cargar</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
             <td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
           </tr>
           <tr>
