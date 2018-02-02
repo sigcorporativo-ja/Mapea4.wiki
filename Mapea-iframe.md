@@ -19,7 +19,7 @@ Parámetro | Descripción
 **controls** | controles a incluir. _**controls**=[scale,scaleLine,panzoom,panzoombar,layerswitcher,mouse,overviewmap,location]_. Ver  la sección [Controles básicos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos)
 **getfeatureinfo** | añade la herramienta de consulta y soporta tres formatos: texto plano (por defecto), gml y html. _**getfeatureinfo**=[plain,gml,html]_
 **projection** | permite configurar el sistema de referencia en el cual se visualiza el mapa. _**projection**=EPSG*unidades[d\|m]_
-**label** | cadena de texto que será visualizada como texto html en un popup en el centro del mapa o en las coordenadas indicadas mediante _center_. _**label**=texto <b>con html</b>_
+**label** | cadena de texto que será visualizada como texto html en un popup en el centro del mapa o en las coordenadas indicadas mediante _center_. _**label**=texto \<b\>con html\</b\>_
 **geosearch** | buscador de elementos espaciales a través de un servicio de Geobúsquedas. Si no se indica un servicio/core distinto, se usará el de por defecto del SIGC. _**geosearch**=url_geobusquedas*core*manejador]_
 **geosearchbylocation** | buscador de elementos espaciales cercano a la posición del usuario. _**geosearchbylocation**=url_geobusquedas/core/manejador*distancia]_
 **searchstreet** | control para búsqueda de direcciones.
