@@ -12,7 +12,7 @@ Parámetro | Descripción
 ---|---
 **wmcfile** | indica el/los ficheros WMC a cargar
 **layers** | indica el/las capas a cargar
-**center** | coordenadas de centrado del mapa. _**center**=coordaX,coordY*dibujarChincheta[true|false]_
+**center** | coordenadas de centrado del mapa. _**center**=coordaX,coordY*dibujarChincheta[true\|false]_
 **bbox** | encuadre de visualización del mapa. _**bbox**=minX,minY,maxX,maxY_
 **zoom** | nivel de zoom inicial del mapa. _**zoom**=nivelZoom_
 **maxextent** | máxima extensión permitida; a diferencia del bbox, no se dibujará el mapa fuera de los límites establecidos
