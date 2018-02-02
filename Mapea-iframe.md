@@ -32,10 +32,10 @@ Parámetro | Descripción
 Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM del mismo, así como de políticas de origen. 
 
 <table>
-  <tr>
+  <th>
     <td><b>Parámetro</b></td>
     <td><b>Descripción</b></td>
-  </tr>
+  </th>
    <tr>
     <td><b>zoom</b></td>
     <td>Establece el nivel de zoom inicial del mapa.</td>
