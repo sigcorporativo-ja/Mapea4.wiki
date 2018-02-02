@@ -64,6 +64,29 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
           <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true'>http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true</a></td>
           </tr>
+<tr>
+            <td rowspan="3"><b>zoom</b></td>
+            <td colspan="2">nivel de zoom aplicado</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td>- <u>nivelZoom</u>: número entero que indica el nivel de zoom a aplicar
+          </tr>
+          <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?zoom=6</a></td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>center</b></td>
+            <td colspan="2">coordenadas de centrado del mapa. </td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td>- <u>coordX</u>: coordenada X<br>- <u>coordY</u>: coordenadaY<br>ó<br>-
+ <u>dibujar chincheta</u>: 'false' para solo centrar y 'true' para dibujar una chincheta</td>
+          </tr>
+          <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?center=235061.9,4141933.04*true&zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?center=235061.9,4141933.04*true&zoom=6</a></td>
+          </tr>
         </tbody>
       </table>
 
