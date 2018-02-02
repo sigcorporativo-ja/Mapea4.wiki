@@ -27,7 +27,7 @@ Parámetro | Descripción
 **searchstreet** | control para búsqueda de direcciones.
 **locality** | especifica el municipio sobre el cuál se realizarán las búsquedas de la operación _searchstreet_. _**locality**=codigoINE_
 
-> :bulb: <a> En la mayoría de los mapas, puede utilizarse cualquier tamaño de iframe, pero para la correcta visualización y funcionamiento del mismo cuando hay bastantes controles el tamaño mínimo de este iframe debe de ser width="600" height="400" </a>
+> :bulb: <a> En la mayoría de los mapas, puede utilizarse cualquier tamaño de iframe, pero para la correcta visualización y funcionamiento del mismo cuando hay bastantes controles, el tamaño mínimo de este iframe debe de ser width="600" height="400" </a>
 
 Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM del mismo, así como de políticas de origen. 
 
