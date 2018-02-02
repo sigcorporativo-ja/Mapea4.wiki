@@ -38,16 +38,13 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
   </tr>
    <tr>
     <td><b>wmcfile</b></td>
-    <tr><td>indica el/los ficheros WMC a cargar</td></tr>
+    <td>indica el/los ficheros WMC a cargar
     <tr>
 <td>Parametros</td>
 <td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
 </tr>
-  </tr>
-  <tr>
-    <td> Parámetros</td>
-
-  </tr>
+</td>
+ 
   <tr>
     <td colspan="2">> Ej: zoom=5</td>
   </tr>
