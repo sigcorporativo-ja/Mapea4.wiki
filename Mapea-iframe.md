@@ -32,6 +32,45 @@ Parámetro | Descripción
 Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM del mismo, así como de políticas de origen. 
 
 <table>
+        <tbody>
+          <tr>
+            <th scope="col">&nbsp;</th>
+            <th colspan="2" scope="col">&nbsp;</th>
+          </tr>
+          <tr>
+            <td rowspan="3">&nbsp;</td>
+            <td colspan="2">&nbsp;</td>
+          </tr>
+          <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+          </tr>
+          <tr>
+            <td colspan="2">&nbsp;</td>
+          </tr>
+        </tbody>
+      </table>
+      <table width="100%" border="1">
+        <tbody>
+          <tr>
+            <th scope="col">&nbsp;</th>
+            <th colspan="2" scope="col">&nbsp;</th>
+          </tr>
+          <tr>
+            <td rowspan="3">sdfds</td>
+            <td colspan="2">&nbsp;</td>
+          </tr>
+          <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+          </tr>
+          <tr>
+            <td colspan="2">&nbsp;</td>
+          </tr>
+        </tbody>
+      </table>
+
+<table>
   <tr>
     <td><b>Parámetro</b></td>
     <td><b>Descripción</b></td>
@@ -39,7 +78,7 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
    <tr>
     <td><b>wmcfile</b></td>
     <td>indica el/los ficheros WMC a cargar
-    <tr>
+
 <td>Parametros</td>
 <td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
 </tr>
