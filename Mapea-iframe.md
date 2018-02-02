@@ -181,17 +181,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
           <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?searchstreet'>http://mapea4-sigc.juntadeandalucia.es/?searchstreet</a></td>
           </tr>
-<tr>
-            <td rowspan="3"><b>locality</b></td>
-            <td colspan="2">especifica el municipio sobre el cuál se realizarán las búsquedas de la operación searchstreet</td>
-          </tr>
-          <tr>
-            <td>Parámetros</td>
-            <td>- <u>codigoINE</u>: código INE para limitar las búsquedas
-          </tr>
-          <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?searchstreet&locality='>http://mapea4-sigc.juntadeandalucia.es/?searchstreet</a></td>
-          </tr>
+
         </tbody>
       </table>
 
