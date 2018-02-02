@@ -10,18 +10,18 @@ Esto puede integrarse directamente en un iframe, como se hacía anteriormente:
 ```
 Parámetro | Descripción
 ---|---
-**wmcfile** | indica el/los ficheros WMC a cargar. _**wmcfile**=url1*nombre1,...,urln*nombren,wmcPredefinido_
-**layers** | indica el/las capas a cargar. _**layers**=tipoCapa*nombreLeyenda*urlServicio*nombreCapa*transparente*tiled_
-**center** | coordenadas de centrado del mapa. _**center**=coordaX,coordY*dibujarChincheta[true\|false]_
+**wmcfile** | indica el/los ficheros WMC a cargar. _**wmcfile**=url1\*nombre1,...,urln\*nombren,wmcPredefinido_
+**layers** | indica el/las capas a cargar. _**layers**=tipoCapa\*nombreLeyenda\*urlServicio\*nombreCapa\*transparente\*tiled_
+**center** | coordenadas de centrado del mapa. _**center**=coordX,coordY\*dibujarChincheta[true\|false]_
 **bbox** | encuadre de visualización del mapa. _**bbox**=minX,minY,maxX,maxY_
 **zoom** | nivel de zoom inicial del mapa. _**zoom**=nivelZoom_
 **maxextent** | máxima extensión permitida; a diferencia del bbox, no se dibujará el mapa fuera de los límites establecidos
 **controls** | controles a incluir. _**controls**=[scale,scaleLine,panzoom,panzoombar,layerswitcher,mouse,overviewmap,location]_. Ver  la sección [Controles básicos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos)
 **getfeatureinfo** | añade la herramienta de consulta y soporta tres formatos: texto plano (por defecto), gml y html. _**getfeatureinfo**=[plain,gml,html]_
-**projection** | permite configurar el sistema de referencia en el cual se visualiza el mapa. _**projection**=EPSG*unidades[d\|m]_
+**projection** | permite configurar el sistema de referencia en el cual se visualiza el mapa. _**projection**=EPSG\*unidades[d\|m]_
 **label** | cadena de texto que será visualizada como texto html en un popup en el centro del mapa o en las coordenadas indicadas mediante _center_. _**label**=texto \<b\>con html\</b\>_
-**geosearch** | buscador de elementos espaciales a través de un servicio de Geobúsquedas. Si no se indica un servicio/core distinto, se usará el de por defecto del SIGC. _**geosearch**=url_geobusquedas*core*manejador]_
-**geosearchbylocation** | buscador de elementos espaciales cercano a la posición del usuario. _**geosearchbylocation**=url_geobusquedas/core/manejador*distancia]_
+**geosearch** | buscador de elementos espaciales a través de un servicio de Geobúsquedas. Si no se indica un servicio/core distinto, se usará el de por defecto del SIGC. _**geosearch**=url_geobusquedas\*core\*manejador]_
+**geosearchbylocation** | buscador de elementos espaciales cercano a la posición del usuario. _**geosearchbylocation**=url_geobusquedas/core/manejador\*distancia]_
 **searchstreet** | control para búsqueda de direcciones.
 **locality** | especifica el municipio sobre el cuál se realizarán las búsquedas de la operación _searchstreet_. _**locality**=codigoINE
 
