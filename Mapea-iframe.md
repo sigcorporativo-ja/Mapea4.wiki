@@ -12,7 +12,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
 
 Parámetro | Descripción
 ---|---
-**wmcfile** | indica el/los ficheros WMC a cargar. _**wmcfile**=[url\*nombre \| wmcPredefinido],..._
+**** | . _**wmcfile**=[url\*nombre \| wmcPredefinido],..._
 **layers** | indica el/las capas a cargar. _**layers**=tipoCapa\*nombreLeyenda\*urlServicio\*nombreCapa\*transparente\*tiled,..._
 **center** | coordenadas de centrado del mapa. _**center**=coordX,coordY\*dibujarChincheta[true\|false]_
 **bbox** | encuadre de visualización del mapa. _**bbox**=minX,minY,maxX,maxY_
@@ -32,16 +32,21 @@ Parámetro | Descripción
 Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM del mismo, así como de políticas de origen. 
 
 <table>
-  <th>
+  <tr>
     <td><b>Parámetro</b></td>
     <td><b>Descripción</b></td>
-  </th>
+  </tr>
    <tr>
-    <td><b>zoom</b></td>
-    <td>Establece el nivel de zoom inicial del mapa.</td>
+    <td><b>wmcfile</b></td>
+    <tr><td>indica el/los ficheros WMC a cargar</td></tr>
+    <tr>
+<td>Parametros</td>
+<td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
+</tr>
   </tr>
   <tr>
-    <td colspan="2">> Parámetros: nivel_zoom (entero)</td>
+    <td> Parámetros</td>
+
   </tr>
   <tr>
     <td colspan="2">> Ej: zoom=5</td>
