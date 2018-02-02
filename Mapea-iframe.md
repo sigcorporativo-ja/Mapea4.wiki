@@ -42,11 +42,11 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
             <td colspan="2">indica el/los ficheros WMC a cargar</td>
           </tr>
           <tr>
-            <td>Parámetros</td>
-            <td>-url: url del WMC<br>ó<br>-nombre: nombre predefinido del WMC</td>
+            <td><u>Parámetros</u></td>
+            <td>-<u>url</u>: url del WMC<br>-<u>nombre</u>: nombre que aparecerá en el selector<br>ó<br>-<u>nombrePredefinido</u>: nombre de uno de los contextos predefinidos disponibles</td>
           </tr>
           <tr>
-            <td colspan="2"><b>Ejemplo:</b> xxdxdxdxd</td>
+            <td colspan="2"><u>Ejemplo:</u> http://mapea4-sigc.juntadeandalucia.es/?wmcfile=http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*mapa,cdau_satelite</td>
           </tr>
 <tr>
             <td rowspan="3"><b>wmcfile</b></td>
