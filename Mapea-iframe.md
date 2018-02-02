@@ -109,6 +109,26 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
           <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?maxextent=323020.1,4126873.2,374759.9,4152013.3'>http://mapea4-sigc.juntadeandalucia.es/?maxextent=323020.1,4126873.2,374759.9,4152013.3</a></td>
           </tr>
+<tr>
+            <td rowspan="3"><b>controls</b></td>
+            <td colspan="2">controles a incluir en el mapa</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td>Pueden incluiser los siguientes controles, separados por coma:<br>
+- <u>scale</u>: escala del mapa<br>
+- <u>scaleLine</u>: línea de escala<br>
+- <u>panzoom</u>: control de zoom<br>
+- <u>panzoombar</u>: control de zoom con barra de nivel<br>
+- <u>layerswitcher</u>: control de gestión de capas<br>
+- <u>mouse</u>: coordenadas del ratón<br>
+- <u>overviewmap</u>: mapa miniatura<br>
+- <u>location</u>: representa la posición del usuario<br>
+:bulb: Más información en [Controles básicos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos)
+          </tr>
+          <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?zoom=6</a></td>
+          </tr>
         </tbody>
       </table>
 
