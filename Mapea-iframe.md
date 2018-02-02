@@ -10,23 +10,22 @@ Esto puede integrarse directamente en un iframe, como se hacía anteriormente:
 ```
 Parámetro | Descripción
 ---|---
-action |
-operations |
-wmcfile |
-layers |
-center |
-bbox |
-zoom |
-maxextent |
-controls |
-getfeatureinfo |
-projection |
-label |
-locality |
-geosearch |
-geosearchbylocation |
+**wmcfile** | indica el/los ficheros WMC a cargar
+**layers** | indica el/las capas a cargar
+**center** | coordenadas de centrado del mapa. _**center**=coordaX,coordY*dibujarChincheta[true|false]_
+**bbox** | encuadre de visualización del mapa. _**bbox**=minX,minY,maxX,maxY_
+**zoom** | nivel de zoom inicial del mapa. _**zoom**=nivelZoom_
+**maxextent** | máxima extensión permitida; a diferencia del bbox, no se dibujará el mapa fuera de los límites establecidos
+**controls** | controles a incluir. _**controls**=[scale,scaleLine,panzoom, panzoombar,layerswitcher,mouse,overviewmap,location]. Ver https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos
+**getfeatureinfo** | añade la herramienta de consulta y soporta tres formatos: texto plano (por defecto), gml y html. _**getfeatureinfo**=[plain,gml,html]
+**projection** | permite configurar el sistema de referencia en el cual se visualiza el mapa. _**projection**=EPSG*unidades[d|m]_
+**label** | cadena de texto que será visualizada como texto html en un popup en el centro del mapa o en las coordenadas indicadas mediante _center_. _**label**=texto <b>con html</b>_
+**geosearch** | buscador de elementos espaciales a través de un servicio de Geobúsquedas. Si no se indica un servicio/core distinto, se usará el de por defecto del SIGC. _**geosearch**=url_geobusquedas*core*manejador]_
+**geosearchbylocation** | buscador de elementos espaciales cercano a la posición del usuario. _**geosearchbylocation**=url_geobusquedas/core/manejador*distancia]_
+**searchstreet** | control para búsqueda de direcciones.
+**locality** | especifica el municipio sobre el cuál se realizarán las búsquedas de la operación _searchstreet_. _**locality**=codigoINE
 
-:bulb: Para la correcta visualización y funcionamiento del mashup incrustado en el iframe el tamaño mínimo de este iframe debe de ser width="600" height="400" 
+:bulb: En la mayoría de los mapas, puede utilizarse cualquier tamaño de iframe, pero para la correcta visualización y funcionamiento del mismo cuando hay bastantes controles el tamaño mínimo de este iframe debe de ser width="600" height="400" 
 
 Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM del mismo, así como de políticas de origen. 
 
