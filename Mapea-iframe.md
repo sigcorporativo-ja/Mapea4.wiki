@@ -10,8 +10,8 @@ Esto puede integrarse directamente en un iframe, como se hacía anteriormente:
 ```
 Parámetro | Descripción
 ---|---
-**wmcfile** | indica el/los ficheros WMC a cargar
-**layers** | indica el/las capas a cargar
+**wmcfile** | indica el/los ficheros WMC a cargar. _**wmcfile**=url1*nombre1,...,urln*nombren,wmcPredefinido_
+**layers** | indica el/las capas a cargar. _**layers**=tipoCapa*nombreLeyenda*urlServicio*nombreCapa*transparente*tiled_
 **center** | coordenadas de centrado del mapa. _**center**=coordaX,coordY*dibujarChincheta[true\|false]_
 **bbox** | encuadre de visualización del mapa. _**bbox**=minX,minY,maxX,maxY_
 **zoom** | nivel de zoom inicial del mapa. _**zoom**=nivelZoom_
