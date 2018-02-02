@@ -127,7 +127,21 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
   :bulb: Más información en <a href='https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse'>ttp://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse,panzoombar'>ttp://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse,panzoombar</a></td>
+          </tr>
+<tr>
+            <td rowspan="3"><b>getfeatureinfo</b></td>
+            <td colspan="2">añade la herramienta de consulta</td>
+          </tr>
+          <tr>
+            <td>Parámetros</td>
+            <td>Soporta tres formatos, teniendo en cuenta que el servidor debe soportar el indicado:<br>
+- <u>plain</u>: texto plano (por defecto si no se indica ninguno)<br>
+- <u>gml</u>: respuesta en formato GML<br>
+- <u>html</u>: respuesta en HTML<br>
+          </tr>
+          <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html' /></td>
           </tr>
         </tbody>
       </table>
