@@ -34,68 +34,20 @@ Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM de
 <table>
         <tbody>
           <tr>
-            <th scope="col">&nbsp;</th>
-            <th colspan="2" scope="col">&nbsp;</th>
+            <th scope="col"><b>Parámetro</b></th>
+            <th colspan="2" scope="col"><b>Descripción</b></th>
           </tr>
           <tr>
-            <td rowspan="3">&nbsp;</td>
-            <td colspan="2">&nbsp;</td>
+            <td rowspan="3"><b>wmcfile</b></td>
+            <td colspan="2">indica el/los ficheros WMC a cargar</td>
           </tr>
           <tr>
-            <td>&nbsp;</td>
-            <td>&nbsp;</td>
+            <td>Parámetros</td>
+            <td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
           </tr>
           <tr>
-            <td colspan="2">&nbsp;</td>
+            <td colspan="2"><b>Ejemplo:</b> xxdxdxdxd</td>
           </tr>
         </tbody>
       </table>
-      <table width="100%" border="1">
-        <tbody>
-          <tr>
-            <th scope="col">&nbsp;</th>
-            <th colspan="2" scope="col">&nbsp;</th>
-          </tr>
-          <tr>
-            <td rowspan="3">sdfds</td>
-            <td colspan="2">&nbsp;</td>
-          </tr>
-          <tr>
-            <td>&nbsp;</td>
-            <td>&nbsp;</td>
-          </tr>
-          <tr>
-            <td colspan="2">&nbsp;</td>
-          </tr>
-        </tbody>
-      </table>
-
-<table>
-  <tr>
-    <td><b>Parámetro</b></td>
-    <td><b>Descripción</b></td>
-  </tr>
-   <tr>
-    <td><b>wmcfile</b></td>
-    <td>indica el/los ficheros WMC a cargar
-
-<td>Parametros</td>
-<td><ul><li>p1</li><li>p2</li><li>p3</li></ul></td>
-</tr>
-</td>
- 
-  <tr>
-    <td colspan="2">> Ej: zoom=5</td>
-  </tr>
-  <tr>
-    <td><b>projection</b></td>
-    <td>Establece el sistema de referencia</td>
-  </tr>
-  <tr>
-    <td colspan="2">> Parámetros: EPSG_CODE*unidad_medida (m|d)</td>
-  </tr>
-  <tr>
-    <td colspan="2">> Ejemplo: projection=EPSG:25830*m</td>
-  </tr>
-</table>
 
