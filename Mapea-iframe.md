@@ -180,7 +180,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
           </tr>
 <tr>
             <td>Parámetros</td>
-            <td>- <u>codigoINE</u>: indicar el código INE del municipio para filtrar las búsqueda por municipio<br>
+            <td>- <u>codigoINE</u>: indicar el código INE de un municipio para filtrar las búsqueda por el mismo<br>
           </tr>
           <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?searchstreet?searchstreet=41091'>http://mapea4-sigc.juntadeandalucia.es/?searchstreet=41091</a></td>
