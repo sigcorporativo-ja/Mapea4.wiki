@@ -55,8 +55,15 @@ mapajs.addLayers(lyProv);
 ```
 Aquí puede verse un [ejemplo funcional](http://jsfiddle.net/sigcJunta/o5yqkLwd/)
 
-Mapea permite simplificar aún más la generación de la coropleta, obviando los parámetros opcionales. De esta forma, se establecerá un escala de 5 rangos, de rojo claro a rojo oscuro, calculados mediante JENKS:
+- Mapea permite simplificar aún más la generación de la coropleta, obviando los parámetros opcionales. De esta forma, se establecerá un escala de 5 rangos, de rojo claro a rojo oscuro, calculados mediante JENKS:
 
 ```javascript
 let choropleth = new M.style.Choropleth(valueField); 
 ```
+- En caso de que queramos pasar directamente los rangos de clasificación, la función que tenemos que definir es tan simple como la siguiente:  
+```javascript
+var rangos_usuario = [10, 20, 30, 40, 50];
+let choropleth = new M.style.Choropleth("u_cod_prov", ["red", "blue"], () => rangos_usuario);
+layer.setStyle(choropleth);
+```
+[Ver el ejemplo en funcionamiento](http://jsfiddle.net/sigcJunta/z6f68mLv)
