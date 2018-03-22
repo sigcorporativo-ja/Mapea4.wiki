@@ -48,6 +48,9 @@ No es necesario especificar estilo para todos los diferentes valores que pueda a
 * Si el valor del atributo de un feature no aparece en la lista de categoryStyles, ese feature se pintará con la simbología por defecto que tenga la capa.  
 *  El valor **"other"** en la lista de categoryStyles recogerá a todos los features cuyo atributo 'attributeName' tenga un valor que no se corresponda con ningún otro de la lista.  
 
+**¿Y si quiero aplicar un estilo diferente y aleatorio a cada feature en función de un atributo, sin importarme qué estilo?** Aunque este escenario se automatizará próximamente en Mapea, es posible programarlo:
+[Aquí lo puedes ver funcionando](http://jsfiddle.net/sigcJunta/axs1mn7n/)
+
 ### Acceso y modificación de las propiedades del estilo  
 Se puede acceder a las propidades de un estilo Category ya existente, y modificar aquellos aspectos de la misma que se desee:  
 ```javascript
