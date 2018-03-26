@@ -1,4 +1,6 @@
-Cuando tenemos muchos elementos en un mapa, si el zoom es demasiado alejado, no conseguiremos distinguir unos elementos de otros. Para solucionar esto, una de las técnicas más utilizadas es la generación de _clusters_ que agrupan los elementos dependiendo del nivel de zoom, desplegándose a medida que vamos acercando el mismo.
+Cuando tenemos muchos elementos en un mapa, si el zoom es demasiado alejado, no conseguiremos distinguir unos elementos de otros. Para solucionar esto, una de las técnicas más utilizadas es la generación de _clusters_ que agrupan los elementos dependiendo del nivel de zoom, desplegándose a medida que vamos acercando el mismo.  
+
+![cluster](https://raw.githubusercontent.com/wiki/sigcorporativo-ja/Mapea4/images/wiki_cluster1.png)
 
 En Mapea, se ha hecho una implementación completa de los _clusters_ a través del API de estilos y, siendo muy simple la generación de los _clusters_ por defecto:
 
