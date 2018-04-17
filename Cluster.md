@@ -44,7 +44,11 @@ let clusterOptions = {
     hoverInteraction: true,
     displayAmount: true,
     selectedInteraction: true,
-    distance: 80
+    distance: 80,
+    label: {          
+     font: 'bold 19px Comic Sans MS', 
+     color: '#FFFFFF'
+    }
 };
 //generamos un cluster personalizado
 let styleCluster = M.style.Cluster(clusterOptions);      
@@ -59,6 +63,7 @@ Parámetro | Descripción
 **displayAmount** | {boolean} - booleano que indica si se muestra el número de elementos que componen el cluster
 **maxFeaturesToSelect** | {number} - Número máximo de elementos agrupados a partir de los cuales, al hacer click, se hará zoom en lugar de desplegar el cluster
 **distance** | {number} - distancia (en píxeles) de agrupación de elementos
+**label** | {<Object\>} - Estilo opcional de la etiqueta de número de elementos de todos los rangos, si se muestra
 
 El estilo cluster, al no ser más que una forma de visualización, puede utilizarse en conjunción con otros estilos, por ejemplo con elementos categorizados, como puede verse en este 
 [ejemplo funcional](http://jsfiddle.net/sigcJunta/e8fs01gs/)
