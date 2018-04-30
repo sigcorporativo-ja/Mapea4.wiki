@@ -23,6 +23,7 @@ mapajs.addLayers(campamentos);
 //se aplica un cluster por defecto
 campamentos.setStyle(new M.style.Cluster());
 ```
+> :warning: <a> Actualmente, solo las capas con geometría de tipo POINT pueden ser clusterizadas. </a>  
 
 No obstante, también es posible su completa personalización, definiendo tanto los posibles rangos como su estilo concreto, así como parámetros generales de animación, muestra de número de elementos, etc.
 
