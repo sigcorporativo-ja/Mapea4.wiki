@@ -1,4 +1,4 @@
-Puede visualizarse la capa de [Open Street Map](https://www.openstreetmap.org) creando el tipo de layer correspondiente:  
+Puede visualizarse la capa de [Open Street Map](https://www.openstreetmap.org) creando el tipo de layer correspondiente. Al hacerlo, se añadirá automáticamente al mapa un mensaje de atribución, tal como [requiere legalmente su uso](https://www.openstreetmap.org/copyright):  
 ``` javascript
 var mapajs = M.map({
   container: "map",
@@ -8,7 +8,20 @@ var mapajs = M.map({
   zoom: 3
 });
 ```  
-[Ejemplo funcional](http://jsfiddle.net/sigcJunta/v2co0dzy/)
+[Ejemplo funcional](http://jsfiddle.net/sigcJunta/v2co0dzy/)  
+
+Aunque se reproyecta automáticamente a cualquier otro, se recomienda usar el sistema de referencia espacial **EPSG:3857**, [usado por OSM](http://openstreetmapdata.com/info/projections).  
+``` javascript
+var mapajs = M.map({
+  container: "map",
+  layers: [new M.layer.OSM()],
+ center: [-543431,4503560],
+  controls: ["layerswitcher", "mouse"],
+  zoom: 6,
+  projection: "EPSG:3857*m"
+});
+
+```  
 
 
 
