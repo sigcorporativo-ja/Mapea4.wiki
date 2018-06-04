@@ -10,7 +10,7 @@ let estilo1 = new M.style.Point({
 });
 
 // Punto de tamaño 5 con relleno verde semitransparente y borde rojo
-let estilo2 = M.style.Point({
+let estilo2 = new M.style.Point({
    radius: 5, 
    fill: {  
      color: 'green',
