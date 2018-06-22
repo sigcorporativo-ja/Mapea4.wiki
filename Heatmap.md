@@ -10,3 +10,4 @@ Parámetro | Descripción
 **gradiente** | Array - los colores que definen el gradiente de intensidad
 **blur** | {number} - tamaño de la borrosidad en pixeles
 **radius** | {number} - radio de influencia del punto en pixeles
+**opacity** | {number} - nivel de opacidad
