@@ -7,7 +7,7 @@ Parámetros
 Parámetro | Descripción 
 --- | --- |
 **atributo** | {string} - atributo o función que establece el peso en la intensidad
-**gradiente** | Array - los colores que definen el gradiente de intensidad
+**gradiente** | Array\<string\> - los colores que definen el gradiente de intensidad
 **blur** | {number} - tamaño de la borrosidad en pixeles
 **radius** | {number} - radio de influencia del punto en pixeles
 **opacity** | {number} - nivel de opacidad
