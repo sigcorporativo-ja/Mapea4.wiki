@@ -68,9 +68,9 @@ Ejemplo
 ``` javascript
 var capaKML = new M.layer.KML(
 "KML*Arboleda*http://mapea4-sigc.juntadeandalucia.es/files/kml/*arbda_sing_se.kml*true");
- 
-capaKML.on(M.evt.SELECT_FEATURES, function() { 
-alert("Se ha seleccionado un feature"); });
+// Los features sobre los que se pinche se devuelven en un Array
+capaKML.on(M.evt.SELECT_FEATURES, function(features) { 
+alert("Se han seleccionado los features: ", features); });
 ```
 
 **Otros**  
