@@ -27,8 +27,8 @@ function mostrarMensajeEvento() {
 mapajs.on(M.evt.ADDED_WFS, mostrarMensajeEvento);
 
 // El evento de carga de WFS es util cuando queremos procesar los features
-wfslayer.on(M.evt.LOAD, function() {
-  console.log("Evento M.evt.LOAD: se ha cargado la capa WFS en el mapa");
+wfslayer.on(M.evt.LOAD, function(features) {
+  console.log("Evento M.evt.LOAD: se ha cargado la capa WFS en el mapa con los elementos:", features);
 });
 ```
 [Ver ejemplo en JSFiddle](http://jsfiddle.net/sigcJunta/epmnnyoo/)
