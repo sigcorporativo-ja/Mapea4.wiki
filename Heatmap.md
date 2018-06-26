@@ -15,6 +15,8 @@ Parámetro | Descripción
 **atributo** | {string} - atributo o función que establece el peso en la intensidad
 **options**  | {object} - valores **opcionales** del mapa de calor :<br> **gradient**: Array\<string\> - los colores que definen el gradiente de intensidad <br> **blur**: {number} - tamaño de la borrosidad en pixeles <br> **radius**: {number} - radio de influencia del punto en pixeles  
 
+[Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/8gr4pfkx/) 
+
 Los valores por defecto para los parámetros opcionales están establecidos en las siguientes constantes:  
 * M.style.Heatmap.DEFAULT_OPTIONS.radius = 10
 * M.style.Heatmap.DEFAULT_OPTIONS.blur = 15
