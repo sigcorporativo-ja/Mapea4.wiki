@@ -7,8 +7,8 @@ Ejemplo:
       radius: 10,
       gradient: ['blue', 'cyan', 'green', 'yellow', 'orange', 'red'],
     });
-```
-Parámetros
+```  
+![heatmap](https://raw.githubusercontent.com/wiki/sigcorporativo-ja/Mapea4/images/heatmap.png)
 
 Parámetro | Descripción 
 --- | --- |
