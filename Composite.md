@@ -11,10 +11,13 @@ Estas composiciones simbológicas están modeladas en Mapea bajo la clase **M.st
 * M.style.Category
 * M.style.Cluster
 
-Dicha clase posee métodos específicos para la gestión de estilos adicionales: 
-* add(M.Style | Array<M.Style>): M.style.Composite
-* remove(M.Style | Array<M.Style>): M.style.Composite
-* getStyles(): Array<M.Style>
+Dicha clase posee métodos específicos, heredados por tanto para los estilos anteriores, para la gestión de estilos adicionales:  
+ 
+Método | Descripción 
+--- | --- |
+**add**(M.Style \| Array<M.Style>): M.style.Composite | Agrega uno o varios estilos adicionales al estilo
+**remove**(M.Style \| Array<M.Style>): M.style.Composite | Elimina uno o varios estilos que estén agregados
+**getStyles**(): Array<M.Style> | Devuelve los estilos agregados a un estilo de tipo Composite
 
 Veamos a continuación la implementación de uno de los ejemplos planteados inicialmente:  
 ```javascript
@@ -53,4 +56,4 @@ let composite = estilo_cluster.add(estilo_base);
 // Y asignamos a la capa la composicion creada
 campamentos.setStyle(composite);
 ```
-[Pruébalo en JSFiddle funcional](http://jsfiddle.net/sigcJunta/bd18g49z/)
+[Pruébalo en JSFiddle](http://jsfiddle.net/sigcJunta/bd18g49z/)
