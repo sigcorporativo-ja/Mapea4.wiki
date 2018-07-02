@@ -1,8 +1,6 @@
 Un capa categorizada es una capa cuya simbología se establece asociando un estilo a cada elemento o feature en base al valor de un atributo del mismo.
 
-Por tanto, para definir ese tipo de simbología, es necesario especificar al menos los siguientes parámetros:
- * Atributo del feature por el cual se va a realizar la categorización.
- * Relación de Valores/Estilos para la representación de los diferentes valores del atributo.
+Por tanto, para definir ese tipo de simbología, es necesario especificar al menos el **Atributo** del feature por el cual se va a realizar la categorización. Y de manera opcional, la relación de **Valores/Estilos** para la representación de los diferentes valores del atributo.
 
 Así, para categorizar por ejemplo una capa poligonal de municipios de Andalucía, de modo que a cada elemento se le diera un color en función de la provincia a la que pertenece, que viene indicado en uno de sus atributos:
 
@@ -38,7 +36,7 @@ Donde M.style.Category recibe:
 Parámetro | Descripción 
 --- | --- |
 **attributeName** | {string} - atributo que contiene el campo por el que categorizar 
-**categoryStyles** | {object} - con las relaciones valor-estilo  
+**categoryStyles** | {object} - _opcional_ - con las relaciones valor-estilo. Si no se especifica, se generarán estilos aleatorios para cada valor del atributo.  
 
 > :bulb: Los estilos deben corresponder al tipo de geometría de la capa  
 
@@ -48,8 +46,7 @@ No es necesario especificar estilo para todos los diferentes valores que pueda a
 * Si el valor del atributo de un feature no aparece en la lista de categoryStyles, ese feature se pintará con la simbología por defecto que tenga la capa.  
 *  El valor **"other"** en la lista de categoryStyles recogerá a todos los features cuyo atributo 'attributeName' tenga un valor que no se corresponda con ningún otro de la lista.  
 
-**¿Y si quiero aplicar un estilo diferente y aleatorio a cada feature en función de un atributo, sin importarme qué estilo?** Aunque este escenario se automatizará próximamente en Mapea, es posible programarlo:
-[Aquí lo puedes ver funcionando](http://jsfiddle.net/sigcJunta/axs1mn7n/)
+**¿Y si quiero aplicar un estilo diferente y aleatorio a cada feature en función de un atributo, sin importarme qué estilo?** Especifica únicamente el 'attributeName' en el constructor del estilo, sin indicar ningún parámetro 'categoryStyles': [Estilos aleatorios](http://jsfiddle.net/sigcJunta/axs1mn7n/).
 
 ### Acceso y modificación de las propiedades del estilo  
 Se puede acceder a las propidades de un estilo Category ya existente, y modificar aquellos aspectos de la misma que se desee:  
