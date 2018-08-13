@@ -2,7 +2,7 @@ Los **plugins** son organizaciones funcionales de uno o más controles que ofrec
 
 Por esa razón, cada plugin tiene sus propios ficheros de recursos, que deben importarse junto a los del core de Mapea, tal como se indica en la sección de [primeros pasos de esta wiki](https://github.com/sigcorporativo-ja/Mapea4/wiki/Primeros-pasos).
 
-El [catálogo de plugins](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins) actual es:
+El [conjunto de plugins incluidos en el core de Mapea](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins) es el siguiente:
 
 Plugin | Descripción
 ---|---
@@ -17,9 +17,15 @@ Plugin | Descripción
 [streetview](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/streetview) | Permite visualizar la posición mediante el servicio StreetView de Google
 [wfstcontrols](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/wfstcontrols) | Herramientas de edición WFST
 
-En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.
+En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.  
 
-Existen unas normas y pautas establecidas para el desarrollo de plugins, que garantizan homogeneidad en su estructura interna, y facilitan el desarrollo de nuevos componentes. Estas normas y pautas están recogidas con detalle en la  **[guía de desarrollo de plugins](https://github.com/sigcorporativo-ja/Mapea4-dev/wiki)**.  
+Existen plugins adicionales externos al core de Mapea, desarrollados tanto por el propio proyecto SIGCorporativo como por terceros. La distribución y características de estos variará según el desarrollador. El siguiente repositorio pretende recoger dichos plugins:
+
+https://github.com/sigcorporativo-ja/mapea-plugins
+
+**Estructura interna**
+
+Existen unas normas y pautas establecidas para el desarrollo de plugins, que garantizan homogeneidad en su estructura interna, y facilitan el desarrollo de nuevos componentes. Estas normas y pautas están recogidas con detalle en la  **[guía de desarrollo de plugins](https://github.com/sigcorporativo-ja/Mapea4-dev-webpack/wiki)**.  
 
 El mapa gestiona los plugins a través de los siguientes métodos:  
 ```javascript
