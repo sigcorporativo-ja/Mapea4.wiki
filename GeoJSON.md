@@ -45,6 +45,15 @@ mapajs.addLayers(new M.layer.GeoJSON({
         "type": "name"
     }
 }));
+
+// También es posible crear una capa vacía
+var layer = new M.layer.GeoJSON({
+  name: "Catastro",
+  crs: "25830"
+});
+// Y añadirle posteriormente features
+...
+layer.addFeatures(f);
 ```
 > :warning: <a> Hay que tener en cuenta que, en el caso de no establecer el crs, se tomará el establecido por defecto en el estándar: EPSG:4326 </a>
 
