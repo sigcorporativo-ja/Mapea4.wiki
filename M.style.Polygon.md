@@ -4,7 +4,7 @@ Un estilo poligonal puede ser tan simple o complejo como queramos. En base a la 
 // Polígono verde
 let estilo1 = new M.style.Polygon({
    fill: {
-     color: 'verde'
+     color: 'green'
    }
 });
 
