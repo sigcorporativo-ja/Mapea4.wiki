@@ -80,4 +80,20 @@ alert("Se han seleccionado los features: ", features); });
 
 Evento | Descripción
 --- | --- |
-M.evt.DESTROY | Se ha lanzado el método Destroy del elemento
+M.evt.DESTROY | Se ha lanzado el método Destroy del elemento  
+
+
+**FeatureHandler**  
+ 
+El objeto mapa posee un gestor de eventos llamado **FeatureHandler** desde el que se puede activar y desactivar la selección de features específicos, así como añadir o eliminar una capa vectorial de la gestión de eventos vectoriales:  
+
+``` javascript
+// Aray de features a seleccionar, capa que los contiene y evt opcional
+mapajs.getFeatureHandler().selectFeatures([feature],layer,{});
+// Aray de features a deseleccionar, capa que los contiene y evt opcional
+mapajs.getFeatureHandler().unselectFeatures([feature],layer,{});
+// Eliminar una capa del gestor implica no poder usar los metodos
+// anteriores sobre sus features
+mapajs.getFeatureHandler().removeLayer(layer);
+```
+Esto simplemente marca los features como seleccionados/deseleccionados, por lo que cualquier comportamiento adicional asociado a la selección que se desee, tales como cambio de estilo, apertura de bocadillo, etc. deben ser gestionados adicionalmente. [Ver ejemplo en JSFiddle](http://jsfiddle.net/sigcJunta/7z1xpnga/)   
