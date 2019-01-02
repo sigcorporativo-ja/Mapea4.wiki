@@ -88,9 +88,9 @@ M.evt.DESTROY | Se ha lanzado el método Destroy del elemento
 El objeto mapa posee un gestor de eventos llamado **FeatureHandler** desde el que se puede activar y desactivar la selección de features específicos, así como añadir o eliminar una capa vectorial de la gestión de eventos vectoriales:  
 
 ``` javascript
-// Aray de features a seleccionar, capa que los contiene y evt opcional
+// Array de features a seleccionar, capa que los contiene y evt opcional
 mapajs.getFeatureHandler().selectFeatures([feature],layer,{});
-// Aray de features a deseleccionar, capa que los contiene y evt opcional
+// Array de features a deseleccionar, capa que los contiene y evt opcional
 mapajs.getFeatureHandler().unselectFeatures([feature],layer,{});
 // Eliminar una capa del gestor implica no poder usar los metodos
 // anteriores sobre sus features
