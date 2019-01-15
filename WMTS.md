@@ -18,6 +18,9 @@
     name: "toporaster",
     matrixSet: "EPSG:25830",
     legend: "Toporaster"
+  },
+  {
+    format: 'image/png'
   });
 
   mapajs.addWMTS(layer);
@@ -27,6 +30,7 @@ Donde:
 * **name**: Identifier de la Layer en el Capabilities del servicio.
 * **matrixSet**: La matriz seleccionada de las definidas en el Capabilities del servicio.
 * **legend**: Nombre que mostrará la capa en el árbol de contenido, si existe.
+* **format**: Opcionalmente, el formato en el que solicitar la imagen
 
 [Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/L8hrootd/)
 
