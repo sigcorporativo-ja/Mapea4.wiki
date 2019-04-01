@@ -3,13 +3,14 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 1.- Importa los siguientes ficheros en tu html:
 ```html
 <!-- fichero estilos -->
-<link href="https://mapea4-sigc.juntadeandalucia.es/assets/css/mapea.ol.min.css" rel="stylesheet" />
+<link href="https://mapea4-sigc.juntadeandalucia.es/assets/css/mapea-x.y.z.ol.min.css" rel="stylesheet" />
 
 <!-- ficheros javascript -->
-<script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/js/mapea.ol.min.js"></script>
-<script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/js/configuration.js"></script>
+<script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/js/mapea-x.y.z.ol.min.js"></script>
+<script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/js/configuration-x.y.z.js"></script>
 ```
-
+Donde _x.y.z_ es el número de la versión a integrar. La versión más reciente es la **5.0.0**  
+  
 2.- Añade un elemento _div_ donde quieras que se muestre el mapa, asignándole un _id_:
 ```html
 <div id="map"></div>
