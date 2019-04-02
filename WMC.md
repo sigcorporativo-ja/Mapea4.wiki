@@ -1,13 +1,13 @@
 **WMC** (Web Map Context, o Web View Context) es un [estándar de definición de mapas OGC](http://www.opengeospatial.org/standards/wmc?iframe=true&width=100%&height=100%). Trabajar con capas WMS independientes puede ser suficiente en muchos casos, pero si manejamos un número elevado de las mismas, o si queremos personalizar comportamientos tales como activación/desactivación de visibilidad por escala o personalización de la leyenda, es conveniente agruparlas en un único **contexto de mapas**.
 
-El siguiente es un wmc que incluye 44 capas, y es el wmc que utiliza Mapea por defecto en caso de que no se le indiquen otras capas que mostrar: [http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml](http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml) 
+El siguiente es un wmc que incluye diversas capas: [http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml](http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml) 
 
 Para construir un mapa a partir de uno o varios wmc, basta con indicar al constructor su _url_, y un _nombre_ o alias para cada uno. **El único requisito es que dichas url sean públicas**:
 
 ``` javascript 
 mapajs = M.map({
   container: 'map',
-  controls: ["layerswitcher"],
+  controls: ['layerswitcher'],
   wmcfiles: ['http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*Mapa']
 });
 ```  
@@ -30,15 +30,21 @@ Como se ve también en el ejemplo anterior, si en un mapa se añade más de un c
 
 **Contextos predefinidos en Mapea**
 
-Mapea incluye como contextos predefinidos los tres contextos creados para el Callejero Digital de Andalucía Unificado. Para usarlos, basta con indicar su nombre, no es necesario conocer las urls de los mismos:
+Mapea incluye como contextos predefinidos los tres contextos creados para el Callejero Digital de Andalucía Unificado. Para usarlos, basta con indicar su nombre, no es necesario conocer las urls de los mismos:  
+v5+:  
+* CDAU : mapa 
+* Satélite (Ortofoto): satelite  
+* Híbrido: hibrido  
+
+v4:  
 * CDAU : cdau 
 * Satélite (Ortofoto): cdau_satelite  
 * Híbrido: cdau_hibrido  
 
 ``` javascript 
 var mapajs = M.map({
-	container:"map",
-  wmcfiles:["cdau","cdau_satelite","cdau_hibrido"],
+	container:'map',
+  wmcfiles:['mapa','satelite','hibrido'],
 });
 ```
 **Capas definidas en el wmc y el objeto mapa**  
@@ -47,11 +53,11 @@ Las capas WMC, al ser en realidad una agrupación de capas, tienen un comportami
 Este proceso de generación de las capas internas es **asíncrono**, lo que significa que las capas internas no estarán disponibles hasta que se lance el evento M.evt.COMPLETED del mapa.  
 
 ``` javascript 
-// cdau_satelite contiene la definicion de 44 capas WMS
+// satelite contiene la definicion de capas WMS
 mapajs = M.map({
   container: 'map',
-  controls: ["layerswitcher"],
-  wmcfiles: ['cdau_satelite']
+  controls: ['layerswitcher'],
+  wmcfiles: ['satelite']
 });
 
 console.log(mapajs.getLayers().length);
@@ -59,7 +65,7 @@ console.log(mapajs.getLayers().length);
 
 mapajs.on(M.evt.COMPLETED, function(evt) {
   console.log(mapajs.getLayers().length);
-  // 45: 1 wmc + 44 wms
+  // las demás
 });
 
 ```
