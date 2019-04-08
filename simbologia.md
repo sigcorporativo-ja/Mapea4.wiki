@@ -51,9 +51,11 @@ let estiloPoint = new M.style.Point({
 ...
 // 3: mediante una funcion
 // recibe como parametro el propio feature
+// y en la v5.0.0+, también el objeto mapa,
+// con acceso a su escala, etc.
 let estiloPoint = new M.style.Point({
   label: {
-    text: function(feature) {
+    text: function(feature,map) {
       return feature.getAttribute('nombre').trim();
     }
 ...
