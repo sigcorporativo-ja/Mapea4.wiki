@@ -106,7 +106,7 @@ Es importante tener en cuenta que, **si hemos asignado un estilo a una capa sin 
 
 > :bulb: Cuidado con las **referencias**. Si asignamos un mismo objeto estilo a una capa y a uno de sus features, y se cambia posteriormente un atributo del estilo en el feature, cambiará en toda la capa, ya que ambos comparten el mismo estilo. Podemos clonar estilos a través de su método _.clone()_.  
 
-## Otros métodos de interés  
+## Dibujado de la leyenda  
 Todo estilo tiene **la capacidad de generar su leyenda automáticamente** en formato base64 a través de la función **_toImage_**. Si el estilo es autocontenido, obtendremos directamente la imagen, pero si el estilo incluye iconos o imágenes externas (por ejemplo urls), obtendremos el _Promise_ correspondiente, que al finalizar podrá devolver la imagen. Esto es útil para incrustar la leyenda en un elemento img de html, en nuestra página, etc:  
 
 ```javascript
@@ -125,4 +125,30 @@ capa.on(M.evt.LOAD, function(){
  }
 });
 ```  
+## Serialización de estilos vectoriales  
+**Serializar** un estilo consiste en codificar el objeto que define dicho estilo en una cadena de texto que posteriormente puede **deserializarse**, que es realizar el proceso inverso para obtener el objeto estilo partiendo de la cadena serializada. Esto permite compartir el estilo y almacenarlo a través de unos canales que no serían funcionales si estuviera en forma de objeto, como por ejemplo a través de una url.  
+```javascript
+let estilo = new M.style.Polygon({
+   fill: {
+     color: 'pink',
+     opacity: 0.5,
+   },
+   stroke: {
+     color: '#FF0000',
+     width: 2
+   }
+});
+// Mostramos por consola el estilo serializado 
+let estiloSerializado = estilo.serialize();
+console.log(estiloSerializado);
+
+// Un estilo serializado se puede asignar directamente a una capa
+capa.setStyle(estiloSerializado);
+
+// O ser deserializado
+let estiloDeserializado = M.Style.deserialize(estiloSerializado);
+```  
+El API REST de Mapea acepta un [estilo serializado como parámetro de las capas vectoriales](http://mapea4-sigc.juntadeandalucia.es/?wmcfile=mapa&layers=GeoJSON*Provincias*http%3A%2F%2Fgeostematicos-sigc.juntadeandalucia.es%2Fgeoserver%2Ftematicos%2Fows%3Fservice%3DWFS%26version%3D1.0.0%26request%3DGetFeature%26typeName%3Dtematicos%3AProvincias%26maxFeatures%3D50%26outputFormat%3Dapplication%252Fjson*true*eyJwYXJhbWV0ZXJzIjpbeyJmaWxsIjp7ImNvbG9yIjoicGluayIsIm9wYWNpdHkiOjAuNX0sInN0cm9rZSI6eyJjb2xvciI6IiNGRjAwMDAiLCJ3aWR0aCI6Mn19XSwiZGVzZXJpYWxpemVkTWV0aG9kIjoiKChzZXJpYWxpemVkUGFyYW1ldGVycykgPT4gTS5zdHlsZS5TaW1wbGUuZGVzZXJpYWxpemUoc2VyaWFsaXplZFBhcmFtZXRlcnMsICdNLnN0eWxlLlBvbHlnb24nKSkifQ==) . 
+
+
 
