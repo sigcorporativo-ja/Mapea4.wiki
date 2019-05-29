@@ -69,4 +69,30 @@ let styleProp = new M.style.Proportional('tot_ibi', 5, 20);
 
 [Ejemplo funcional](http://jsfiddle.net/sigcJunta/vw4vs949/)  
 
-Igualmente, se puede definir una función para su uso como generadora de los niveles proporcionales, a través del método _.setProportionalFunction_.
+Igualmente, **se puede definir una función personalizada** para su uso como generadora de los niveles proporcionales, a través del método _.setProportionalFunction_, o añadiéndola como parámetro al constructor del estilo proporcional después del  parámetro de estilo.
+
+La función a usar para el cálculo del radio proporcional asociado a un valor de entrada sigue la interfaz:
+* parámetros de entrada: value, minValue, maxValue, minRadius, maxRadius.
+* parámetro de salida: valor del radio proporcional calculado.  
+
+```javascript
+function miFuncionProporcional(value, minValue, maxValue, minRadius, maxRadius){
+  // Hace el cálculo del radio asociado al value recibido...
+  return...;
+}
+
+let sizeMin = 5;
+let sizeMax = 15;
+
+let estiloPunto = new M.style.Point({
+  fill: {
+    color: 'black'
+  },
+  stroke: {
+    color: 'white',
+    width: 2
+  }
+});
+
+let proportionalStyle = new M.style.Proportional('tot_ibi', sizeMin, sizeMax, estiloPunto,miFuncionProporcional);
+```
