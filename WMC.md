@@ -31,15 +31,15 @@ Como se ve también en el ejemplo anterior, si en un mapa se añade más de un c
 **Contextos predefinidos en Mapea**
 
 Mapea incluye como contextos predefinidos los tres contextos creados para el Callejero Digital de Andalucía Unificado. Para usarlos, basta con indicar su nombre, no es necesario conocer las urls de los mismos:  
-v5+:  
-* CDAU : mapa 
-* Satélite (Ortofoto): satelite  
-* Híbrido: hibrido  
+Mapea v5+:  
+* Callejero Digital de Andalucía Unificado : "mapa" 
+* Satélite (Ortofoto): "satelite"  
+* Híbrido: "hibrido"  
 
-v4:  
-* CDAU : cdau 
-* Satélite (Ortofoto): cdau_satelite  
-* Híbrido: cdau_hibrido  
+Mapea v4:  
+* Callejero Digital de Andalucía Unificado : "cdau" 
+* Satélite (Ortofoto): "cdau_satelite"  
+* Híbrido: "cdau_hibrido"  
 
 ``` javascript 
 var mapajs = M.map({
