@@ -55,7 +55,7 @@ var layer = new M.layer.GeoJSON({
 ...
 layer.addFeatures(f);
 ```
-> :warning: <a> El crs del GeoJSON no tiene por qué coincidir con el del mapa, Mapea se encargará de reproyectar las coordenadas, por eso es importante especificar cuál es dicho crs. En el caso de no especificar el crs del GeoJSON, se tomará el establecido por defecto en el estándar: EPSG:4326 </a>
+> :warning: <a> El crs del GeoJSON no tiene por qué coincidir con el del mapa, siempre que sea uno de los que ya están <a href="https://github.com/sigcorporativo-ja/Mapea4/blob/master/mapea-js/src/impl/ol/js/projections.js" target="_blank">predefinidos</a>. En ese caso, Mapea se encargará de reproyectar las coordenadas automáticamente. En el caso de no especificar crs en el GeoJSON, se entenderá que usa el establecido por defecto en el estándar: EPSG:4326 </a>
 
 Donde:
 * **name**: nombre de la capa en la leyenda.   
