@@ -18,7 +18,7 @@ Donde:
 
 * **url**: url de acceso.
 * **name**: nombre de la capa que se quiere visualizar.
-* **accesToken**: token de acceso mapbox.
+* **accessToken**: token de acceso mapbox. **El token de acceso que Mapea usa por defecto sirve a efectos de desarrollo y pruebas, por lo que su uso no es apto para sistemas en producción, donde deberá usarse un token propio.**
 * **legend**:  _Opcional_ - Nombre a mostrar en el TOC.
 * **transparent**: _Opcional_ - Si es capa base o no.
 
