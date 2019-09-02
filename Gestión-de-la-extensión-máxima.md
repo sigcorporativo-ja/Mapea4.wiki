@@ -10,4 +10,4 @@ Respecto a un elemento, entenderemos por extensión máxima al _rectángulo fuer
 La extensión máxima se define mediante dos coordenadas (x,y), correspondientes a las esquinas inferior izquierda y superior derecha del rectángulo que la representa:
 [ x<sub>min</sub>, y<sub>min</sub>, x<sub>max</sub>, y<sub>max</sub> ] 
 
-Mapea gestiona automáticamente las extensiones máximas del mapa y de las capas, pero también ofrece métodos y herramientas para trabajar con ellas y configurarlas.  
+Mapea gestiona automáticamente las extensiones máximas de las capas y del mapa, de modo que esta última coincida con el menor nivel de zoom por defecto. Pero también ofrece métodos y herramientas para trabajar con ellas y configurarlas, en caso de que se desee otro comportamiento.  
