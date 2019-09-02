@@ -24,4 +24,20 @@ Veremos a continuación la lógica que se aplica a la hora de calcular la extens
 1. La menor extensión que englobe a todos sus features.  
 
 Por lo tanto, en las capas vectoriales, getMaxExtent() = getFeaturesExtent().  
-> Si se quiere simular un cambio en la extensión máxima de una capa vectorial, y que no se dibujen los features que estén fuera de un bbox determinado, se puede hacer uso de un filtro espacial.
+> Si se quiere simular un cambio en la extensión máxima de una capa vectorial, y que no se dibujen los features que estén fuera de un bbox determinado, se puede hacer uso de un filtro espacial.  
+
+**_> Extensión Máxima de una capa [WMS](https://github.com/sigcorporativo-ja/Mapea4/wiki/WMS)_**
+1. Parámetro maxExtent de la capa, si el usuario ha establecido alguno.
+1. Si la capa proviene de un WMC, comprueba si la capa tiene maxExtent propio en dicho WMC.
+1. El maxExtent del mapa (userMaxExtent).
+1. _Establece_ el maxExtent al del WMC global.
+1. _Establece_ el maxExtent del getCapabilities de la capa.
+1. _Establece_ el maxExtent del crs del mapa.  
+
+**_> Extensión Máxima del mapa_**
+1. Parámetro maxExtent para el mapa (userMaxExtent), si se ha especificado alguno.
+1. Si hay WMC, su maxExtent.
+1. Si hay capa base, su maxExtent.
+1. Calcula la envolvente de los maxExtent de las capas.  
+
+
