@@ -23,7 +23,10 @@ var popup = mapajs.getPopup();
 // Eliminación
 mapajs.removePopup();
 ```
-Para construirlo, necesitamos una pestaña con el contenido, y unas coordenadas para añadirlo al mapa:  
+El constructor acepta los siguientes parámetros:
+* **panMapIfOutOfView**: _Opcional_ - booleano que indica si queremos que la vista cambie automáticamente para incluir al popup en caso de que este se encuentre fuera de la misma (por defecto _true_), o no (_false_).
+
+Necesitamos una pestaña con el contenido, y unas coordenadas para añadirlo al mapa:  
 ```javascript  
 // Creamos un objeto tab 
   var featureTabOpts = {
