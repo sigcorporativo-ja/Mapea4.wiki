@@ -1,4 +1,4 @@
-:information_source: Disponible a partir de la **v5.1.0** de Mapea :information_source:  
+:information_source: Requiere **v5.1.0+** de Mapea :information_source:  
 
 Mapea contempla en su modelo de datos el concepto de **Agrupación de Capas** o **Layer Group**. Esta agrupación nace con el fin de facilitar la gestión de aquellas capas que, por cuestiones conceptuales u organizativas, deban alojarse dentro a un mismo contenedor, proporcionando una serie de métodos para su manipulación. 
 
