@@ -27,19 +27,19 @@ Donde:
 
 Un LayerGroup puede contener y combinar capas WMS y vectoriales, tal y como puede comprobarse en el ejemplo funcional anterior. 
 
-El control Layerswitcher de Mapea, que añade un TOC al mapa, contemppla en su interfaz la existencia de posibles agrupaciones, y permite gestionar las visibilidades de las capas agrupadas de manera individual o por agrupación. Sin embargo, es importante destacar que la existencia de LayerGroup atiende a escenarios que van más allá de la mera organización visual de las capas en un TOC, por lo que desde el api se proporcionan también los siguentes métodos para trabajar con agrupaciones de capas:
+El control Layerswitcher de Mapea, que añade un TOC al mapa, contempla en su interfaz la existencia de posibles agrupaciones, y permite gestionar las visibilidades de las capas agrupadas de manera individual o por agrupación. Sin embargo, es importante destacar que la existencia de LayerGroup atiende a escenarios que van más allá de la mera organización visual de las capas en un TOC, por lo que desde el api se proporcionan también los siguentes métodos para trabajar con ellas:
 
 ```javascript
 // El metodo getLayers del mapa sigue devolviendo únicamente Capas:
 let todasLasCapas =  mapajs.getLayers();
 
-// Si deseamos un array con las agrupaciones:
+// Obtener un array con las agrupaciones:
 let agrupaciones = mapajs.getLayerGroup();
 
-// Obtener los elementos dentro de una agrupación:
+// Obtener un aray con los elementos de una agrupación:
 let hijos = lyGroup.getChildren();
 
-// Sacar una capa de la agrupación
+// Sacar un elemento de la agrupación
 lyGroup.ungroup(provincias);
 
 // Activar o desactivar todas los elemetnos de la agrupación a la vez
