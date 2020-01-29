@@ -19,6 +19,7 @@
 [**Proxys**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Proxys)  
 [**Eventos**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Eventos)  
 [**Utilidades**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Utilidades)  
+[**i18n**](https://github.com/sigcorporativo-ja/Mapea4/wiki/i18n)  
 [**Acceso librerías base**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Acceso-libreria-base)  
 [> versionado](https://github.com/sigcorporativo-ja/Mapea4/wiki/Acceso-libreria-base#versionado)  
 [**Mapea iframe**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Mapea-iframe)  
