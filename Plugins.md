@@ -39,5 +39,22 @@ var arrayPlugins = mapajs.getPlugins();
 // Eliminar plugin del mapa
 mapajs.removePlugins(p);
 ```
+A partir de la v5.1.0 de Mapea, los plugins del core incluyen el método **_.getMetadata()_**, para consultar información sobre el mismo, siendo los metadatos que ofrece aquellos que se incluyen por defecto en el arquetipo:  
+```javascript
+console.log(plugin.getMetadata());
+
+{
+  "name": "Searchstreet",
+  "description": "Plugin para la búsqueda de vías en los WS del CDAU",
+  "text": "",
+  "version": "2.0.0",
+  "date": "11/10/2019",
+  "author": "Junta de Andalucía",
+  "org": "Junta de Andalucía",
+  "tags": "mapea,plugin",
+  "icon": "./facade/assets/icons/icons.svg"
+   ...
+}
+```  
 
 doc API: [M.Plugin](http://mapea4-sigc.juntadeandalucia.es/doc/M.Plugin_.html)
