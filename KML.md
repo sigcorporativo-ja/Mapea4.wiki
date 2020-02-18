@@ -25,9 +25,10 @@ mapajs.addKML(new M.layer.KML({
 mapajs.addKML("KML*capaKML*http://mapea-sigc.juntadeandalucia.es/sepim_server/api/datos/kml/1273/item/329*true");
 ```
 Los parametros indicados corresponden a:
-* **url**: url del fichero o servicio
-* **name**: nombre de la capa que aparecerá en la leyenda
-* **extract**: indica si debe mostrar el popup de información al pinchar sobre un elemento
+* **url**: url del fichero o servicio.
+* **name**: nombre de la capa que aparecerá en la leyenda.
+* **extract**: _opcional_ - (true|false) indica si debe mostrar el popup de información al pinchar sobre un elemento.
+* **label**: (v5.1+) _opcional_ - (true|false) activar o no etiquetado.
 
 Se puede ver un ejemplo funcional en [jsFiddle - Mapea4 KML](http://jsfiddle.net/sigcJunta/nj4kspjd/)
 
