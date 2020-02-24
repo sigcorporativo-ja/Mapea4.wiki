@@ -37,4 +37,17 @@ También es posible desactivar el uso de proxys:
 
 ```javascript
 M.proxy(false);
-``` 
+```  
+**Excepciones**  
+
+A partir de la **v5.1.0** de Mapea, es posible añadir servidores a una lista de excepciones, de manera que **Mapea no utilizará el proxy a la hora de realizar peticiones a cualquier servidor que se encuentre en dicha lista**. Eso es útil cuando los servidores permiten CORS para acceder a sus servicios, o cuando estamos accediendo a servidores de entornos de desarrollo que no son visibles por la instancia de Mapea que hace de proxy.  
+
+Por ejemplo, para añadir el servidor de mapas de SIGC "geostematicos-sigc" a esa lista de excepciones de proxys,basta con declararlo antes de que añadamos cualquier capa de ese servidor al mapa:
+```javascript
+M.addProxyException("https://geostematicos-sigc.juntadeandalucia.es");
+// La siguiente instrucción NO pasará por el proxy
+mapa.addLayers(new M.layer.GeoJSON({
+name: "Provincias", 
+url: "https://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Provincias&outputFormat=application/json"
+}));
+```
