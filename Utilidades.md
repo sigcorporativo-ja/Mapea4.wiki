@@ -82,4 +82,15 @@ mapajs.getMapImpl().on('click',function(e){
   M.remote.post(url, request).then(res => console.log(JSON.parse(res.text)))
 });
 ```
-Ejemplo de uso: http://jsfiddle.net/sigcJunta/uh3gp5h1/
+Ejemplo de uso: http://jsfiddle.net/sigcJunta/uh3gp5h1/  
+***
+**beautifyString**  
+Una operación muy frecuente a realizar en los visores de mapas es el formateo de campo o atributos de las capas para hacerlos más legibles en operaciones como identify. La función **M.utils.beautifyString** ofrece precisamente eso, aplicando las siguientes operaciones:  
+
+1. Pasar a minúsculas.
+2. Eliminar espacios en blanco.
+3. Pasar primer caracter a mayúsculas.
+4. Reemplazar '_' por espacios en blanco.
+5. Reducir el número de espacios seguidos.
+6. Pasar a camel case.
+7. Pasar a minúsculas algunas palabras conocidas.
