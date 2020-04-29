@@ -21,46 +21,65 @@ Dependiendo la fuente del GeoJSON, para añadirlo a Mapea:
 mapajs.addLayers(new M.layer.GeoJSON({
     name: "capaJson",
     source: {
-    "type": "FeatureCollection",
-    "features": [{
-        "properties": {
-            "estado": 1,
-            "vendor": {
-                "mapea": {}
-            },
-            "sede": "/Sevilla/CHGCOR003-Oficina de la zona regable del Genil",
-            "tipo": "ADSL",
-            "name": "/Sevilla/CHGCOR003-Oficina de la zona regable del Genil"
+    type: "FeatureCollection",
+    features: [{
+        properties: {
+            estado: 1,
+            sede: "/Sevilla/CHGCOR003-Oficina de la zona regable del Genil",
+            tipo: "ADSL",
+            name: "/Sevilla/CHGCOR003-Oficina de la zona regable del Genil"
         },
-        "type": "Feature",
-        "geometry": {
-            "type": "Point",
-            "coordinates": [-5.278075, 37.69374444444444]
+        type: "Feature",
+        geometry: {
+            type: "Point",
+            coordinates: [-5.278075, 37.69374444444444]
         }
     }],
-    "crs": {
-        "properties": {
-            "name": "EPSG:4326"
+    crs: {
+        properties: {
+            name: "EPSG:4326"
         },
-        "type": "name"
+        type: "name"
     }
 }));
-
-// También es posible crear una capa vacía
-var layer = new M.layer.GeoJSON({
-  name: "Catastro",
-  crs: "25830"
-});
-// Y añadirle posteriormente features
-...
-layer.addFeatures(f);
 ```
-> :warning: <a> El crs del GeoJSON no tiene por qué coincidir con el del mapa, siempre que sea uno de los que ya están <a href="https://github.com/sigcorporativo-ja/Mapea4/blob/master/mapea-js/src/impl/ol/js/projections.js" target="_blank">predefinidos</a>. En ese caso, Mapea se encargará de reproyectar las coordenadas automáticamente. En el caso de no especificar crs en el GeoJSON, se entenderá que usa el establecido por defecto en el estándar: EPSG:4326 </a>
+> :warning: <a> Cuando se define completamente una capa GeoJSON en dicho formato, y se incluyen sus features, el crs de la capa no tiene por qué coincidir con el del mapa, siempre que sea uno de los que ya están <a href="https://github.com/sigcorporativo-ja/Mapea4/blob/master/mapea-js/src/impl/ol/js/projections.js" target="_blank">predefinidos</a>. En ese caso, Mapea se encargará de reproyectar las coordenadas de cada feature automáticamente. En el caso de no especificar crs en el GeoJSON, se entenderá que usa el establecido por defecto en el estándar: EPSG:4326 </a>
 
 Donde:
 * **name**: nombre de la capa en la leyenda.   
-* **source**: el propio GeoJSON.  
-* **extract**: _opcional_ Activa la consulta por click en el feature.
+* **source**: el propio GeoJSON, incluyendo el de los features que pueda incluir **en dicho formato**.  
+* **extract**: _opcional_ Activa la consulta por click en el feature.  
+
+También es posible crear una capa vacía:
+``` javascript
+let layer = new M.layer.GeoJSON({
+  name: 'Prueba',
+  source: {
+    crs: {
+      properties: {
+        name: "EPSG:25830"
+      },
+      type: "name"
+    },
+    features: [],
+    type: "FeatureCollection"
+  }
+});
+
+// La operación anterior puede simplificarse así
+let layer2 = new M.layer.GeoJSON({
+  name: "Prueba",
+  crs: "25830"
+});
+
+
+// Si los features se añaden justo después de crear la capa, hay que verificar primero que la capa está lista
+// para ello, mediante su evento M.evt.LOAD. Más adelante ya no es necesario.
+layer.on(M.evt.LOAD, () => {
+     layer.addFeatures([f]);
+  });
+```  
+El método _.addFeatures_ trabaja ya con objetos [M.Feature](https://github.com/sigcorporativo-ja/Mapea4/wiki/features), que ya deben tener su geometría en el mismo CRS del mapa, ya que un feature no posee información de CRS propio.
 
 2.- GeoJSON servido:
 ``` javascript
