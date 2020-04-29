@@ -66,15 +66,17 @@ let layer = new M.layer.GeoJSON({
   }
 });
 
-// La operación anterior puede simplificarse así
+// Para comodidad del programador,
+// la operación anterior puede simplificarse así
 let layer2 = new M.layer.GeoJSON({
   name: "Prueba",
   crs: "25830"
 });
 
 
-// Si los features se añaden justo después de crear la capa, hay que verificar primero que la capa está lista
-// para ello, mediante su evento M.evt.LOAD. Más adelante ya no es necesario.
+// Si los features se añaden justo después de crear la capa, 
+// hay que verificar primero que la capa está lista para ello 
+// mediante su evento M.evt.LOAD. Más adelante ya no es necesario.
 layer.on(M.evt.LOAD, () => {
      layer.addFeatures([f]);
   });
