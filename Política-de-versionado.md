@@ -3,11 +3,11 @@
 Para importar los recursos de Mapea de una versión específica, se _incluye el número de versión en el nombre del recurso_. Así, la importación de dichos recursos de una versión concreta de Mapea en nuestra página web podría ser por ejemplo:  
 ```html
 <!-- fichero estilos -->
-<link href="http://mapea4-sigc.juntadeandalucia.es/assets/css/mapea-4.3.0.ol.min.css" rel="stylesheet" />
+<link href="https://mapea4-sigc.juntadeandalucia.es/assets/css/mapea-4.3.0.ol.min.css" rel="stylesheet" />
 
 <!-- ficheros javascript -->
-<script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/js/mapea-4.3.0.ol.min.js"></script>
-<script type="text/javascript" src="http://mapea4-sigc.juntadeandalucia.es/js/configuration.js"></script>
+<script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/js/mapea-4.3.0.ol.min.js"></script>
+<script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/js/configuration.js"></script>
 ``` 
 Este ejemplo garantiza siempre el uso de la v4.3.0 de Mapea, y de la v4.0 de Open Layers asociada. Cuando apareciesen nuevas versiones de Mapea, el integrador decidirá cuándo actualizar, con tiempo de verificar la compatibilidad con su sistema **en caso de que existieran usos directos de la librería base**.  
 
