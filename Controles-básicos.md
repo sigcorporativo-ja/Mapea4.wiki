@@ -29,7 +29,14 @@ Estos son los controles básicos que incluye Mapea:
 - **OverviewMap**: añade un mapa de ubicación, donde se representa la capa base a una escala menor.  
 - **Scale**, **ScaleLine**: añade escalas numérica y gráfica respectivamente.    
 - **Mouse**: muestra las coordenadas de la posición donde se encuentre el puntero del ratón.  
-
+A partir de la v5.1.0, es posible especificar los siguientes paŕametros opcionales:  
+```javascript
+mapajs.addControls(new M.control.Mouse({
+  srs: 'EPSG:4326', // Sistema de referencia en el que mostrar las coordenadas.
+  label: 'EPSG:4326', // Etiqueta
+  precision: 2 // Número de decimales a mostrar en las coordenadas
+}));
+``` 
 > :bulb: <a> Las coordenadas no aparecen en dispositivo móviles, ya que se manejan con eventos táctiles, no con ratón.</a>  
 
 - **Location**: Añade un botón de centrado en la posición del usuario. Se le puede indicar si se desea posicionamiento continuo (_tracking_, por defecto a _true_) y alta precisión (_highAccuracy_, por defecto a false)
