@@ -1,6 +1,10 @@
-Con Mapea4 se pueden establecer **filtros en las capas vectoriales** que permiten comprobar si los elementos (features) cumplen o no con determinadas condiciones. Estos filtros se aplican **en memoria**, es decir, estando la capa cargada ya con todos sus elementos en el cliente, aplicar un filtro **no supone realizar ninguna nueva petición al servidor**. 
+Con Mapea4 se pueden establecer **filtros** que permiten comprobar si los elementos (features) cumplen o no con determinadas condiciones. Los filtros pueden aplicarse de dos formas diferentes: 
 
-Hay que tener en cuenta que una vez se aplica un filtro a una capa, este queda aplicado **hasta que el mismo se elimine o se modifique**, por lo que a todos los efectos, es como si la capa tuviese únicamente aquellos features que cumplen el filtro: dibujado en el mapa, recorrido por sus features, etc.
+Lo más común es **aplicarlos sobre capas vectoriales del mapa**, de modo que apliquen a los features de la misma. Estos filtros se ejecutan **en memoria**, es decir, estando la capa cargada ya con todos sus features en el cliente, establecer un filtro **no supone realizar ninguna nueva petición al servidor**. 
+
+Hay que tener en cuenta que una vez se aplica un filtro a una capa, este es efectivo **hasta que el mismo se elimine o se modifique**, por lo que a todos los efectos, es como si la capa tuviese únicamente aquellos features que cumplen el filtro: dibujado en el mapa, recorrido por sus features, etc.
+
+La segunda forma de usar un filtro es **ejecutándolo sobre un array de features**. Eso nos devolverá una lista únicamente con los features que cumplen el filtro. Más adelante se mostrarán ejemplos de ambos casos.
 
 Los filtros actualmente implementados son:
 
@@ -23,7 +27,7 @@ Mediante los filtros _M.filter.AND_ y _M.filter.OR_ podemos encadenar tantos fil
 ``` javascript
 let mapajs = M.map({
    container: "map",
-   wmcfile: "callejero",
+   wmcfile: "mapa",
    controls: ["layerswitcher"]
  });
 
@@ -35,14 +39,26 @@ let lyProvincias = new M.layer.WFS({
    geometry: 'MPOLYGON'
  });
 
-//Filtro por atributo nombre
-let filter = M.filter.OR(
+mapajs.addLayers(lyProvincias);
+
+lyProvincias.on(M.evt.LOAD, () => {
+
+   //Filtro por atributo nombre
+   let filter = M.filter.OR(
                      [M.filter.EQUAL("nombre", "Sevilla"),
                       M.filter.EQUAL("nombre", "Málaga")]);
-lyProvincias.setFilter(filter); 
-//lyProvincias.removeFilter(); eliminar el filtro
 
-mapajs.addLayers(lyProvincias);
+   // Si quiero aplicar el filtro a la capa sobre el mapa:
+   lyProvincias.setFilter(filter); 
+
+   // Si solo quiero obtener los features que cumplen el filtro,
+   // Sin afectar a la capa:
+   let featuresFiltrados = filter.execute(layer.getFeatures());
+
+   //lyProvincias.removeFilter(); eliminar el filtro
+
+});
+
 ```
 
 #### Filtros espaciales
@@ -52,15 +68,17 @@ Filtro | Descripción |
 _M.filter.spatial.CONTAIN_ | Comprueba que el un elemento A esté dentro de otro B
 _M.filter.spatial.DISJOINT_ | Comprueba que los elementos A y B no tengan ningún punto en común
 _M.filter.spatial.WITHIN_ | Comprueba que el elemento B esté dentro de A
-_M.filter.spatial.INTERSECT_ | Comprueba si los elementos A y B tienen puntos en común
+_M.filter.spatial.INTERSECT_ | Comprueba si los elementos A y B tienen puntos en común  
+
+Los filtros espaciales aceptan paŕametros en forma de Feature, o en forma de geometría GeoJSON.  
 
 > :bulb: <a> Para los filtros espaciales, se ha implementado la librería [jsts](http://bjornharrtell.github.io/jsts/). Esto permite acceder a ella y realizar multitud de operaciones espaciales adicionales.  [Ejemplo funcional](http://jsfiddle.net/sigcJunta/hmfukf9g/)</a>
 
 ``` javascript
 let mapajs = M.map({
-   container: "map",
-   wmcfile: "callejero",
-   controls: ["layerswitcher"]
+  container: "map",
+  wmcfile: "mapa",
+  controls: ["layerswitcher"]
 });
 
 var lyProvincias = new M.layer.WFS({
@@ -69,32 +87,52 @@ var lyProvincias = new M.layer.WFS({
   name: "Provincias",
   legend: "Provincias",
   geometry: 'MPOLYGON'
- });
+});
 
-var miFeature = new M.Feature("featurePrueba002", {
-  "type": "Feature",
-  "id": "prueba_pol_wfst.1985",
-  "geometry": {
-    "type": "Polygon",
-    "coordinates": [
+mapajs.addLayers(lyProvincias);
+lyProvincias.on(M.evt.LOAD, () => {
+
+  // Si queremos usar un feature
+  let miFeature = new M.Feature("featurePrueba002", {
+    "type": "Feature",
+    "id": "prueba_pol_wfst.1985",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [263770.72265536943, 4085361.4590256726],
+          [230910.00600234355, 4031901.3328427672],
+          [288293.77947248437, 4017678.0840030923],
+          [263770.72265536943, 4085361.4590256726]
+        ]
+      ]
+    },
+    "properties": {
+      "nombre": "feature2"
+    }
+  });
+  
+  // Si queremos una geometría:
+  let miGeometria = {
+    'type': 'Polygon',
+    'coordinates': [
       [
-        [263770.72265536943, 4085361.4590256726],
-        [230910.00600234355, 4031901.3328427672],
-        [288293.77947248437, 4017678.0840030923],
-        [263770.72265536943, 4085361.4590256726]
+        [251853, 4200334],
+        [326894, 4200334],
+        [326894, 4129217],
+        [251853, 4129217],
+        [251853, 4200334]
       ]
     ]
-  },
-  "properties": {
-    "nombre": "feature2"
-  }
-});
-lyProvincias.addFeatures(miFeature);
-mapajs.addLayers(lyProvincias);
+  };
 
-//Filtro los features de la capa que intersecten con miFeature
-let filter = M.filter.spatial.INTERSECT(miFeature);
-lyProvincias.setFilter(filter);
+  //Filtro los features de la capa que intersecten con miFeature
+  let filter = M.filter.spatial.INTERSECT(miFeature);
+  // Si queremos usar GeoJSON
+  //let filter = M.filter.spatial.INTERSECT(miGeometria);
+  lyProvincias.setFilter(filter);
+
+});
 
 ```
 Aquí puede verse un [ejemplo funcional](http://jsfiddle.net/sigcJunta/836zbqLp/)
