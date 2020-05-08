@@ -29,8 +29,10 @@ Definido por una url, el servicio puede ofrecer una o muchas capas, individuales
 ```    
 O combinación de ambos métodos, como [en este ejemplo funcional](http://jsfiddle.net/sigcJunta/8pxdf1ea/).  
 
-Los parámetros **url** y **name** especifican la url del servicio y el nombre de la capa en el mismo. Los otros parámetros indican:  
-* **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
+Donde:  
+* **url**: Url del servicio.
+* **name**: Nombre de la capa, **debe ser único en el mapa**.
+* **legend**: Nombre a mostrar en el árbol de contenidos, si usamos uno.  
 * **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
 * **tiled**: '_true_' si queremos dividir la capa en tiles, '_false_' en caso contrario.  
 
