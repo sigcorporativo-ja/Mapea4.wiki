@@ -21,6 +21,10 @@ var miWmc = new M.layer.WMC({
 });
 mapajs.addWMC(miWmc);
 ```  
+Donde:  
+* **url**: Url de acceso al fichero.
+* **name**: Nombre que se mostrará en el selector de contextos de mapa.  
+
 [Ejemplo funcional en JSFiddle](http://jsfiddle.net/9m0evedb/)
 
 **Personalización de capas**  
