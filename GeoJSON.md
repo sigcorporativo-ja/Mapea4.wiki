@@ -46,8 +46,8 @@ mapajs.addLayers(new M.layer.GeoJSON({
 > :warning: <a> Cuando se define completamente una capa GeoJSON en dicho formato, y se incluyen sus features, el crs de la capa no tiene por qué coincidir con el del mapa, siempre que sea uno de los que ya están <a href="https://github.com/sigcorporativo-ja/Mapea4/blob/master/mapea-js/src/impl/ol/js/projections.js" target="_blank">predefinidos</a>. En ese caso, Mapea se encargará de reproyectar las coordenadas de cada feature automáticamente. En el caso de no especificar crs en el GeoJSON, se entenderá que usa el establecido por defecto en el estándar: EPSG:4326 </a>
 
 Donde:
-* **name**: nombre de la capa en la leyenda.   
-* **source**: el propio GeoJSON, incluyendo el de los features que pueda incluir **en dicho formato**.  
+* **name**: Nombre de la capa, será el mostrado en la leyenda. **Debe ser único en el mapa**.   
+* **source**: El propio GeoJSON, incluyendo el de los features que pueda incluir **en dicho formato**.  
 * **extract**: _opcional_ Activa la consulta por click en el feature.  
 
 También es posible crear una capa vacía:
@@ -92,8 +92,8 @@ var layer = new M.layer.GeoJSON(
 mapajs.addLayers(layer);
 ```
 Donde:
-* **name**: nombre de la capa en la leyenda.   
-* **url**: url del fichero o servicio que genera el GeoJSON.   
+* **name**: Nombre de la capa, será el mostrado en la leyenda. **Debe ser único en el mapa**.   
+* **url**: Url del fichero o servicio que genera el GeoJSON.   
 * **extract**: _opcional_ Activa la consulta por click en el feature.
 
 Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo **extract** a _false_, para que no sólo se active nuestro manejador.
