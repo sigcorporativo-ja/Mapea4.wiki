@@ -83,7 +83,17 @@ mapajs.getMapImpl().on('click',function(e){
 });
 ```
 Ejemplo de uso: http://jsfiddle.net/sigcJunta/uh3gp5h1/  
-***
+***  
+**M.utils**  
+La clase M.utils contiene múltiples funciones de utilidad, como las siguientes:  
+
+**getOpacityFromRgba** y **getRgba**  
+_getOpacityFromRgba_ obtiene la transparencia de un valor rgba. Esto facilita su aplicación como opacidad en la simbología de Mapea, que sigue el estándar SLD, en escenarios donde se use un componente que trabaje en rgba. El proceso inverso lo realiza la función _getRgba_:
+```javascript  
+let opacity = M.utils.getOpacityFromRgba("rgba(255,0,0,0.5)"); //0.5
+let rgba = M.utils.getRgba("#FF0000",0.5); //rgba(255,0,0,0.5)
+```
+
 **beautifyString**  
 Una operación muy frecuente a realizar en los visores de mapas es el formateo de campo o atributos de las capas para hacerlos más legibles en operaciones como identify. La función **M.utils.beautifyString** ofrece precisamente eso, aplicando las siguientes operaciones:  
 
