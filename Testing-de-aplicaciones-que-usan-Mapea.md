@@ -17,7 +17,7 @@ module.exports = {
   transform: {
     '\\.(js|jsx)?$': 'babel-jest',
   },
-  testPathIgnorePatterns: ['/node_modules/', '/mapea/', '/build/'],
+  testPathIgnorePatterns: ['/node_modules/', '/lib/', '/build/'],
   setupFiles: ['<rootDir>/jest-globals.js'],
 }
 ```
