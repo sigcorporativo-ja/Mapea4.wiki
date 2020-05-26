@@ -26,3 +26,4 @@
 [**Mapea iframe**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Mapea-iframe)  
 [**Solución de problemas**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Solucion-de-problemas)  
 [**Mapea con ES Modules**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Mapea-con-ES-Modules)
+[**Testing de aplicaciones**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Testing-de-aplicaciones-que-usan-Mapea)
