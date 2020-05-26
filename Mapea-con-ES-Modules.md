@@ -3,8 +3,8 @@ A día de hoy, es muy común realizar los desarrollos en base a "módulos", impo
 De todas formas, si se está acometiendo un desarrollo con ES Modules y se necesita importar Mapea a modo de módulo, puede hacerse importando la librería de forma completa. Para ello, es necesario realizar un _import_ del minificado y su configuración. De esta forma tendremos disponible en la variable _M_ (o _window.M_ al ser global) toda la funcionalidad de Mapea
 
 ```javascript
-import './lib/mapea/mapea-core/mapea-5.1.0.ol.min'
-import './lib/mapea/mapea-core/configuration-5.1.0'
+import './lib/mapea/mapea-5.1.0.ol.min'
+import './lib/mapea/configuration-5.1.0'
 
 //En M o window.M tendremos toda la funcionalidad de Mapea
 let map = M.map({
