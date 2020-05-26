@@ -4,7 +4,7 @@ Para ello, vamos a detallar la configuración necesaria para realizar dichos tes
 
 ## Testing con Jest
 
-Lo primero a tener en cuenta es que no dispondremos de un DOM real, por lo que Jest usará JSDOM para construir nuestra aplicación. JSDOM no tiene soporte directo de canvas, así que será necesario instalar esta dependencia en nuestra aplicación:
+Lo primero a tener en cuenta es que no dispondremos de un DOM real, por lo que Jest usará JSDOM para construir nuestra aplicación. JSDOM no tiene soporte directo de canvas, así que será necesario instalar esta dependencia, además del propio jest y otras necesarias según el proyecto (babel, etc.) en nuestra aplicación:
 ```bash
 npm install --save-dev canvas
 ```
