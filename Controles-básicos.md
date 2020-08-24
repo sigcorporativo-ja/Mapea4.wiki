@@ -47,6 +47,8 @@ mapajs.addControls(new M.control.GetFeatureInfo(
  'gml', 
  {buffer: 1000}));
 ``` 
+- **rotate** (v5.1.0+): Añade una brújula que permite rotar el mapa, y reestablecer el norte pinchando en la misma.  
+
 Los controles también pueden activarse o desactivarse por código:
 ```javascript
 var ctrlLocation = mapajs.getControls({name:'location'})[0];
