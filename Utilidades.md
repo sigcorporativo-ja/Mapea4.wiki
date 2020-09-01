@@ -16,7 +16,7 @@ M.dialog.info('Mensaje informativo').then(function(){
 ***
   
 **Popups**  
-El mapa dispone de un objeto Popup que puede gestionarse de la siguiente manera:  
+Los popups representan bocadillos, asociados a unas coordenadas, que ofrecen información al usuario, por ejemplo cuando se pincha en un punto del mapa donde existe información vectorial. El objeto Popup puede gestionarse de la siguiente manera:  
 ```javascript  
 // Acceso
 var popup = mapajs.getPopup();
@@ -42,6 +42,12 @@ Necesitamos una pestaña con el contenido, y unas coordenadas para añadirlo al 
 });
 ```
 Un popup puede tener tantas pestañas como se desee.  
+
+v5.1.0+ Se puede además configurar Mapea para que los popups muestren un enlace "_**llévame allí**_" que abra la navegación google maps a las coordenadas seleccionadas. Para activar dicha acción:  
+```javascript  
+M.Popup.options.takeMeThere = true;
+```  
+
 doc API: [M.Popup](http://mapea4-sigc.juntadeandalucia.es/doc/M.Popup.html)  
 ***
 **Remote**
