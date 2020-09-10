@@ -42,7 +42,36 @@ let hijos = lyGroup.getChildren();
 // Sacar un elemento de la agrupación
 lyGroup.ungroup(provincias);
 
-// Activar o desactivar todas los elemetnos de la agrupación a la vez
+// Activar o desactivar todas los elementos de la agrupación a la vez
 lyGroup.setVisible(false);
 ``` 
-Los métodos _addChild, addChildren, deleteChild_ y _deleteChildren_ permiten gestionar los hijos o capas de una agrupación.
+Los métodos _addChild, addChildren, deleteChild_ y _deleteChildren_ permiten gestionar los hijos o capas de una agrupación.  
+
+:information_source: Requiere **v5.2.0+** de Mapea :information_source:  
+
+A partir de la v5.2.0 de Mapea, es posible **definir grupos de capas WMS dentro de los contextos de mapas WMC**.  
+
+```xml
+<General>
+   ...
+     <Extension>
+          ...
+          <ol:group xmlns:ol="http://openlayers.org/context" id="nivel0" title="Layers" orderInsideGroupDisplay="0">
+	     <ol:group id="GROUP_363" title="Divisones" orderInsideGroupDisplay="1" />
+	     <ol:group id="GROUP_364" title="Infraestructuras" orderInsideGroupDisplay="0" />
+          </ol:group>
+     </Extension>		
+   ...
+ </General>
+ <LayerList>
+     <Layer hidden="0" queryable="1">
+	...
+        <Extension>
+	   ...
+	   <ol:groupDisplayLayerSwitcher xmlns:ol="http://openlayers.org/context">GROUP_364</ol:groupDisplayLayerSwitcher>
+	   <ol:orderInsideGroupDisplayLayerSwitcher xmlns:ol="http://openlayers.org/context">1</ol:orderInsideGroupDisplayLayerSwitcher>
+        </Extension>
+	...
+     </Layer>
+ </LayerList>
+```
