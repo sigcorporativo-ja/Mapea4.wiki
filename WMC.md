@@ -76,6 +76,11 @@ mapajs.on(M.evt.COMPLETED, function(evt) {
 
 **Otras capas**  
 
-Un mapa puede combinar wmc y capas (WMS, WFS, etc.) tanto como quiera. Al cambiar de contexto, seguirán respetándose las capas que se han añadido externamente al mismo.
+Un mapa puede combinar wmc y capas (WMS, WFS, etc.) tanto como quiera. Al cambiar de contexto, seguirán respetándose las capas que se han añadido externamente al mismo.  
+
+**Grupos de capas**  
+
+Las capas definidas en un WMC pueden agruparse en grupos, en la sección [Grupos de Capas](https://github.com/sigcorporativo-ja/Mapea4/wiki/LayerGroup) se describe cómo.   
+
 
 doc API: [M.layer.WMC](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.WMC.html)
