@@ -9,7 +9,7 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 <script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/js/mapea-x.y.z.ol.min.js"></script>
 <script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/js/configuration-x.y.z.js"></script>
 ```
-Donde _x.y.z_ es el número de la versión a integrar. La versión más reciente es la **5.1.0**  
+Donde _x.y.z_ es el número de la versión a integrar. La versión más reciente es la **5.2.0**  
   
 2.- Añade un elemento _div_ donde quieras que se muestre el mapa, asignándole un _id_:
 ```html
@@ -39,4 +39,4 @@ function mifuncion(json) {
   mapajs.addControls(['scale', 'location', 'layerswitcher']);
 }
 ```
-[JSFiddle](http://jsfiddle.net/sigcJunta/hzrmo3pf/)  
+[JSFiddle](https://jsfiddle.net/sigcJunta/hzrmo3pf/)  
