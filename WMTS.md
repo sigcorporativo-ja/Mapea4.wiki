@@ -1,6 +1,6 @@
 **WMTS** (**W**eb **M**ap **T**ile **S**ervice) es un [estándar OGC](http://www.opengeospatial.org/standards/wmts) para servir información geográfica en forma de tiles pregenerados a unas resoluciones específicas. Mapea permite visualizar este tipo de capas. 
 
-1.- Añadiéndolas en el constructor del mapa  
+1.- Añadiéndolas como una cadena simialr al api rest:  
 ``` javascript
   mapajs = M.map({
     container: "map",
@@ -9,9 +9,10 @@
     zoom: '4',
     controls: ['layerswitcher']
   });
-```
+``` 
+Donde se especifica el tipo de capa, la url del servicio, el nombre de la capa en el servicio, el matrix set correspondiente, y el nombre a mostrar en el TOC.
 
-2.- Con el método correspondiente:  
+2.- O con la clase javascript:  
 ``` javascript
   var layer = new M.layer.WMTS({
     url: "http://www.ideandalucia.es/geowebcache/service/wmts",
@@ -23,7 +24,7 @@
     format: 'image/png'
   });
 
-  mapajs.addWMTS(layer);
+  mapajs.addLayers(layer);
 ```
 Donde:  
 * **url**: Url del servicio WMTS.
@@ -32,6 +33,34 @@ Donde:
 * **legend**: Nombre que mostrará la capa en el árbol de contenido, si existe.
 * **format**: Opcionalmente, el formato en el que solicitar la imagen
 
-[Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/L8hrootd/)
+[Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/L8hrootd/)  
+
+:information_source: Requiere **v5.2.0+** de Mapea :information_source:  
+
+Es posible reutilizar el Capabilities de un servicio WMTS que ya tengamos en una capa para crear otras capas que existan también en el mismo servicio, evitando así la necesidad de volver a solicitar el Capabilities:  
+
+``` javascript
+let layer1 = new M.layer.WMTS({
+   url: "http://www.ideandalucia.es/geowebcache/service/wmts",
+   name: "toporaster",
+   matrixSet: "EPSG:25830",
+   legend: "Toporaster"
+ });
+
+ // Capabilities general para todas las demas capas del servicio WMTS
+ let capabilitiesGeneral = layer1.getCapabilities();
+
+ // Otra capa WMTS del mismo servicio WMTS
+  let layer2 = new M.layer.WMTS({
+    url: "http://www.ideandalucia.es/geowebcache/service/wmts",
+    name: "orto_2010-11",
+    matrixSet: "EPSG:25830",
+    legend: "orto_2010-11"
+  },
+  {capabilities: capabilitiesGeneral});
+
+  mapajs.addLayers(layer2);
+```  
+[Ejemplo funcional en JSFiddle](https://jsfiddle.net/sigcJunta/axgst7om/)  
 
 Doc API: [M.layer.WMTS](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.WMTS.html)
