@@ -21,9 +21,7 @@ var layerOL = layerMapea.getImpl().getOL3Layer();
 En el desarrollo de una página web que accede y manipula directamente los objetos de la librería de mapas base, se recomienda que el código que lo hace se encuentre claramente independizado del resto, aplicando un enfoque **fachada/implementación**, de manera que sea fácil identificarlo en el caso de que se tenga que tratar. Es por ejemplo lo que se hace en los plugins de Mapea.  
 
 ## **versionado**  
-El acceso directo a la librería base explicado anteriormente puede tener implicaciones si Mapea actualiza la versión de dicha librería a una que no sea retrocompatible consigo misma.  
-
-Existe la posibilidad de fijar una versión x.y.z específica de Mapea, añadiendo la versión al nombre del recurso. Por ejemplo, para usar la versión 4.0.3:  
+El acceso directo a la librería base explicado anteriormente puede tener implicaciones si Mapea actualiza la versión de dicha librería a una que no sea retrocompatible consigo misma. Para evitarlo, se fija una versión x.y.z específica de Mapea en el nombre de los recursos que importamos. Por ejemplo, para usar la versión 4.0.3:  
 ```javascript 
 <!-- fichero estilos -->
 <link href="https://mapea4-sigc.juntadeandalucia.es/assets/css/mapea-4.0.3.ol.min.css" rel="stylesheet" />
@@ -32,7 +30,7 @@ Existe la posibilidad de fijar una versión x.y.z específica de Mapea, añadien
 <script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/js/mapea-4.0.3.ol.min.js"></script>
 <script type="text/javascript" src="https://mapea4-sigc.juntadeandalucia.es/js/configuration-4.0.3.js"></script>
 ```  
-La siguiente tabla muestra las versiones de la librería base asociadas a cada versión de Mapea:  
+La siguiente tabla muestra las versiones de la librería base asociadas a versiones de Mapea. Solo se incluyen las versiones de Mapea que implican cambio en la versión de la librería base, de modo que una versión de Mapea que no se encuentre en la tabla tendrá asociada la misma librería base que la primera versión inferior de Mapea que sí se encuentre:  
 
 Mapea | Open Layers
 ---|---
