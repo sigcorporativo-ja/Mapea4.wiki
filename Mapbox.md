@@ -5,7 +5,7 @@ var mapajs = M.map({
   container: "map",
   layers: [new M.layer.Mapbox({
     url: "https://api.mapbox.com/v4/",
-    name: "mapbox.streets",
+    name: "mapbox.satellite",
     accessToken: "xxxxxx",
     legend: "Calles"
   })],
