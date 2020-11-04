@@ -56,7 +56,9 @@ let estiloPoint = new M.style.Point({
 let estiloPoint = new M.style.Point({
   label: {
     text: function(feature,map) {
-      return feature.getAttribute('nombre').trim();
+      if(map.getScale() > 600000){
+        return feature.getAttribute('nombre').trim();
+      }
     }
 ...
 ```  
