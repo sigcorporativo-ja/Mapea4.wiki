@@ -1,4 +1,4 @@
-Con Mapea4 se pueden establecer **filtros** que permiten comprobar si los elementos (features) cumplen o no con determinadas condiciones. Los filtros pueden aplicarse de dos formas diferentes: 
+Con Mapea se pueden establecer **filtros** que permiten comprobar si los elementos (features) cumplen o no con determinadas condiciones. Los filtros pueden aplicarse de dos formas diferentes: 
 
 Lo más común es **aplicarlos sobre capas vectoriales del mapa**, de modo que apliquen a los features de la misma. Estos filtros se ejecutan **en memoria**, es decir, estando la capa cargada ya con todos sus features en el cliente, establecer un filtro **no supone realizar ninguna nueva petición al servidor**. 
 
