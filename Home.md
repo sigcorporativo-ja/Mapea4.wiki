@@ -1,4 +1,4 @@
-**Bienvenido a la wiki de Mapea4!**
+**Bienvenido a la wiki de Mapea!**
 
 Mapea es una línea de trabajo del SIG Corporativo de la Junta de Andalucía que ofrece al usuario la posibilidad de construir visualizadores de mapas de manera sencilla, basados en tecnología Open Source, para integrarlos en sus páginas y aplicaciones web.
   
