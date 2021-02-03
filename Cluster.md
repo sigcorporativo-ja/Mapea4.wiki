@@ -61,6 +61,7 @@ Parámetro | Descripción
 **ranges** | {Array\<Object\>} - array de objetos con el valor mínimo, el máximo y un _M.style.Point_
 **animated** | {boolean} - booleano que indica si se quiere animación o no al desplegar el cluster
 **hoverInteraction** | {boolean} - booleano que indica si se quiere mostrar el polígono que engloba los elementos al situarse sobre el cluster
+**selectInteraction** | {boolean} - booleano que indica si se quiere que al pinchar en un cluster se abra el abanico de puntos o no, por defecto true.
 **displayAmount** | {boolean} - booleano que indica si se muestra el número de elementos que componen el cluster
 **maxFeaturesToSelect** | {number} - Número máximo de elementos agrupados a partir de los cuales, al hacer click, se hará zoom en lugar de desplegar el cluster
 **distance** | {number} - distancia (en píxeles) de agrupación de elementos
