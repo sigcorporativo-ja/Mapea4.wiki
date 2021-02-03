@@ -44,7 +44,7 @@ let clusterOptions = {
     animated: true,
     hoverInteraction: true,
     displayAmount: true,
-    selectedInteraction: true,
+    selectInteraction: true,
     distance: 80,
     label: {          
      font: 'bold 19px Comic Sans MS', 
