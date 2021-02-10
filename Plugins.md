@@ -14,7 +14,6 @@ Plugin | Descripción
 [printer](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/printer) | Impresión en alta resolución del mapa
 [searchstreet](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/searchstreet) | Buscador de vías y portales  
 [searchstreetgeosearch](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/searchstreetgeosearch) | Integra el plugin de geosearch y el de searchstreet, permitiendo realizar búsquedas naturales  
-[streetview](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/streetview) | Permite visualizar la posición mediante el servicio StreetView de Google
 [wfstcontrols](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/wfstcontrols) | Herramientas de edición WFST
 
 En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.  
