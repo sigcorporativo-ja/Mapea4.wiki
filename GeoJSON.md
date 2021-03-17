@@ -100,4 +100,4 @@ Si se desea personalizar un manejador propio para mostrar un popup o label al ha
 
 [Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/5f84ubdy/)  
 
-Doc API: [M.layer.GeoJSON](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.GeoJSON.html)
+Doc API: [M.layer.GeoJSON](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_layer_GeoJSON-GeoJSON.html)
