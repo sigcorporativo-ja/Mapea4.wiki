@@ -78,4 +78,4 @@ El ejemplo anterior crearía peticiones getFeatures que incluirían los parámet
 http://...?request=getFeature&....&parametro1=valor1&parametro2=valor2
 ```  
 
-Doc API: [M.Layer.WFS](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.WFS.html)
+Doc API: [M.Layer.WFS](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_layer_WFS-WFS.html)
