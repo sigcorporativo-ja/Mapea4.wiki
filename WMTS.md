@@ -63,4 +63,4 @@ let layer1 = new M.layer.WMTS({
 ```  
 [Ejemplo funcional en JSFiddle](https://jsfiddle.net/sigcJunta/axgst7om/)  
 
-Doc API: [M.layer.WMTS](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.WMTS.html)
+Doc API: [M.layer.WMTS](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_layer_WMTS-WMTS.html)
