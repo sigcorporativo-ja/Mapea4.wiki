@@ -176,4 +176,4 @@ let mapajs = M.map({
 
 
 
-Documentación API: [M.filter](http://mapea4-sigc.juntadeandalucia.es/doc/M.filter.html)
+Documentación API: [M.filter](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_filter_.html)
