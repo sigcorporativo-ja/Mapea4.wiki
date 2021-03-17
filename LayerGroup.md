@@ -74,4 +74,7 @@ A partir de la v5.2.0 de Mapea, es posible **definir grupos de capas WMS dentro 
 	...
      </Layer>
  </LayerList>
-```
+```  
+
+
+Documentación API: [M.layer.LayerGroup](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_layer_LayerGroup-LayerGroup.html)
