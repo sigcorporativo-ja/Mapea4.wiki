@@ -83,4 +83,4 @@ Un mapa puede combinar wmc y capas (WMS, WFS, etc.) tanto como quiera. Al cambia
 Las capas definidas en un WMC pueden agruparse en grupos, en la sección [Grupos de Capas](https://github.com/sigcorporativo-ja/Mapea4/wiki/LayerGroup) se describe cómo.   
 
 
-doc API: [M.layer.WMC](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.WMC.html)
+doc API: [M.layer.WMC](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_layer_WMC-WMC.html)
