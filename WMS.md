@@ -53,4 +53,4 @@ Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de di
 ```   
 Los métodos de mapa _getWMS(layer)_ y _removeWMS(layer)_ permiten gestionar las capas WMS existentes.
 
-doc API: [M.layer.WMS](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.WMS.html)
+doc API: [M.layer.WMS](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_layer_WMS-WMS.html)
