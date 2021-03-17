@@ -55,4 +55,4 @@ Algunas indicaciones respecto a la simbología de los KML:
 ```
 Ejemplo de estilo que reduce a la mitad el tamaño del icono, y elimina el etiquetado.  
 
-doc API: [M.layer.KML](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.KML.html)
+doc API: [M.layer.KML](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_layer_KML-KML.html)
