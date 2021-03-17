@@ -56,4 +56,4 @@ console.log(plugin.getMetadata());
 }
 ```  
 
-doc API: [M.Plugin](http://mapea4-sigc.juntadeandalucia.es/doc/M.Plugin_.html)
+doc API: [M.Plugin](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_Plugin-Plugin.html)
