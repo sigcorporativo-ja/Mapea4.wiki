@@ -35,16 +35,18 @@ mvt.setStyle(estilo);
 Sin embargo, por su estructura interna en la que los features pueden estar fraccionados y formar parte de diferentes teselas, cargados o no en el mapa, este tipo de capas no soporta simbología temática. Aún así, mediante el uso de funciones, es posible definir una simbología basada en los atributos de los features:
 
 ``` javascript
+// Array que contiene los colores a aplicar
+let relleno = [];
+relleno.Huelva = '#e0bafc';
+relleno.Sevilla = '#ff3333';
+...
+
 // La capa mvt contiene las provincias, con sus nombres en el atributo "provincia"
 mvt.setStyle(new M.style.Polygon({
   fill: {
     color: function(feature,map) {
       // Definimos una simbologia en funcion del valor de un atributo
-      if(feature.getAttribute('provincia') == 'Sevilla'){
-        return fill[feature.getAttribute('provincia')];
-      } else {
-        return '#e0bafc';
-      }
+      return relleno[feature.getAttribute('provincia')];
     },
     opacity: 0.7
   },
@@ -53,7 +55,5 @@ mvt.setStyle(new M.style.Polygon({
     width: 0.5
   }
 }));
-// Este mecanismo puede optimizarse usando arrays cuyas claves sean los valores
-// de los atributos y almacenen los valores de sus simbologías asociadas
 ``` 
 
