@@ -12,7 +12,7 @@ const proj32630 = {
 
 M.projection.addProjections(proj32630);
 ```
-La página [https://spatialreference.org/](https://spatialreference.org/) ofrece información sobre múltiples proyecciones.
+Las páginas [https://epsg.io](https://epsg.io) y [https://spatialreference.org](https://spatialreference.org) ofrecen información sobre múltiples proyecciones.
 
 De esta manera, se podría por ejemplo definir una capa GeoJSON cuyos features tuvieran coordenadas en EPSG:32630, y visualizarla en un mapa EPSG:25830, al ser posible la reproyección automática entre ambos sistemas, al tener ambos registrados.
 
