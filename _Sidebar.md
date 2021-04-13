@@ -11,6 +11,8 @@
 &nbsp;&nbsp;&nbsp;[&#8226; Puntos](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Point), [Líneas](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Line), [Polígonos](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Polygon)  
 &nbsp;&nbsp;&nbsp;[&#8226; Coropletas](https://github.com/sigcorporativo-ja/Mapea4/wiki/Coropletas), [Proporcional](https://github.com/sigcorporativo-ja/Mapea4/wiki/Proporcional), [Categorías](https://github.com/sigcorporativo-ja/Mapea4/wiki/Categorías), [Estadísticos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Estadísticos), [Mapas de Calor](https://github.com/sigcorporativo-ja/Mapea4/wiki/Heatmap)  
 &nbsp;&nbsp;&nbsp;[&#8226; Cluster](https://github.com/sigcorporativo-ja/Mapea4/wiki/Cluster), [Composición](https://github.com/sigcorporativo-ja/Mapea4/wiki/Composite)  
+&nbsp;**> Otros formatos**  
+[GeoPackage](https://github.com/sigcorporativo-ja/Mapea4/wiki/Geopackage), [MBtiles](https://github.com/sigcorporativo-ja/Mapea4/wiki/MBtiles)  
 &nbsp;[**> Grupos de capas**](https://github.com/sigcorporativo-ja/Mapea4/wiki/LayerGroup)  
 &nbsp;[**> Controles básicos**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos)  
 &nbsp;[**> Opciones**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones)  
