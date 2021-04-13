@@ -22,7 +22,7 @@ mapajs = M.map({
    container:"map"
 });
 ```
-Como no hemos especificado qué datos o capas queremos ver, por defecto Mapea muestra el **Callejero Digital de Andalucía Unificado**, consulta otras secciones de esta wiki para ver cómo cambiarlo y mostrar la información geográfica que quieras. El resultado podemos verlo en el siguiente código funcional:  [Mapea4 básico](http://jsfiddle.net/sigcJunta/t8d0safo/)  
+Como no hemos especificado qué datos o capas queremos ver, por defecto Mapea muestra el **Callejero Digital de Andalucía Unificado**, consulta otras secciones de esta wiki para ver cómo cambiarlo y mostrar la información geográfica que quieras. El resultado podemos verlo en el siguiente código funcional:  [Mapea4 básico](https://jsfiddle.net/sigcJunta/t8d0safo/)  
 
 **JSONP**
 
