@@ -51,6 +51,6 @@ Los paneles son contendores directos de [controles](https://github.com/sigcorpor
  ```
 
 
-[Ejemplo en jsFiddle](http://jsfiddle.net/sigcJunta/d26r3v74/)
+[Ejemplo en jsFiddle](https://jsfiddle.net/sigcJunta/d26r3v74/)
 
 Doc API: [M.ui.Panel](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_ui_Panel-Panel.html)
