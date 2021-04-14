@@ -40,7 +40,7 @@ Parámetro | Descripción
 
 > :bulb: Los estilos deben corresponder al tipo de geometría de la capa  
 
-[Ejemplo funcional](http://jsfiddle.net/sigcJunta/nj41cgzu/)  
+[Ejemplo funcional](https://jsfiddle.net/sigcJunta/nj41cgzu/)  
 
 No es necesario especificar estilo para todos los diferentes valores que pueda adoptar el atributo 'attributeName':  
 * Si el valor del atributo de un feature no aparece en la lista de categoryStyles, ese feature se pintará con la simbología por defecto que tenga la capa.  
