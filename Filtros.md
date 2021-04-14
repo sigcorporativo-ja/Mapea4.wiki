@@ -135,7 +135,7 @@ lyProvincias.on(M.evt.LOAD, () => {
 });
 
 ```
-Aquí puede verse un [ejemplo funcional](http://jsfiddle.net/sigcJunta/836zbqLp/)
+Aquí puede verse un [ejemplo funcional](https://jsfiddle.net/sigcJunta/836zbqLp/)
 
 También se ofrece la posibilidad de transformar cualquier de estos filtros al estándar CQL, por si se quiere hacer uso de filtrado desde el servidor
 
@@ -172,7 +172,7 @@ let mapajs = M.map({
  lyProvincias.setFilter(filter);
 ```
 
-[Ejemplo filtro personalizado](http://jsfiddle.net/sigcJunta/zLm0bd60/)
+[Ejemplo filtro personalizado](https://jsfiddle.net/sigcJunta/zLm0bd60/)
 
 
 
