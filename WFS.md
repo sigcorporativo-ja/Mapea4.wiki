@@ -35,7 +35,7 @@ Donde:
 * **cql**: _Opcional_ - Sentencia CQL para filtrar los features. El método _setCQL(cadena_cql)_ refresca la capa aplicando el nuevo predicado CQL que reciba.  
 * **version**: _Opcional_ - Versión del estandar a usar. Por defecto es 1.0.0.  
 
-[Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/7uabpz1z/)  
+[Ejemplo funcional en JSFiddle](https://jsfiddle.net/sigcJunta/7uabpz1z/)  
 
 > :bulb: <a> Una capa WFS puede ser editada si el servidor tiene habilitadas las operaciones transaccionales sobre la misma. Consulta el plugin de **edición WFST** de Mapea para saber más. </a>  
   
@@ -53,7 +53,7 @@ lAguasSupRediam = new M.layer.WFS({
   describeFeatureTypeOutputFormat: 'geojson'
 });
 ```
-[Ejemplo outputFormat en JSFiddle](http://jsfiddle.net/sigcJunta/yomm68uk/)   
+[Ejemplo outputFormat en JSFiddle](https://jsfiddle.net/sigcJunta/yomm68uk/)   
 
 **Parámetros vendor**  
 Algunos servidores de mapas son capaces de procesar en las peticiones OGC parámetros adicionales propios, conocidos como *vendor parameters*. En las capas WFS podemos especificar cualquier parámetro de este tipo si lo incluimos dentro de la estructura correspondiente en el segundo parámetro del constructor: 'vendor -> request OGC asociado -> parametro:valor', por ejemplo:  
