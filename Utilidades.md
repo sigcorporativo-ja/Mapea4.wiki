@@ -48,7 +48,7 @@ v5.1.0+ Se puede además configurar Mapea para que los popups muestren un enlace
 M.Popup.options.takeMeThere = true;
 ```  
 
-doc API: [M.Popup](http://mapea4-sigc.juntadeandalucia.es/doc/M.Popup.html)  
+doc API: [M.Popup](https://mapea4-sigc.juntadeandalucia.es/doc/M.Popup.html)  
 ***
 **Remote**
 
@@ -88,7 +88,7 @@ mapajs.getMapImpl().on('click',function(e){
   M.remote.post(url, request).then(res => console.log(JSON.parse(res.text)))
 });
 ```
-Ejemplo de uso: http://jsfiddle.net/sigcJunta/uh3gp5h1/  
+Ejemplo de uso: https://jsfiddle.net/sigcJunta/uh3gp5h1/  
 ***  
 **M.utils**  
 La clase M.utils contiene múltiples funciones de utilidad, como las siguientes:  
