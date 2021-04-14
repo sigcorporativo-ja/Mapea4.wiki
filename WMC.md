@@ -25,7 +25,7 @@ Donde:
 * **url**: Url de acceso al fichero.
 * **name**: Nombre que se mostrará en el selector de contextos de mapa.  
 
-[Ejemplo funcional en JSFiddle](http://jsfiddle.net/9m0evedb/)
+[Ejemplo funcional en JSFiddle](https://jsfiddle.net/9m0evedb/)
 
 **Personalización de capas**  
 En el ejemplo funcional del jsfiddle aterior, si navegamos por el mapa y nos vamos acercando, podremos ver como hay capas que aparecen/desaparecen según la escala, como es el caso de las calles y los portales, que no tienen sentido mostrar en escalas pequeñas. Esto es posible como comentábamos gracias al uso de _maxScaleDenominator_ y _minScaleDenominator_ dentro del wmc.
