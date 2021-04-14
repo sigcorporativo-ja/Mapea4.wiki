@@ -67,7 +67,7 @@ También es posible no definir un estilo, en cuyo caso se representará el símb
 let styleProp = new M.style.Proportional('tot_ibi', 5, 20);
 ```
 
-[Ejemplo funcional](http://jsfiddle.net/sigcJunta/vw4vs949/)  
+[Ejemplo funcional](https://jsfiddle.net/sigcJunta/vw4vs949/)  
 
 Igualmente, **se puede definir una función personalizada** para su uso como generadora de los niveles proporcionales, a través del método _.setProportionalFunction_, o añadiéndola como parámetro al constructor del estilo proporcional después del  parámetro de estilo.
 
