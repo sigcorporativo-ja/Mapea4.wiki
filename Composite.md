@@ -56,4 +56,4 @@ let composite = estilo_cluster.add(estilo_base);
 // Y asignamos a la capa la composicion creada
 campamentos.setStyle(composite);
 ```
-[Pruébalo en JSFiddle](http://jsfiddle.net/sigcJunta/bd18g49z/)
+[Pruébalo en JSFiddle](https://jsfiddle.net/sigcJunta/bd18g49z/)
