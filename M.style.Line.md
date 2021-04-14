@@ -83,4 +83,4 @@ let line = new M.style.Line({
 ```
 > :bulb: Para las capas lineales, Mapea aplica el estilo por defecto _M.style.Line.DEFAULT_. Para cambiarlo, basta con redefinir dicha constante y asignarle el estilo deseado.  
 
-[Ejemplo funcional](http://jsfiddle.net/sigcJunta/sqbsgxy9/)
+[Ejemplo funcional](https://jsfiddle.net/sigcJunta/sqbsgxy9/)
