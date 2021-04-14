@@ -98,6 +98,6 @@ Donde:
 
 Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo **extract** a _false_, para que no sólo se active nuestro manejador.
 
-[Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/5f84ubdy/)  
+[Ejemplo funcional en JSFiddle](https://jsfiddle.net/sigcJunta/5f84ubdy/)  
 
 Doc API: [M.layer.GeoJSON](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_layer_GeoJSON-GeoJSON.html)
