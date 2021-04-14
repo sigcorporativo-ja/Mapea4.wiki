@@ -18,7 +18,7 @@ Ejemplo:
       gradient: ['blue', 'cyan', 'green', 'yellow', 'orange', 'red'],
     });
 ```  
-[Pruébalo en JSFiddle](http://jsfiddle.net/sigcJunta/8gr4pfkx/) 
+[Pruébalo en JSFiddle](https://jsfiddle.net/sigcJunta/8gr4pfkx/) 
 
 Los valores por defecto para los parámetros opcionales están establecidos en las siguientes constantes:  
 * M.style.Heatmap.DEFAULT_OPTIONS.radius = 10
