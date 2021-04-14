@@ -23,7 +23,7 @@ Parámetro | Descripción
 **lastColor** | {string} - color del rango superior (opcional)
 **quantification** | {M.style.quantification \| function()} - algoritmo de cuantificación y número de rangos. Puede ser una función personalizada o utilizar lo ya definidos ```M.style.quantification.JENKS(rangos)``` y ```M.style.quantification.QUANTILE(rangos)``` (opcional)
 
-> :bulb: Como se puede observar, el _firstColor_ y _lastColor_ van dentro de un array. Esto es para permitir poder definir tantos estilos (_M.style_) como rangos se quieran en lugar de pasar únicamente los colores extremos, ignorando en este caso los rangos pasados al algoritmo de cuantificación. [Ejemplo](http://jsfiddle.net/sigcJunta/5dwue5bn/)
+> :bulb: Como se puede observar, el _firstColor_ y _lastColor_ van dentro de un array. Esto es para permitir poder definir tantos estilos (_M.style_) como rangos se quieran en lugar de pasar únicamente los colores extremos, ignorando en este caso los rangos pasados al algoritmo de cuantificación. [Ejemplo](https://jsfiddle.net/sigcJunta/5dwue5bn/)
 
 Un ejemplo completo de un mapa de coropletas, construido con Mapea, sería tan sencillo como:
 ```javascript
@@ -66,4 +66,4 @@ var rangos_usuario = [10, 20, 30, 40, 50];
 let choropleth = new M.style.Choropleth("u_cod_prov", ["red", "blue"], () => rangos_usuario);
 layer.setStyle(choropleth);
 ```
-[Ver el ejemplo en funcionamiento](http://jsfiddle.net/sigcJunta/z6f68mLv)
+[Ver el ejemplo en funcionamiento](https://jsfiddle.net/sigcJunta/z6f68mLv)
