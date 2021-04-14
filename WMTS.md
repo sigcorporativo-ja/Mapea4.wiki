@@ -33,7 +33,7 @@ Donde:
 * **legend**: Nombre que mostrará la capa en el árbol de contenido, si existe.
 * **format**: Opcionalmente, el formato en el que solicitar la imagen
 
-[Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/L8hrootd/)  
+[Ejemplo funcional en JSFiddle](https://jsfiddle.net/sigcJunta/L8hrootd/)  
 
 :information_source: Requiere **v5.2.0+** de Mapea :information_source:  
 
