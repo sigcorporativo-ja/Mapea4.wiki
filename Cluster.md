@@ -68,7 +68,7 @@ Parámetro | Descripción
 **label** | {<Object\>} - Estilo opcional de la etiqueta de número de elementos de todos los rangos, si se muestra
 
 El estilo cluster, al no ser más que una forma de visualización, puede utilizarse en conjunción con otros estilos, por ejemplo con elementos categorizados, como puede verse en este 
-[ejemplo funcional](http://jsfiddle.net/sigcJunta/e8fs01gs/)
+[ejemplo funcional](https://jsfiddle.net/sigcJunta/e8fs01gs/)
 
 ### Vendor params
 Este conjunto de opciones está ligado a la implementación, por lo que se han separado de la configuración base. Actualmente solo existe la implementación de OpenLayers, por lo que los parámetros posibles serán:
