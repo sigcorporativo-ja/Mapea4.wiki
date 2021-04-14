@@ -1,12 +1,12 @@
 Mapea puede ser integrado en paǵinas web mediante el uso de iframes.
 A través del API REST se puede incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni en el ámbito de los SIG. Para ello únicamente es necesario que el usuario configure el mapa a visualizar a través de una URL:
 
-http://mapea4-sigc.juntadeandalucia.es/?wmcfile=callejero,cdau_satelite&controls=mouse,layerswitcher,overviewmap,scaleline,location&layers=WMS*Redes*http://www.ideandalucia.es/wms/mta400v_2008?*Redes_energeticas*true&getfeatureinfo=html
+https://mapea4-sigc.juntadeandalucia.es/?wmcfile=callejero,cdau_satelite&controls=mouse,layerswitcher,overviewmap,scaleline,location&layers=WMS*Redes*http://www.ideandalucia.es/wms/mta400v_2008?*Redes_energeticas*true&getfeatureinfo=html
 
 Esto puede integrarse directamente en un iframe, como se hacía anteriormente:
 
 ```html
-<iframe height="350px" width="500px" src="http://mapea4-sigc.juntadeandalucia.es/?wmcfile=callejero,cdau_satelite&controls=mouse,layerswitcher,overviewmap,scaleline,location&layers=WMS*Redes*http://www.ideandalucia.es/wms/mta400v_2008?*Redes_energeticas*true&getfeatureinfo=html"></iframe>
+<iframe height="350px" width="500px" src="https://mapea4-sigc.juntadeandalucia.es/?wmcfile=callejero,cdau_satelite&controls=mouse,layerswitcher,overviewmap,scaleline,location&layers=WMS*Redes*http://www.ideandalucia.es/wms/mta400v_2008?*Redes_energeticas*true&getfeatureinfo=html"></iframe>
 ```
 > :bulb: <a> En la mayoría de los mapas, puede utilizarse cualquier tamaño de iframe, pero para la correcta visualización y funcionamiento del mismo cuando hay bastantes controles, el tamaño mínimo de este iframe debe de ser width="600" height="400" </a>
 
@@ -28,7 +28,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
  <u>nombrePredefinido</u>: nombre de uno de los contextos predefinidos disponibles</td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?wmcfile=http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*mapa,cdau_satelite'>http://mapea4-sigc.juntadeandalucia.es/?wmcfile=http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*mapa,cdau_satelite</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?wmcfile=http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*mapa,cdau_satelite'>http://mapea4-sigc.juntadeandalucia.es/?wmcfile=http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*mapa,cdau_satelite</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>layers</b></td>
@@ -43,7 +43,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
  <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario </td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true'>http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true'>http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>zoom</b></td>
@@ -54,7 +54,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
             <td>- <u>nivelZoom</u>: número entero que indica el nivel de zoom a aplicar
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?zoom=6</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?zoom=6</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>center</b></td>
@@ -66,7 +66,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
  <u>dibujar chincheta</u>: 'false' para solo centrar y 'true' para dibujar una chincheta</td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?center=235061.9,4141933.04*true&zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?center=235061.9,4141933.04*true&zoom=6</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?center=235061.9,4141933.04*true&zoom=6'>https://mapea4-sigc.juntadeandalucia.es/?center=235061.9,4141933.04*true&zoom=6</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>label</b></td>
@@ -77,7 +77,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
             <td>- <u>texto</u>: texto a mostrar. soporta código html
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?label=texto con <b>html</b>'>http://mapea4-sigc.juntadeandalucia.es/?label=texto con \<b>html\</b></a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?label=texto con <b>html</b>'>https://mapea4-sigc.juntadeandalucia.es/?label=texto con \<b>html\</b></a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>bbox</b></td>
@@ -88,7 +88,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
             <td>- <u>minX</u>: coordenada menor eje X<br>- <u>minY</u>: coordenada menor eje Y<br>- <u>maxX</u>: coordenada mayor eje X<br>- <u>maxY</u>: coordenada mayor eje Y
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?bbox=323020.1,4126873.2,374759.9,4152013.3'>http://mapea4-sigc.juntadeandalucia.es/?bbox=323020.1,4126873.2,374759.9,4152013.3</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?bbox=323020.1,4126873.2,374759.9,4152013.3'>https://mapea4-sigc.juntadeandalucia.es/?bbox=323020.1,4126873.2,374759.9,4152013.3</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>maxextent</b></td>
@@ -99,7 +99,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
             <td>- <u>minX</u>: coordenada menor eje X<br>- <u>minY</u>: coordenada menor eje Y<br>- <u>maxX</u>: coordenada mayor eje X<br>- <u>maxY</u>: coordenada mayor eje Y
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?maxextent=323020.1,4126873.2,374759.9,4152013.3'>http://mapea4-sigc.juntadeandalucia.es/?maxextent=323020.1,4126873.2,374759.9,4152013.3</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?maxextent=323020.1,4126873.2,374759.9,4152013.3'>https://mapea4-sigc.juntadeandalucia.es/?maxextent=323020.1,4126873.2,374759.9,4152013.3</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>controls</b></td>
@@ -119,7 +119,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
   :bulb: Más información en <a href='https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse,panzoombar'>ttp://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse,panzoombar</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse,panzoombar'>https://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse,panzoombar</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>getfeatureinfo</b></td>
@@ -133,7 +133,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
 - <u>html</u>: respuesta en HTML<br>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html'>http://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html'>https://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>projection</b></td>
@@ -145,7 +145,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
 - <u>unidades</u>: 'm' para metros y 'd' para grados
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Capa%20wms*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false&projection=EPSG:4326*d'>http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Capa%20wms*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false&projection=EPSG:4326*d</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Capa%20wms*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false&projection=EPSG:4326*d'>https://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Capa%20wms*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false&projection=EPSG:4326*d</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>geosearch</b></td>
@@ -159,7 +159,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
   :bulb: Si no se indica un servicio/core distinto, se usará el de por defecto del SIGC
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?geosearch=http://geobusquedas-sigc.juntadeandalucia.es/*sigc*/search'>http://mapea4-sigc.juntadeandalucia.es/?geosearch=http://geobusquedas-sigc.juntadeandalucia.es/*sigc*/search</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?geosearch=http://geobusquedas-sigc.juntadeandalucia.es/*sigc*/search'>https://mapea4-sigc.juntadeandalucia.es/?geosearch=http://geobusquedas-sigc.juntadeandalucia.es/*sigc*/search</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>geosearchbylocation</b></td>
@@ -172,7 +172,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
 :bulb: Si no se indica alguno de los parámetros, se tomarán los de por defecto
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?geosearchbylocation=500'>http://mapea4-sigc.juntadeandalucia.es/?geosearchbylocation=500</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?geosearchbylocation=500'>https://mapea4-sigc.juntadeandalucia.es/?geosearchbylocation=500</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>searchstreet</b></td>
@@ -183,7 +183,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
             <td>- <u>codigoINE</u>: indicar el código INE de un municipio para filtrar las búsqueda por el mismo<br>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?searchstreet?searchstreet=41091'>http://mapea4-sigc.juntadeandalucia.es/?searchstreet=41091</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?searchstreet?searchstreet=41091'>https://mapea4-sigc.juntadeandalucia.es/?searchstreet=41091</a></td>
           </tr>
         </tbody>
       </table>
