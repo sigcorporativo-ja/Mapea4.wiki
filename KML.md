@@ -30,7 +30,7 @@ Los parametros indicados corresponden a:
 * **extract**: _opcional_ - (true|false) indica si debe mostrar el popup de información al pinchar sobre un elemento.
 * **label**: (v5.1+) _opcional_ - (true|false) activar o no etiquetado.
 
-Se puede ver un ejemplo funcional en [jsFiddle - Mapea4 KML](http://jsfiddle.net/sigcJunta/nj4kspjd/)
+Se puede ver un ejemplo funcional en [jsFiddle - Mapea4 KML](https://jsfiddle.net/sigcJunta/nj4kspjd/)
 
 Los métodos de mapa _getKML(layer)_ y _removeKML(layer)_ permiten gestionar las capas KML existentes.  
 
