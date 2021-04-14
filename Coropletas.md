@@ -53,7 +53,7 @@ lyProv.setStyle(choropleth);
 //se añade la capa al mapa
 mapajs.addLayers(lyProv);
 ```
-Aquí puede verse un [ejemplo funcional](http://jsfiddle.net/sigcJunta/o5yqkLwd/)
+Aquí puede verse un [ejemplo funcional](https://jsfiddle.net/sigcJunta/o5yqkLwd/)
 
 - Mapea permite simplificar aún más la generación de la coropleta, obviando los parámetros opcionales. De esta forma, se establecerá un escala de 5 rangos, de rojo claro a rojo oscuro, calculados mediante JENKS:
 
