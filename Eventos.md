@@ -32,7 +32,7 @@ wfslayer.on(M.evt.LOAD, function(features) {
   console.log("Evento M.evt.LOAD: se ha cargado la capa WFS en el mapa con los elementos:", features);
 });
 ```
-[Ver ejemplo en JSFiddle](http://jsfiddle.net/sigcJunta/epmnnyoo/)
+[Ver ejemplo en JSFiddle](https://jsfiddle.net/sigcJunta/epmnnyoo/)
   
 **Asociados a los paneles**
 
@@ -54,7 +54,7 @@ Ejemplo
 ``` javascript
 newControl.on(M.evt.ACTIVATED,function(){console.log('Control Activado');});
 ```
-[Ver ejemplo en JSFiddle](http://jsfiddle.net/sigcJunta/hxj87wdd/)
+[Ver ejemplo en JSFiddle](https://jsfiddle.net/sigcJunta/hxj87wdd/)
 
 **Asociados a la interacción con features**  
 Estos eventos devuelven siempre un Array con los features objeto del mismo, ya que es posible, según
@@ -97,4 +97,4 @@ mapajs.getFeatureHandler().unselectFeatures([feature],layer,{});
 // anteriores sobre sus features
 mapajs.getFeatureHandler().removeLayer(layer);
 ```
-Esto simplemente marca los features como seleccionados/deseleccionados, por lo que cualquier comportamiento adicional asociado a la selección que se desee, tales como cambio de estilo, apertura de bocadillo, etc. deben ser gestionados adicionalmente. [Ver ejemplo en JSFiddle](http://jsfiddle.net/sigcJunta/7z1xpnga/)   
+Esto simplemente marca los features como seleccionados/deseleccionados, por lo que cualquier comportamiento adicional asociado a la selección que se desee, tales como cambio de estilo, apertura de bocadillo, etc. deben ser gestionados adicionalmente. [Ver ejemplo en JSFiddle](https://jsfiddle.net/sigcJunta/7z1xpnga/)   
