@@ -22,7 +22,7 @@ layer.on(M.evt.LOAD, function() {
 });
 ```  
 Dispone de métodos para obtener/establecer su id, sus atributos y su geometría.
-[Ejemplo funcional](http://jsfiddle.net/sigcJunta/o5jd90o8/)  
+[Ejemplo funcional](https://jsfiddle.net/sigcJunta/o5jd90o8/)  
 
 > :bulb: Dos features serán iguales si tienen el mismo id. 
 
