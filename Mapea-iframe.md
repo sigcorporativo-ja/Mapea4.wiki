@@ -1,7 +1,7 @@
 Mapea puede ser integrado en paǵinas web mediante el uso de iframes.
 A través del API REST se puede incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni en el ámbito de los SIG. Para ello únicamente es necesario que el usuario configure el mapa a visualizar a través de una URL:
 
-https://mapea4-sigc.juntadeandalucia.es/?wmcfile=callejero,cdau_satelite&controls=mouse,layerswitcher,overviewmap,scaleline,location&layers=WMS*Redes*http://www.ideandalucia.es/wms/mta400v_2008?*Redes_energeticas*true&getfeatureinfo=html
+https://mapea4-sigc.juntadeandalucia.es/?wmcfile=mapa,satelite&controls=mouse,layerswitcher,overviewmap,scaleline,location&layers=WMS*Redes*http://www.ideandalucia.es/wms/mta400v_2008?*Redes_energeticas*true&getfeatureinfo=html
 
 Esto puede integrarse directamente en un iframe, como se hacía anteriormente:
 
