@@ -11,7 +11,7 @@ Plugin | Descripción
 [geosearch](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/geosearch) | Buscador de elementos espaciales a través de un servicio de Geobúsquedas
 [geosearchbylocation](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/geosearchbylocation) | Buscador de elementos espaciales a través de un servicio de Geobúsquedas basado en la ubicación del usuario
 [measurebar](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/measurebar) | Herramienta de medición de áreas y distancias  
-[printer](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/printer) | Impresión en alta resolución del mapa
+[printerdos](https://github.com/sigcorporativo-ja/Mapea4/tree/develop/mapea-js/src/plugins/printerdos) | Impresión en alta resolución del mapa mediante Geoprint3
 [searchstreet](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/searchstreet) | Buscador de vías y portales  
 [searchstreetgeosearch](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/searchstreetgeosearch) | Integra el plugin de geosearch y el de searchstreet, permitiendo realizar búsquedas naturales  
 [wfstcontrols](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/wfstcontrols) | Herramientas de edición WFST
