@@ -20,6 +20,7 @@
 &nbsp;[**> Extensión máxima**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Gesti%C3%B3n-de-la-extensi%C3%B3n-m%C3%A1xima)    
 &nbsp;[**> Proyecciones**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Proyecciones)   
 [**Plugins**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Plugins)  
+&nbsp;[**> API versiones plugin**](https://github.com/sigcorporativo-ja/Mapea4/wiki/API-Resources-Plugins)  
 [**Proxys**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Proxys)  
 [**Eventos**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Eventos)  
 [**Utilidades**](https://github.com/sigcorporativo-ja/Mapea4/wiki/Utilidades)  
