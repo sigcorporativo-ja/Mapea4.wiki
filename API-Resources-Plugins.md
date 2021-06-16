@@ -1,4 +1,4 @@
-A partir de la v6.0.0, Mapea ofrece un api rest que facilita la obtención de los [Plugins incluidos en el core](https://github.com/sigcorporativo-ja/Mapea4/wiki/Plugins) (ficheros .js y .css), asociados a una versión concreta de Mapea:
+Mapea ofrece un api rest que facilita la obtención de los [Plugins incluidos en el core](https://github.com/sigcorporativo-ja/Mapea4/wiki/Plugins) (ficheros .js y .css), asociados a una versión concreta de Mapea:
 
 [https://mapea4-sigc.juntadeandalucia.es/mapea/api/actions/resourcesPlugins? ](https://mapea4-sigc.juntadeandalucia.es/mapea/api/actions/resourcesPlugins? ) 
 
