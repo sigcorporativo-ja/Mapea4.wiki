@@ -51,6 +51,20 @@ Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de di
         minResolution: 1635.4387622542556
       });
 ```   
+Este segundo array puede contener también el parámetro "styles" a aplicar en la petición al servidor:  
+```javascript
+  mapajs.addWMS(new M.layer.WMS({
+    url: 'http://www.juntadeandalucia.es/institutodeestadisticaycartografia/geoserver-ieca/gridpob/wms?',
+    name: 'gridpob_250',
+    legend: 'gridpob_250',
+    transparent: true,
+    tiled: true
+  }, {
+    styles: 'gridpob:stl_poblacion_total'
+  }));
+```   
+
+
 Los métodos de mapa _getWMS(layer)_ y _removeWMS(layer)_ permiten gestionar las capas WMS existentes.
 
 doc API: [M.layer.WMS](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_layer_WMS-WMS.html)
