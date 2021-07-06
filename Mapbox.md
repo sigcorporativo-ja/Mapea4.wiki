@@ -1,3 +1,5 @@
+> :warning: **Mapbox descontinuó su soporte para capas Studio Classic styles en el 2020, por lo que esta funcionalidad está deprecada y se desaconseja su uso**
+
 Si el usuario dispone de un access token para visualizar capas [Mapbox](https://www.mapbox.com/), puede construirlas en Mapea de la siguiente manera:  
 
 ``` javascript
