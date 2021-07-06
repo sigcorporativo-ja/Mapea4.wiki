@@ -6,9 +6,4 @@ En la sección de [issues](https://github.com/sigcorporativo-ja/Mapea4/issues), 
 
 Las siguientes son funcionalidades de alto nivel que están planificadas para abordar a corto plazo:  
 
-* Actualización a OpenLayers 6.
-* Soporte MBtiles.
-* Soporte Geopackage.
-* Estabilización soporte MVT.
-* Servicio de versionado de plugins.
-* Alta en NPM regsitry.
+* Actualización a versión más reciente de OpenLayers.
