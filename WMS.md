@@ -51,7 +51,7 @@ Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de di
         minResolution: 1635.4387622542556
       });
 ```   
-Este segundo array puede contener también el parámetro "**styles**" a aplicar en la petición al servidor, y el parámetro "**queryable**", booleano que indicará con valor 'true' (por defecto) si queremos que la capa se inclya en las peticiones del control getFeatureInfo, '_false_' en caso contrario:  
+Este segundo array puede contener también el parámetro "**styles**" a aplicar en la petición al servidor, y el parámetro "**queryable**", booleano que indicará con valor 'true' (por defecto) si queremos que la capa se incluya en las peticiones del control getFeatureInfo, '_false_' en caso contrario:  
 ```javascript
   mapajs.addWMS(new M.layer.WMS({
     url: 'http://www.juntadeandalucia.es/institutodeestadisticaycartografia/geoserver-ieca/gridpob/wms?',
