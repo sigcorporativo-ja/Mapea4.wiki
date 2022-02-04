@@ -38,6 +38,28 @@ Los métodos de mapa _getKML(layer)_ y _removeKML(layer)_ permiten gestionar las
 
 Algunas indicaciones respecto a la simbología de los KML:  
 * Si la capa es puntual y dispone de simbología que usa imágenes externas, en el mapa se mostrarán las imágenes con su tamaño real. Puede reducirse o ampliarse definiendo un 'scale' en su estilo asociado.  
+* Si las imágenes externas de los iconos no están alojadas en servidores que permitan CORS, pueden dar problemas y no dibujarse. En ese caso, es mejor definir la imagen con su base64 dentro del KML en vez de por su url. Por ejemplo:  
+```XML
+<!-- En vez de usar su url -->
+<Style id="Style1">
+  <IconStyle>
+     <Icon>
+       <href>https://www.dominio.com/icono.png</href>
+     </Icon>
+  </IconStyle>
+...
+</Style>
+<!-- Usamos su base64 -->
+<Style id="Style1">
+  <IconStyle>
+     <Icon>
+       <href>data:image/png;base64,iVBOR...</href>
+     </Icon>
+  </IconStyle>
+...
+</Style>
+```
+
 * Cada elemento de la capa KML se etiqueta por defecto con el valor de su atributo 'name'. Se puede modificar el estilo del etiquetado mediante un 'LabelStyle'. Para eliminarlo por completo, basta con especificar un scale 0.  
 
 ```XML
