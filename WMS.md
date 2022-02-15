@@ -27,7 +27,7 @@ Definido por una url, el servicio puede ofrecer una o muchas capas, individuales
     tiled: false
   }));
 ```    
-O combinación de ambos métodos, como [en este ejemplo funcional](http://jsfiddle.net/sigcJunta/8pxdf1ea/).  
+O combinación de ambos métodos, como [en este ejemplo funcional](https://jsfiddle.net/sigcJunta/8pxdf1ea/).  
 
 Donde:  
 * **url**: Url del servicio.
