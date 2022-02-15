@@ -8,7 +8,7 @@ var mapajs = M.map({
   zoom: 3
 });
 ```  
-[Ejemplo funcional](http://jsfiddle.net/sigcJunta/v2co0dzy/)  
+[Ejemplo funcional](https://jsfiddle.net/sigcJunta/v2co0dzy/)  
 
 Aunque se reproyecta automáticamente a cualquier otro, se recomienda usar el sistema de referencia espacial **EPSG:3857**, [usado por OSM](http://openstreetmapdata.com/info/projections).  
 ``` javascript
