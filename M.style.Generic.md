@@ -15,6 +15,10 @@ let estilo1 = new M.style.Generic({
 Solo son necesarias las definiciones que apliquen a la capa. Es decir, si la capa contiene únicamente elementos de tipo puto, bastaría con incluir la definición 'point'. Si la capa contiene elementos de tipo punto y poligonal, bastaría con incluir las definiciones 'point' y 'polygon'. El estilo definido para un tipo de geometría que no exista en la capa se ignora.
 
 A continuación se describen los parámetros de cada tipo de geometría:  
+* [Point](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic/#point)
+* [Line](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic/#line)
+* [Polygon](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic/#polygon)
+
 
 ## Point  
 
