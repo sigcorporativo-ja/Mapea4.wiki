@@ -111,7 +111,8 @@ capa.on(M.evt.LOAD, function(){
 ## Serialización de estilos vectoriales  
 **Serializar** un estilo consiste en codificar el objeto que define dicho estilo en una cadena de texto que posteriormente puede **deserializarse**, que es realizar el proceso inverso para obtener el objeto estilo partiendo de la cadena serializada. Esto permite compartir el estilo y almacenarlo a través de unos canales que no serían funcionales si estuviera en forma de objeto, como por ejemplo a través de una url.  
 ```javascript
-let estilo = new M.style.Polygon({
+let estilo = new M.style.Generic({
+  polygon:{
    fill: {
      color: 'pink',
      opacity: 0.5,
@@ -120,6 +121,7 @@ let estilo = new M.style.Polygon({
      color: '#FF0000',
      width: 2
    }
+ }
 });
 // Mostramos por consola el estilo serializado 
 let estiloSerializado = estilo.serialize();
