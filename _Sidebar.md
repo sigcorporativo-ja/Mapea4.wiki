@@ -9,7 +9,7 @@
 [Filtros](https://github.com/sigcorporativo-ja/Mapea4/wiki/filtros)   
 [Simbología](https://github.com/sigcorporativo-ja/Mapea4/wiki/simbologia)  
 &nbsp;&nbsp;&nbsp;[&#8226; Genérica](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic) ([Puntos](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic/#point), [Líneas](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic/#line), [Polígonos](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic/#polygon))  
-&nbsp;&nbsp;&nbsp; &#8226; Básica ([Puntos](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Point), [Líneas](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Line), [Polígonos](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Polygon))  
+&nbsp;&nbsp;&nbsp;&#8226; Básica ([Puntos](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Point), [Líneas](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Line), [Polígonos](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Polygon))  
 &nbsp;&nbsp;&nbsp;[&#8226; Coropletas](https://github.com/sigcorporativo-ja/Mapea4/wiki/Coropletas), [Proporcional](https://github.com/sigcorporativo-ja/Mapea4/wiki/Proporcional), [Categorías](https://github.com/sigcorporativo-ja/Mapea4/wiki/Categorías), [Estadísticos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Estadísticos), [Mapas de Calor](https://github.com/sigcorporativo-ja/Mapea4/wiki/Heatmap)  
 &nbsp;&nbsp;&nbsp;[&#8226; Cluster](https://github.com/sigcorporativo-ja/Mapea4/wiki/Cluster), [Composición](https://github.com/sigcorporativo-ja/Mapea4/wiki/Composite)  
 &nbsp;**> Otros formatos**  
