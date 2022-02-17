@@ -143,6 +143,7 @@ M.style.Generic({
   }
  });
 ```  
+[Ejemplo funcional point](https://jsfiddle.net/sigcJunta/fq9pt4eg/)  
 
 ## Line  
 ![line](https://raw.githubusercontent.com/wiki/sigcorporativo-ja/Mapea4/images/mind_map_line.png)  
@@ -234,6 +235,8 @@ let line = new M.style.Generic({
   }  
  });
 ```  
+[Ejemplo funcional line](https://jsfiddle.net/sigcJunta/cpx14aLy/)   
+
 ## Polygon  
 ![polygon](https://raw.githubusercontent.com/wiki/sigcorporativo-ja/Mapea4/images/mind_map_polygon.png)  
 Un estilo poligonal puede ser tan simple o complejo como queramos. En base a la simbología que queramos definir, habrá que usar unos u otros parámetros de entre todos los existentes. Ejemplos:  
@@ -322,4 +325,5 @@ let stylePol = new M.style.Generic({
    }
  }
 });
-```
+```  
+[Ejemplo funcional polygon](https://jsfiddle.net/sigcJunta/7fy5mxac/)
