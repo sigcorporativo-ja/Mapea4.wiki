@@ -23,7 +23,7 @@ Puede obtenerse más información de cada uno de estos tipos en sus secciones co
 
 Independientemente de la definición y particularidad de cada tipo de estilo, el funcionamiento en general es el siguiente:  
 ```javascript
-// Creamos un estilo de la Clase deseada (Generic, etc).
+// Creamos un estilo del tipo deseado (Generico, etc).
 let miEstilo = new M.style...;
 
 // Asignamos el estilo a la capa
