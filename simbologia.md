@@ -19,36 +19,26 @@ Dichos estilos pueden ser:
 
 Puede obtenerse más información de cada uno de estos tipos en sus secciones correspondientes de esta wiki.  
 
-## Trabajar con estilos básicos
+## Trabajar con estilos
 
 Independientemente de la definición y particularidad de cada tipo de estilo, el funcionamiento en general es el siguiente:  
 ```javascript
-// Creamos un estilo, en este caso para una capa puntual 
-// con relleno de color rojo y borde amarillo
-let estiloPoint = new M.style.Point({
-  fill: {
-    color: 'red',
-    opacity: 0.7
-  },
-  stroke: {
-    color: 'yellow',
-    width: 2
-  },
-  radius: 8
-});
+// Creamos un estilo de la Clase deseada (Generic, etc).
+let miEstilo = new M.style...;
+
 // Asignamos el estilo a la capa
-capaPuntual.setStyle(estiloPoint);  
+layer.setStyle(miEstilo);  
 ```  
 A los atributos se les pueden asignar valores de tres formas diferentes, como muestra el siguiente ejemplo con el atributo 'label.text':  
 ```javascript
 // 1: directamente
-let estiloPoint = new M.style.Point({
+  ...
   label: {
     text: 'etiqueta fija'
 ...
 // 2: el valor de un atributo del feature
 // mediante notacion '{{nombre_atributo}}'
-let estiloPoint = new M.style.Point({
+  ...
   label: {
     text: '{{nombre}}'
 ...
@@ -56,7 +46,7 @@ let estiloPoint = new M.style.Point({
 // recibe como parametro el propio feature
 // y en la v5.0.0+, también el objeto mapa,
 // con acceso a su escala, etc.
-let estiloPoint = new M.style.Point({
+  ...
   label: {
     text: function(feature,map) {
       if(map.getScale() > 600000){
@@ -68,19 +58,7 @@ let estiloPoint = new M.style.Point({
 El estilo puede asignarse a una capa, o directamente a uno o varios features, con lo que solo aplicaría a esos elementos. Es decir, tanto un objeto _layer_ como uno _feature_, tienen un atributo 'estilo':  
 ```javascript
 let feature = capaPuntual.getFeatures()[0];
-let estiloFeature = new M.style.Point({
-  fill: {
-    color: 'black',
-    opacity: 0.7
-  },
-  stroke: {
-    color: 'red',
-    width: 2
-  },
-  radius: 8
-});
-
-feature.setStyle(estiloFeature):
+feature.setStyle(miEstilo):
 ```  
 El estilo de una capa aplica a todos sus features por defecto, sin que estos tengan que tener ningún estilo asociado. Pero en caso de tenerlo, un estilo a nivel de feature tiene preferencia a la hora de dibujarse respecto al de la capa. 
 
@@ -88,7 +66,7 @@ Existe la opción de **forzar la propagación del estilo de una capa a todos sus
 
 ```javascript
 // Asignamos el estilo a la capa propagando a features
-capaPuntual.setStyle(estiloPoint, true);  
+layer.setStyle(miEstilo, true);  
 ```  
 > :bulb: Los estilos temáticos siempre propagan a los features, es decir, cada uno de ellos tendrá un estilo propio resultado de la aplicación del temático.
 
@@ -102,10 +80,10 @@ Como norma general, siempre aplicará el último estilo que se asigne. Por lo ta
 
 Sin embargo, es posible también cambiar directamente el atributo que se desee, de la siguiente manera:  
 ```javascript
-// La capa tiene un color de relleno rojo
-let colorAnterior = capaPuntual.getStyle().get("fill.color");
+// La capa tiene un color de relleno rojo y estilo Generic
+let colorAnterior = layer.getStyle().get("point.fill.color");
 // Modificamos el color de relleno de la capa.
-capaPuntual.getStyle().set("fill.color","blue");  
+layer.getStyle().set("point.fill.color","blue");  
 ```  
 Es importante tener en cuenta que, **si hemos asignado un estilo a una capa sin propagación a los features, estos no tienen estilo propio**, por lo que el ejemplo anterior funcionaría a nivel de capa, pero no a nivel de feature.
 
