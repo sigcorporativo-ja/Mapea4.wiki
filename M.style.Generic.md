@@ -147,7 +147,7 @@ M.style.Generic({
 
 ## Line  
 ![line](https://raw.githubusercontent.com/wiki/sigcorporativo-ja/Mapea4/images/mind_map_line.png)  
-Al igual que con el resto de simbología básica, la simbología lineal que deseemos crear es la que establece qué parámetros usar, de entre todos los disponibles. Así por ejemplo, serían válidos todos los siguientes estilos:  
+Al igual que con los otros tipos de simbología, la simbología lineal que deseemos crear es la que establece qué parámetros usar, de entre todos los disponibles. Así por ejemplo, serían válidos todos los siguientes estilos:  
 ```javascript  
 // linea amarilla de grosor dos
 let estilo1 = new M.style.Generic({
