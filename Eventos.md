@@ -6,11 +6,12 @@ Evento | Descripción | Evento | Descripción
 --- | --- | --- | --- |
 _M.evt.ADDED_LAYER_ | Se ha añadido una capa  | _M.evt.ADDED_WFS_ | Se ha añadido una capa WFS   
 _M.evt.ADDED_WMC_ | Se ha añadido un wmc | _M.evt.ADDED_WMT_ | Se ha añadido una capa WMTS  
-_M.evt.ADDED_KML_ | Se ha añadido una capa KML | _M.evt.LOAD_ | * Sobre capa vectorial: Se han cargado los features de la capa. <br> * Sobre WMC: Se ha activado el WMC.  
+_M.evt.ADDED_KML_ | Se ha añadido una capa KML | _M.evt.LOAD_ | * evento de capa vectorial: Se han cargado los features de la capa. <br> * Sobre WMC: Se ha activado el WMC.  
 _M.evt.ADDED_WMS_ | Se ha añadido una capa WMS | _M.evt.COMPLETED_ | Se ha completado la definición interna del mapa. Requiere capa base.  
 _M.evt.CHANGE_ | Ha cambiado la proyección del mapa | _M.evt.CHANGE_WMC_ | Ha cambiado el wmc activo. 
-_M.evt.CLICK_ | Se ha hecho click en el mapa (captura coordenadas) |_M.evt.CHANGE_STYLE_ |  * Sobre capa vectorial: Ha cambiado el estilo de la capa. <br> * Sobre feature: Ha cambiado el estilo del feature.  
-_M.evt.REMOVED_LAYER_ | (v5.1.0+) evento de mapa, se ha eliminado una capa del mapa.| M.evt.CHANGE_ZOOM | (v6.1.0+) evento de mapa, se ha producido un cambio en el nivel de zoom  
+_M.evt.CLICK_ | Se ha hecho click en el mapa (captura coordenadas) |_M.evt.CHANGE_STYLE_ |  * evento de capa vectorial: Ha cambiado el estilo de la capa. <br> * evento de feature: Ha cambiado el estilo del feature.  
+_M.evt.REMOVED_LAYER_ | (v5.1.0+) evento de mapa: se ha eliminado una capa del mapa.| _M.evt.REMOVED_FROM_MAP_ | (v5.2.0+) evento de mapa: se ha eliminado una capa del mapa  
+_M.evt.CHANGE_ZOOM_ | (v6.1.0+) evento de mapa: se ha producido un cambio en el nivel de zoom  
 
 > :bulb: <a> Para asociar un evento, se usa el método _**.on(evento,accion)**_, y para desasociarlo, se usa _**.un(evento,accion)**_</a>
 
