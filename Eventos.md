@@ -10,7 +10,7 @@ _M.evt.ADDED_KML_ | Se ha añadido una capa KML | _M.evt.LOAD_ | * Sobre capa ve
 _M.evt.ADDED_WMS_ | Se ha añadido una capa WMS | _M.evt.COMPLETED_ | Se ha completado la definición interna del mapa. Requiere capa base.  
 _M.evt.CHANGE_ | Ha cambiado la proyección del mapa | _M.evt.CHANGE_WMC_ | Ha cambiado el wmc activo. 
 _M.evt.CLICK_ | Se ha hecho click en el mapa (captura coordenadas) |_M.evt.CHANGE_STYLE_ |  * Sobre capa vectorial: Ha cambiado el estilo de la capa. <br> * Sobre feature: Ha cambiado el estilo del feature.  
-_M.evt.REMOVED_LAYER_ | (v5.1.0+) evento de mapa, se ha eliminado una capa del mapa.
+_M.evt.REMOVED_LAYER_ | (v5.1.0+) evento de mapa, se ha eliminado una capa del mapa.| M.evt.CHANGE_ZOOM | (v6.1.0+) ebento de mapa, se ha producido un cambio en el nivel de zoom  
 
 > :bulb: <a> Para asociar un evento, se usa el método _**.on(evento,accion)**_, y para desasociarlo, se usa _**.un(evento,accion)**_</a>
 
