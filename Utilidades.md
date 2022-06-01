@@ -48,7 +48,7 @@ v5.1.0+ Se puede además configurar Mapea para que los popups muestren un enlace
 M.Popup.options.takeMeThere = true;
 ```  
 
-doc API: [M.Popup](https://mapea4-sigc.juntadeandalucia.es/doc/M.Popup.html)  
+doc API: [M.Popup](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_Popup-Popup.html)  
 ***
 **Remote**
 
