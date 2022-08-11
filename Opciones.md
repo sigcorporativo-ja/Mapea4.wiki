@@ -4,7 +4,7 @@ Mapea implementa por defecto una serie de propiedades que permiten personalizar 
 
 Parámetro | Descripción 
 --- | --- |
-**zoom** | nivel de zoom del mapa 
+**zoom** | nivel de zoom inicial del mapa 
 **bbox** | encuadre de visualización del mapa 
 **maxExtent** | máxima extensión permitida; a diferencia del _bbox_, no se dibujará el mapa fuera de los límites establecidos
 **projection** | proyección de visualización del mapa
@@ -105,3 +105,12 @@ mapajs = M.map({
 });
 ```  
 Se puede ver un ejemplo funcional con algunos de estos parámetros en [jsFiddle](https://jsfiddle.net/sigcJunta/s5Ls1dj5/)
+
+### Variables de configuración
+
+(v6.2.0+) Instanciada antes de crear el mapa, la variable M.config.ZOOM_LEVELS permite definir el número de niveles de zoom que tendrá.
+
+```javascript
+M.config.ZOOM_LEVELS=5;
+let mapajs = new M.map({...});
+```
