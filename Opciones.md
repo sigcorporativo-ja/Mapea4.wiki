@@ -1,6 +1,13 @@
-**Opciones de personalización**
+# **Opciones de personalización**
 
-Mapea implementa por defecto una serie de propiedades que permiten personalizar el mapa a visualizar. Estas opciones son:
+Mapea implementa por defecto una serie de propiedades que permiten personalizar el mapa a visualizar:
+* En tiempo de construcción: zoom incial, bounding box, extensión máxima, proyección, centro, etiqueta, resoluciones.
+* Por variables de configuración: Número de niveles de zoom.
+* Mediante métodos: Color de fondo del mapa.
+
+### En tiempo de construcción
+
+Las opciones que pueden especificarse durante la definición del mapa son las siguientes:
 
 Parámetro | Descripción 
 --- | --- |
@@ -14,7 +21,6 @@ Parámetro | Descripción
 
 Cada uno de estos parámetros **puede especificarse directamente en el constructor o bien a través de su método _setter_ correspondiente**, al igual que puede obtenerse su valor actual con su método _getter_
 
-### En tiempo de construcción
 ```javascript
 var mapajs = M.map({
   container: "map",
@@ -113,4 +119,13 @@ Se puede ver un ejemplo funcional con algunos de estos parámetros en [jsFiddle]
 ```javascript
 M.config.ZOOM_LEVELS=5;
 let mapajs = new M.map({...});
+```
+
+### Otros métodos
+
+(v6.2.0+) Por defecto, el fondo del mapa no cubierto por capas se presenta en forma de cuadrícula gris y blanca, pero puede establecerse el color del fondo del mapa especificando el nombre o el código hexadecimal del color deseado:
+
+```javascript
+mapajs.setBGColorContainer('black');
+mapajs.setBGColorContainer('#4287f5');
 ```
