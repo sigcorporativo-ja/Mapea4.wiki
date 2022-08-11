@@ -20,8 +20,18 @@ var mapajs = M.map({
   zoom: 6,
   projection: "EPSG:3857*m"
 });
-
-```  
-
-
-
+```   
+(v6.2.0+) Es posible especificar la url del servidor OSM mediante el parámetro **url**:
+ 
+``` javascript
+let mapajs = M.map({
+   container: "map",
+   layers: [new M.layer.OSM({
+     url: 'https://tileserver.memomaps.de/tilegen/{z}/{x}/{y}.png',
+   })],
+   center: [-543431, 4503560],
+   controls: ["layerswitcher", "mouse"],
+   zoom: 6,
+   projection: "EPSG:3857*m"
+ })
+```
