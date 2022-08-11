@@ -10,7 +10,10 @@ const proj32630 = {
   units: 'm',
 };
 
-M.projection.addProjections(proj32630);
+M.projection.addProjections(proj32630);  
+
+// v6.2.0+ Consulta de las proyecciones registradas
+console.log('Proyecciones soportadas: ', M.projection.getSupportedProjs());
 ```
 Las páginas [https://epsg.io](https://epsg.io) y [https://spatialreference.org](https://spatialreference.org) ofrecen información sobre múltiples proyecciones.
 
