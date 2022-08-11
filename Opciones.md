@@ -1,9 +1,9 @@
 # **Opciones de personalización**
 
 Mapea implementa por defecto una serie de propiedades que permiten personalizar el mapa a visualizar:
-* En tiempo de construcción: zoom incial, bounding box, extensión máxima, proyección, centro, etiqueta, resoluciones.
-* Por variables de configuración: Número de niveles de zoom.
-* Mediante métodos: Color de fondo del mapa.
+* [En tiempo de construcción](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones/_edit#en-tiempo-de-construcci%C3%B3n): zoom incial, bounding box, extensión máxima, proyección, centro, etiqueta, resoluciones.
+* [Por variables de configuración](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones/_edit#variables-de-configuraci%C3%B3n): Número de niveles de zoom.
+* [Mediante métodos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones/_edit#otros-m%C3%A9todos): Color de fondo del mapa, permitir movimiento y zoom del ratón.
 
 ### En tiempo de construcción
 
@@ -123,9 +123,17 @@ let mapajs = new M.map({...});
 
 ### Otros métodos
 
-(v6.2.0+) Por defecto, el fondo del mapa no cubierto por capas se presenta en forma de cuadrícula gris y blanca, pero puede establecerse el color del fondo del mapa especificando el nombre o el código hexadecimal del color deseado:
+- (v6.2.0+) Por defecto, el fondo del mapa no cubierto por capas se presenta en forma de cuadrícula gris y blanca, pero puede establecerse el color del fondo del mapa especificando el nombre o el código hexadecimal del color deseado:
 
 ```javascript
 mapajs.setBGColorContainer('black');
 mapajs.setBGColorContainer('#4287f5');
+```
+- (v6.2.0+) También es posible activar o desactivar tanto el desplazamiento del mapa (drag) como el uso de la rueda del ratón para realizar zoom mediante los siguientes métodos:
+
+```javascript
+// Desactivar zoom mediante rueda de ratón  
+mapajs.enableMouseWheel(false);
+// Desactivar arrastrar el mapa con el ratón
+mapajs.enableDrag(false); 
 ```
