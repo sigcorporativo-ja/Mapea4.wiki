@@ -10,8 +10,9 @@ _M.evt.ADDED_KML_ | Se ha añadido una capa KML | _M.evt.LOAD_ | * evento de cap
 _M.evt.ADDED_WMS_ | Se ha añadido una capa WMS | _M.evt.COMPLETED_ | Se ha completado la definición interna del mapa. Requiere capa base.  
 _M.evt.CHANGE_ | Ha cambiado la proyección del mapa | _M.evt.CHANGE_WMC_ | Ha cambiado el wmc activo. 
 _M.evt.CLICK_ | Se ha hecho click en el mapa (captura coordenadas) |_M.evt.CHANGE_STYLE_ |  * evento de capa vectorial: Ha cambiado el estilo de la capa. <br> * evento de feature: Ha cambiado el estilo del feature.  
-_M.evt.REMOVED_LAYER_ | (v5.1.0+) evento de mapa: se ha eliminado una capa del mapa.| _M.evt.REMOVED_FROM_MAP_ | (v5.2.0+) evento de mapa: se ha eliminado una capa del mapa  
-_M.evt.CHANGE_ZOOM_ | (v6.1.0+) evento de mapa: se ha producido un cambio en el nivel de zoom  
+_M.evt.REMOVED_LAYER_ | (v5.1.0+) evento de mapa: se ha eliminado una capa del mapa.| _M.evt.REMOVED_FROM_MAP_ | (v5.2.0+) evento de capa: se ha eliminado una capa del mapa  
+_M.evt.CHANGE_ZOOM_ | (v6.1.0+) evento de mapa: Se ha producido un cambio en el nivel de zoom | _M.evt.POPUP_ADDED_ | (6.2.0+) evento de mapa: Se ha añadido un Popup al mapa  
+_M.evt.POPUP_REMOVED_ | (v6.2.0+) evento de mapa: Se ha eliminado un Popup de mapa   
 
 > :bulb: <a> Para asociar un evento, se usa el método _**.on(evento,accion)**_, y para desasociarlo, se usa _**.un(evento,accion)**_</a>
 
@@ -77,6 +78,13 @@ var capaKML = new M.layer.KML(
 capaKML.on(M.evt.SELECT_FEATURES, function(features) { 
 alert("Se han seleccionado los features: ", features); });
 ```
+
+**Asociados a un Popup**
+  
+Evento | Descripción | Evento | Descripción
+--- | --- | --- | --- |
+_POPUP_ADDED_TAB_ | (V6.2.0+) Se ha añadido una pestaña al popup  | _POPUP_REMOVED_TAB_ | (V6.2.0+) Se ha eliminado una pestaña del popup   
+
 
 **Otros**  
 
