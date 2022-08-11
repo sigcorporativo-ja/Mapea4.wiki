@@ -63,4 +63,17 @@ let layer1 = new M.layer.WMTS({
 ```  
 [Ejemplo funcional en JSFiddle](https://jsfiddle.net/sigcJunta/axgst7om/)  
 
+:information_source: Requiere **v6.2.0+** de Mapea :information_source: 
+
+Si una capa WMTS va a participar en una llamada a su getFeatureInfo a través del control correspondiente, se puede parametrizar su comportamiento respecto a la versión, formato y estilo a solicitar en la llamada, de la siguiente manera:
+
+``` javascript
+ layerWMTS.setOptionsGetFeatureInfoUrl({
+   version: '1.1.0',
+   format: 'image/png',
+   style: 'default'
+ })
+
+``` 
+
 Doc API: [M.layer.WMTS](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_layer_WMTS-WMTS.html)
