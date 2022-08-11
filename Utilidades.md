@@ -9,12 +9,21 @@ Cada tipo de diálogo tiene asociado un color diferente, y se cierran cuando el 
 ***
   
 **Popups**  
-Los popups representan bocadillos, asociados a unas coordenadas, que ofrecen información al usuario, por ejemplo cuando se pincha en un punto del mapa donde existe información vectorial. El objeto Popup puede gestionarse de la siguiente manera:  
+Los popups representan bocadillos, asociados a unas coordenadas, que ofrecen información al usuario, por ejemplo cuando se pincha en un punto del mapa donde existe información vectorial. Hasta la v6.2.0 de Mapea, solo podía existir un Popup a la vez, a partir de dicha versión pueden
+existir múltiples Popups simultáneos.
+
+El objeto Popup puede gestionarse de la siguiente manera:  
 ```javascript  
-// Acceso
+// Acceso, si existen varios devuelve solo el primero
 var popup = mapajs.getPopup();
-// Eliminación
+// Eliminación de todos los popups
 mapajs.removePopup();
+
+// A partir de la v6.2.0
+let popups = mapajs.getPopups(); // Array
+// Eliminar un Popup específico
+mapajs.removePopup(miPopup);
+
 ```
 El constructor acepta los siguientes parámetros:
 * **panMapIfOutOfView**: _Opcional_ - booleano que indica si queremos que la vista cambie automáticamente para incluir al popup en caso de que este se encuentre fuera de la misma (por defecto _true_), o no (_false_).
@@ -32,6 +41,16 @@ Necesitamos una pestaña con el contenido, y unas coordenadas para añadirlo al 
   popup.addTab(featureTabOpts);
   // Finalmente se añade al mapa, especificando las Coordenadas
   mapajs.addPopup(popup, [240829,4143088]);
+  
+  // v6.2.0+ pueden añadirse varios a la vez
+  // Un booleano indica si borrar antes las que ya existan
+  mapajs.addPopup(popup1, [235007, 4141876], true);
+  mapajs.addPopup([popup1, popup2], [
+     [314528.6120, 4089539.2733],
+     [315628.6120, 4099639.2733]
+   ], false);
+ };
+
 });
 ```
 Un popup puede tener tantas pestañas como se desee.  
