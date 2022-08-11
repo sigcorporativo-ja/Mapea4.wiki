@@ -36,9 +36,10 @@ Donde:
 * **legend**: Nombre a mostrar en el árbol de contenidos, si usamos uno.  
 * **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
 * **tiled**: '_true_' si queremos dividir la capa en tiles, '_false_' en caso contrario.
+* **styles**: (v6.2.0+) _opcional_ nombre del estilo. En versiones anteriores, se puede especificar en el segundo conjunto de opciones. 
  
 
-Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de dibujado de las capas, con lo que se establecerían los niveles de zoom en los que sería visible. Esto se hace en un segundo array de opciones, mediante los parámetros '**maxResolution**' y '**minResolution**':  
+Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de dibujado de las capas, con lo que se establecerían los niveles de zoom en los que sería visible. Esto se hace en un segundo conjunto de opciones, mediante los parámetros '**maxResolution**' y '**minResolution**':  
 
 ```javascript
  var layerWMS = new M.layer.WMS({
@@ -53,7 +54,7 @@ Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de di
         minResolution: 1635.4387622542556
       });
 ```   
-Este segundo array puede contener también el parámetro "**styles**" a aplicar en la petición al servidor, y el parámetro "**queryable**", booleano que indicará con valor 'true' (por defecto) si queremos que la capa se incluya en las peticiones del control getFeatureInfo, '_false_' en caso contrario:  
+Este segundo conjunto de opciones puede contener también el parámetro "**styles**" a aplicar en la petición al servidor, y el parámetro "**queryable**", booleano que indicará con valor 'true' (por defecto) si queremos que la capa se incluya en las peticiones del control getFeatureInfo, '_false_' en caso contrario:  
 ```javascript
   mapajs.addWMS(new M.layer.WMS({
     url: 'http://www.juntadeandalucia.es/institutodeestadisticaycartografia/geoserver-ieca/gridpob/wms?',
