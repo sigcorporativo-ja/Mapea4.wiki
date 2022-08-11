@@ -1,9 +1,9 @@
 # **Opciones de personalización**
 
 Mapea implementa por defecto una serie de propiedades que permiten personalizar el mapa a visualizar:
-* [En tiempo de construcción](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones/_edit#en-tiempo-de-construcci%C3%B3n): zoom incial, bounding box, extensión máxima, proyección, centro, etiqueta, resoluciones.
-* [Por variables de configuración](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones/_edit#variables-de-configuraci%C3%B3n): Número de niveles de zoom.
-* [Mediante métodos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones/_edit#otros-m%C3%A9todos): Color de fondo del mapa, permitir movimiento y zoom del ratón.
+* [En tiempo de construcción](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones#en-tiempo-de-construcci%C3%B3n): zoom incial, bounding box, extensión máxima, proyección, centro, etiqueta, resoluciones.
+* [Por variables de configuración](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones#variables-de-configuraci%C3%B3n): Número de niveles de zoom.
+* [Mediante métodos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Opciones#otros-m%C3%A9todos): Color de fondo del mapa, permitir movimiento y zoom del ratón.
 
 ### En tiempo de construcción
 
