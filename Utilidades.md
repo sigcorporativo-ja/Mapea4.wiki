@@ -100,7 +100,7 @@ mapajs.getMapImpl().on('click',function(e){
   M.remote.post(url, request).then(res => console.log(JSON.parse(res.text)))
 });
 ```
-Ejemplo de uso: https://jsfiddle.net/sigcJunta/uh3gp5h1/  
+[Ejemplo de uso](https://jsfiddle.net/sigcJunta/uh3gp5h1/)
 ***  
 **M.utils**  
 La clase M.utils contiene múltiples funciones de utilidad, como las siguientes:  
