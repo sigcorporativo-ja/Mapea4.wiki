@@ -123,13 +123,13 @@ let mapajs = new M.map({...});
 
 ### Otros métodos
 
-- (v6.2.0+) Por defecto, el fondo del mapa no cubierto por capas se presenta en forma de cuadrícula gris y blanca, pero puede establecerse el color del fondo del mapa especificando el nombre o el código hexadecimal del color deseado:
+- (v6.2.0+) Por defecto, el fondo del mapa no cubierto por capas se presenta en forma de cuadrícula gris y blanca, pero puede establecerse el **color del fondo del mapa** especificando el nombre o el código hexadecimal del color deseado:
 
 ```javascript
 mapajs.setBGColorContainer('black');
 mapajs.setBGColorContainer('#4287f5');
 ```
-- (v6.2.0+) También es posible activar o desactivar tanto el desplazamiento del mapa (drag) como el uso de la rueda del ratón para realizar zoom mediante los siguientes métodos:
+- (v6.2.0+) También es posible activar o desactivar tanto el **desplazamiento del mapa** (drag) como el uso de la rueda del ratón para realizar zoom mediante los siguientes métodos:
 
 ```javascript
 // Desactivar zoom mediante rueda de ratón  
