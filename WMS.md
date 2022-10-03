@@ -12,7 +12,8 @@ Definido por una url, el servicio puede ofrecer una o muchas capas, individuales
         name: 'batimetria',
         legend: 'Batimetria',
         transparent: true,
-        tiled: false
+        tiled: false,
+        version: '1.1.0'
       })
     ]
   });
@@ -24,7 +25,8 @@ Definido por una url, el servicio puede ofrecer una o muchas capas, individuales
     name: 'CDAU_toponimia',
     legend: 'Toponimia',
     transparent: true,
-    tiled: false
+    tiled: false,
+    version: '1.1.0'
   }));
 ```    
 O combinación de ambos métodos, como [en este ejemplo funcional](https://jsfiddle.net/sigcJunta/8pxdf1ea/).  
@@ -47,7 +49,8 @@ Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de di
         name: 'CDAU_toponimia',
         legend: 'Toponimia',
         transparent: true,
-        tiled: false
+        tiled: false,
+        version: '1.1.0'
       },
       {
         maxResolution: 3270.877524508511,
@@ -61,7 +64,8 @@ Este segundo conjunto de opciones puede contener también el parámetro "**style
     name: 'gridpob_250',
     legend: 'gridpob_250',
     transparent: true,
-    tiled: true
+    tiled: true,
+    version: '1.1.0'
   }, {
     styles: 'gridpob:stl_poblacion_total',
     queryable: false
