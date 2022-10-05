@@ -38,7 +38,7 @@ Donde:
 * **legend**: Nombre a mostrar en el árbol de contenidos, si usamos uno.  
 * **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
 * **tiled**: '_true_' si queremos dividir la capa en tiles, '_false_' en caso contrario.
-* **styles**: (v6.2.0+) _opcional_ nombre del estilo. En versiones anteriores, se puede especificar en el segundo conjunto de opciones. 
+* **styles**: (v6.2.0+) _opcional_ Array con nombre del estilo. En versiones anteriores, se puede especificar en el segundo conjunto de opciones. 
  
 
 Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de dibujado de las capas, con lo que se establecerían los niveles de zoom en los que sería visible. Esto se hace en un segundo conjunto de opciones, mediante los parámetros '**maxResolution**' y '**minResolution**':  
