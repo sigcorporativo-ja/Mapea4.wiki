@@ -137,3 +137,13 @@ mapajs.enableMouseWheel(false);
 // Desactivar arrastrar el mapa con el ratón
 mapajs.enableDrag(false); 
 ```
+- (v6.3.0+) Método para **establecer el nivel de zoom al más cercano a una escala determinada** (ya que cada nivel de zoom tiene una escala asociada definida en la construcción del mapa):
+
+```javascript
+const mapajs = new M.map({
+  container: "map",
+  controls: ['layerswitcher','scale']
+});
+// Solo cuando el mapa este definido por completo internamente 
+mapajs.on(M.evt.COMPLETED, () => mapajs.setToClosestScale(200000));
+```
