@@ -22,9 +22,10 @@ var controlTOC = mapajs.getControls({name:'layerswitcher'})[0];
 Estos son los controles básicos que incluye Mapea:
 
 - **Panzoombar**: Añade una barra de desplazamiento para acercarse/alejarse del mapa.
-- **LayerSwitcher**: Incluye un árbol de contenidos (TOC) replegable al mapa. En ese árbol se mostrarán las capas según el nombre público que se les haya dado en su construcción. Para las capas WMS, mostrará además la leyenda que la operación _GetLegendGraphic_. 
+- **LayerSwitcher**: Incluye un árbol de contenidos (TOC) replegable al mapa. En ese árbol se mostrarán las capas según el nombre público que se les haya dado en su construcción. Para las capas WMS, mostrará además la leyenda que la operación _GetLegendGraphic_.  
+_v6.3.0+_: El parámetro de mapa _layerswitcher: 'emptylayer'_ permite añadir el control al mapa inicializado con una capa base vacía, además de las que se añadan al mapa.
  
-> :bulb: <a> En los [WMC](https://github.com/sigcorporativo-ja/Mapea4/wiki/WMC), la presencia o no de una capa en el TOC viene establecida por el tag _**displayInLayerSwitcher**_, así como su leyenda por _**LegendURL**_.</a>
+> :bulb: <a> En los [WMC](https://github.com/sigcorporativo-ja/Mapea4/wiki/WMC), la presencia o no de una capa en el TOC viene establecida por el tag _**displayInLayerSwitcher**_, así como su leyenda por _**LegendURL**_.</a>  
 
 - **OverviewMap**: añade un mapa de ubicación, donde se representa la capa base a una escala menor.  
 - **Scale**, **ScaleLine**: añade escalas numérica y gráfica respectivamente.    
