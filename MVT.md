@@ -18,6 +18,7 @@ Donde:
 * **url**: url del servicio que devuelve los tiles vectoriales.
 * **name**: nombre de la capa, debe ser único en el mapa.
 * **projection**: SRS usado por la capa.  
+* v6.3.0+ **transparent**: (_opcional_) booleano, _true_ si capa base, _false_ si no.
 
 
 El estilo de las capas MVT puede modificarse como el de cualquier capa vectorial para aplicar **simbología básica**:
