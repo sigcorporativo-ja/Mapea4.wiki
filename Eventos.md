@@ -58,6 +58,12 @@ newControl.on(M.evt.ACTIVATED,function(){console.log('Control Activado');});
 ```
 [Ver ejemplo en JSFiddle](https://jsfiddle.net/sigcJunta/hxj87wdd/)
 
+**Asociados a los paneles**  
+
+Evento | Descripción
+--- | --- |
+M.evt.ADDED_TO_MAP  | El plugin se ha añadido al mapa  
+
 **Asociados a la interacción con features**  
 Estos eventos devuelven siempre un Array con los features objeto del mismo, ya que es posible, según
  la ubicación de los features y el nivel de zoom, que la selección o el desplazamiento se realice en múltiples
