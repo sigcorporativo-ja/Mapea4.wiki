@@ -36,7 +36,10 @@ mapajs.addPlugin(p);
 var arrayPlugins = mapajs.getPlugins();
 
 // Eliminar plugin del mapa
-mapajs.removePlugins(p);
+mapajs.removePlugins(p); // Acepta array de plugins
+
+// v6.3.0+ Añadir varios plugins
+mapajs.addPlugins([p1,p2]);
 ```
 A partir de la v5.1.0 de Mapea, los plugins del core incluyen el método **_.getMetadata()_**, para consultar información sobre el mismo, siendo los metadatos que ofrece aquellos que se incluyen por defecto en el arquetipo:  
 ```javascript
