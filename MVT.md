@@ -24,9 +24,11 @@ Donde:
 El estilo de las capas MVT puede modificarse como el de cualquier capa vectorial para aplicar **simbología básica**:
 ``` javascript
 // Polígono verde
-let estilo = new M.style.Polygon({
-   fill: {
-     color: 'green'
+let estilo = new M.style.Generic({
+   polygon: {
+      fill: {
+        color: 'green'
+      }
    }
 });
 
@@ -43,18 +45,20 @@ relleno.Sevilla = '#ff3333';
 ...
 
 // La capa mvt contiene las provincias, con sus nombres en el atributo "provincia"
-mvt.setStyle(new M.style.Polygon({
-  fill: {
-    color: function(feature,map) {
-      // Definimos una simbologia en funcion del valor de un atributo
-      return relleno[feature.getAttribute('provincia')];
-    },
-    opacity: 0.7
-  },
-  stroke: {
-    color: '#000',
-    width: 0.5
-  }
+mvt.setStyle(new M.style.Generic({
+   polygon: {
+     fill: {
+       color: function(feature,map) {
+         // Definimos una simbologia en funcion del valor de un atributo
+         return relleno[feature.getAttribute('provincia')];
+       },
+       opacity: 0.7
+     },
+     stroke: {
+       color: '#000',
+       width: 0.5
+     }
+   }
 }));
 ``` 
 
