@@ -32,11 +32,11 @@ let clusterOptions = {
     ranges: [{
             min: 2,
             max: 3,
-            style: new M.style.Point({}),
+            style: new M.style.Generic({point:{...}}),
         }, {
             min: 4,
             max: 8,
-            style: new M.style.Point({}),
+            style: new M.style.Generic({point:{...}}),
 
         }
         ...
