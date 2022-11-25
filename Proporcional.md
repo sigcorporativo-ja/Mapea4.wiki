@@ -6,7 +6,7 @@ Por tanto, para construir un mapa con simbología proporcional, necesitaremos lo
  * Tamaño mayor
  * Estilo del símbolo
 
-Mapea ofrece una manera simple de establecer la simbología proporcional, haciendo uso de [[M.style.Point]]:
+Mapea ofrece una manera simple de establecer la simbología proporcional, haciendo uso del estilo Generic de tipo Point [[M.style.Generic]]:
 
 ```javascript
 let styleProp = new M.style.Proportional(valueField, 
@@ -21,7 +21,7 @@ Parámetro | Descripción
 **valueField** | {string} - atributo que contiene el dato 
 **sizeMin** | {number} - tamaño mínimo del símbolo
 **sizeMax** | {number} - tamaño máximo del símbolo
-**stylePoint** | {M.style.Point} - objeto _M.style.Point_ que define el estilo
+**styleGeneric** | {M.style.Generic} - objeto _M.style.Generic_ que tenga definido el simbolo point
 
 > :bulb: Puesto que se hace uso de _[[M.style.Point]]_ se podrá definir cualquier opción que acepte dicho estilo, como por ejemplo un icono o un símbolo vectorial. Para más información consultar la documentación asociada
 
