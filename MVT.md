@@ -21,7 +21,7 @@ Donde:
 * v6.3.0+ **transparent**: (_opcional_) booleano, _true_ si capa base, _false_ si no.
 
 
-El estilo de las capas MVT puede modificarse como el de cualquier capa vectorial para aplicar **simbología básica**:
+El estilo de las capas MVT puede modificarse como el de cualquier capa vectorial para aplicar **simbología genérica**:
 ``` javascript
 // Polígono verde
 let estilo = new M.style.Generic({
