@@ -44,13 +44,15 @@ mapajs.addLayers(layer);
 
 //definimos un estilo proporcional 
 let styleProp = new M.style.Proportional('tot_ibi', 5, 20, 
-   new M.style.Point({ //estilo del punto
-     fill: {
-       color: '#000000'
-     },
-     stroke: {
-       color: '#FFFFFF',
-       width: 2
+   new M.style.Generic({ //estilo del punto
+     point: {
+       fill: {
+         color: '#000000'
+       },
+       stroke: {
+         color: '#FFFFFF',
+         width: 2
+       }
      }
    })
 );
@@ -84,13 +86,15 @@ function miFuncionProporcional(value, minValue, maxValue, minRadius, maxRadius){
 let sizeMin = 5;
 let sizeMax = 15;
 
-let estiloPunto = new M.style.Point({
-  fill: {
-    color: 'black'
-  },
-  stroke: {
-    color: 'white',
-    width: 2
+let estiloPunto = new M.style.Generic({
+  point: {
+    fill: {
+      color: 'black'
+    },
+    stroke: {
+      color: 'white',
+      width: 2
+    }
   }
 });
 
