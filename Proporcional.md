@@ -21,9 +21,9 @@ Parámetro | Descripción
 **valueField** | {string} - atributo que contiene el dato 
 **sizeMin** | {number} - tamaño mínimo del símbolo
 **sizeMax** | {number} - tamaño máximo del símbolo
-**styleGeneric** | {M.style.Generic} - objeto _M.style.Generic_ que tenga definido el simbolo point
+**styleGeneric** | {M.style.Generic} - objeto _M.style.Generic_ que tenga definida la simbología Point
 
-> :bulb: Puesto que se hace uso de _[[M.style.Point]]_ se podrá definir cualquier opción que acepte dicho estilo, como por ejemplo un icono o un símbolo vectorial. Para más información consultar la documentación asociada
+> :bulb: Puesto que se hace uso de _[[M.style.Generic]]_ se podrá definir cualquier opción que acepte dicho estilo, como por ejemplo un icono o un símbolo vectorial. Para más información consultar la documentación asociada
 
 
 ```javascript
