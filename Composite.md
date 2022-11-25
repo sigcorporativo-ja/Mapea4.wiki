@@ -36,14 +36,16 @@ geometry: 'MPOINT'
 map.addLayers(campamentos);
 
 // Estilo basico: puntos amarillos con borde rojo
-let estilo_base = new M.style.Point({
-  radius: 5,
-  fill: {
-    color: 'yellow',
-    opacity: 0.5
-  },
-  stroke: {
-    color: '#FF0000'
+let estilo_base = new M.style.Generic({
+  point: {
+    radius: 5,
+    fill: {
+      color: 'yellow',
+      opacity: 0.5
+    },
+    stroke: {
+      color: '#FF0000'
+    }
   }
 });
 
