@@ -17,7 +17,7 @@ Dichos estilos pueden ser:
 * [Simbología estadística](https://github.com/sigcorporativo-ja/Mapea4/wiki/Estad%C3%ADsticos).
 * [Clusters](https://github.com/sigcorporativo-ja/Mapea4/wiki/Cluster).
 
-La simbología temática es actualmente aplicable únicamente a capas vectoriales no tileadas. Para aplicar simbología temática a capas vectoriales tileadas, se debe definir un estilo de layer que internamente utilice funciones que generen la simbología a aplicar según las condiciones deseadas.  
+La simbología temática es actualmente aplicable únicamente a capas vectoriales no tileadas. Para aplicar simbología temática a capas vectoriales tileadas, se debe definir un estilo de layer que internamente utilice funciones que generen la simbología a aplicar según las condiciones deseadas: [Ejemplo](https://jsfiddle.net/sigcJunta/90y58jzt/)  
 
 Puede obtenerse más información de cada uno de estos tipos en sus secciones correspondientes de esta wiki.  
 
