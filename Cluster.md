@@ -108,4 +108,12 @@ campamentos.on(M.evt.SELECT_FEATURES, function(features, evt) {
         console.log('Es un cluster');
       }
 });
+```  
+
+(v6.2.0+) Es posible también activar y desactivar mediante código la interacción con los clusters:  
+```javascript
+// desactiva la interacción
+layer.getStyle().removeSelectInteraction(); 
+// Activa la interacción
+layer.getStyle().addSelectInteraction();
 ```
