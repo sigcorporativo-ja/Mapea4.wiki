@@ -67,3 +67,43 @@ let choropleth = new M.style.Choropleth("u_cod_prov", ["red", "blue"], () => ran
 layer.setStyle(choropleth);
 ```
 [Ver el ejemplo en funcionamiento](https://jsfiddle.net/sigcJunta/z6f68mLv)  
+
+**Simbología base**
+
+La coropleta utiliza una función DEFAULT_STYLE que genera una simbología Generic de base, en la que el color de los elemento es el único parámetro que no es fijo, ya que dependerá de la propia coropleta. Pero el resto de parámetros, como la transparencia, el stroke, etc. pueden redefinirse para cualquier de los tipos geométricos, de modo que apliquen a las coropletas que se generen posteriormente. Por ejemplo, si queremos establecer una transparencia de 0.5 únicamente a los polígonos:  
+
+```javascript
+M.style.Choropleth.DEFAULT_STYLE = function(c) {
+    return new M.style.Generic({
+      point: {
+        fill: {
+          color: c,
+          opacity: 1,
+        },
+        stroke: {
+          color: 'black',
+          width: 1,
+        },
+        radius: 5,
+      },
+      line: {
+        stroke: {
+          color: c,
+          width: 1,
+        },
+      },
+      polygon: {
+        fill: {
+          color: c,
+          opacity: 0.5, // Semitransparente
+        },
+        stroke: {
+          color: 'black',
+          width: 1,
+        },
+      },
+    });
+  };
+```  
+Hay que tener en cuenta que esto debe establecerse **antes** de generar la coropleta, y que **aplicará a cualquier otra coropleta** que generemos posteriormente.
+
