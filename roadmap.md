@@ -7,6 +7,3 @@ En la sección de [issues](https://github.com/sigcorporativo-ja/Mapea4/issues), 
 Las siguientes son funcionalidades de alto nivel que están planificadas para abordar a corto plazo:  
 
 * Actualización a versión más reciente de OpenLayers.
-* Flexibilizar la gestión de los niveles de zoom.
-* Estilos para capas multigeometrías.
-* Soporte para múltiples etiquetas.
