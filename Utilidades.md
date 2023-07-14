@@ -50,8 +50,6 @@ Necesitamos una pestaña con el contenido, y unas coordenadas para añadirlo al 
      [315628.6120, 4099639.2733]
    ], false);
  };
-
-});
 ```
 Un popup puede tener tantas pestañas como se desee.  
 
