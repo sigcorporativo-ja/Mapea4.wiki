@@ -133,7 +133,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
 - <u>html</u>: respuesta en HTML<br>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html'>https://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/mapea/?controls=navtoolbar&wmcfile=satelite&layers=WMS*Geoparques*https://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html'>https://mapea4-sigc.juntadeandalucia.es/mapea/?controls=navtoolbar&wmcfile=satelite&layers=WMS*Geoparques*https://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>projection</b></td>
