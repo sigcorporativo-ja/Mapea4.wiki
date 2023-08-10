@@ -12,11 +12,10 @@ _M.evt.CHANGE_ | Ha cambiado la proyección del mapa | _M.evt.CHANGE_WMC_ | Ha c
 _M.evt.CLICK_ | Se ha hecho click en el mapa (captura coordenadas) |_M.evt.CHANGE_STYLE_ |  * evento de capa vectorial: Ha cambiado el estilo de la capa. <br> * evento de feature: Ha cambiado el estilo del feature.  
 _M.evt.REMOVED_LAYER_ | (v5.1.0+) evento de mapa: se ha eliminado una capa del mapa.| _M.evt.REMOVED_FROM_MAP_ | (v5.2.0+) evento de capa: se ha eliminado una capa del mapa  
 _M.evt.CHANGE_ZOOM_ | (v6.1.0+) evento de mapa: Se ha producido un cambio en el nivel de zoom | _M.evt.POPUP_ADDED_ | (6.2.0+) evento de mapa: Se ha añadido un Popup al mapa  
-_M.evt.POPUP_REMOVED_ | (v6.2.0+) evento de mapa: Se ha eliminado un Popup de mapa   
+_M.evt.POPUP_REMOVED_ | (v6.2.0+) evento de mapa: Se ha eliminado un Popup de mapa | _M.evt.LAYER_VISIBILITY_CHANGE_ | (6.4.0+) evento de capa: Ha cambiado la visibilidad de la capa. El evento contiene booleano indicando nueva visibilidad   
 
 > :bulb: <a> Para asociar un evento, se usa el método _**.on(evento,accion)**_, y para desasociarlo, se usa _**.un(evento,accion)**_</a>
 
-Ejemplo  
 ``` javascript
 // Declaramos directamente las acciones que realizar en el evento
 mapajs.on(M.evt.ADDED_LAYER, function() {
