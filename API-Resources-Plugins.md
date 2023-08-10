@@ -7,11 +7,11 @@ Acepta los siguientes parámetros:
 * **version**: Versión de Mapea para la que se desea el plugin.
 * **type**: extensión deseada, puede ser _css_ o _js_.
 
-Así por ejemplo, para obtener los ficheros .js y .css del plugin de _geosearch_ compatible con Mapea versión _5.1.0_, podríamos hacer las siguientes llamadas:
+Así por ejemplo, para obtener los ficheros .js y .css del plugin de _geosearch_ compatible con Mapea versión _6.4.0_, podríamos hacer las siguientes llamadas:
 
-[https://mapea4-sigc.juntadeandalucia.es/mapea/api/actions/resourcesPlugins?name=geosearch&version=5.1.0&type=css](https://mapea4-sigc.juntadeandalucia.es/mapea/api/actions/resourcesPlugins?name=geosearch&version=5.1.0&type=css)
+[https://mapea4-sigc.juntadeandalucia.es/mapea/api/actions/resourcesPlugins?name=geosearch&version=6.4.0&type=css](https://mapea4-sigc.juntadeandalucia.es/mapea/api/actions/resourcesPlugins?name=geosearch&version=6.4.0&type=css)
 
-[https://mapea4-sigc.juntadeandalucia.es/mapea/api/actions/resourcesPlugins?name=geosearch&version=5.1.0&type=js](https://mapea4-sigc.juntadeandalucia.es/mapea/api/actions/resourcesPlugins?name=geosearch&version=5.1.0&type=js)
+[https://mapea4-sigc.juntadeandalucia.es/mapea/api/actions/resourcesPlugins?name=geosearch&version=6.4.0&type=js](https://mapea4-sigc.juntadeandalucia.es/mapea/api/actions/resourcesPlugins?name=geosearch&version=6.4.0&type=js)
 
 En una página html, puede llamarse a resourcesPlugin directamente como origen de los tags de importación correspondientes:
 
