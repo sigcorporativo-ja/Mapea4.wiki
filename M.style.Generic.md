@@ -321,7 +321,8 @@ let stylePol = new M.style.Generic({
      rotate: false,                 // Rotación con dispositivo
      rotation: 0.3,                 // Rotación de la etiqueta
      align: M.style.align.RIGHT,    // Alineación horizontal. CENTER|LEFT|RIGHT
-     baseline: M.style.baseline.TOP // Alineación vertical. TOP|BOTTOM|MIDDLE        
+     baseline: M.style.baseline.TOP, // Alineación vertical. TOP|BOTTOM|MIDDLE  
+     overflow: true                 // Mapea v6.4.0+, permite etiquetado exceda el polígono        
    }
  }
 });
