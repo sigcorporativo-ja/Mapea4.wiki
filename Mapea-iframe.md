@@ -1,12 +1,12 @@
 Mapea puede ser integrado en paǵinas web mediante el uso de iframes.
 A través del API REST se puede incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni en el ámbito de los SIG. Para ello únicamente es necesario que el usuario configure el mapa a visualizar a través de una URL:
 
-https://mapea4-sigc.juntadeandalucia.es/?wmcfile=mapa,satelite&controls=mouse,layerswitcher,overviewmap,scaleline,location&layers=WMS*Redes*http://www.ideandalucia.es/wms/mta400v_2008?*Redes_energeticas*true&getfeatureinfo=html
+https://mapea4-sigc.juntadeandalucia.es/?wmcfile=mapa,satelite&controls=mouse,layerswitcher,overviewmap,scaleline,location&layers=WMS*Redes*https://www.ideandalucia.es/wms/mta400v_2008?*Redes_energeticas*true&getfeatureinfo=html
 
 Esto puede integrarse directamente en un iframe, como se hacía anteriormente:
 
 ```html
-<iframe height="350px" width="500px" src="https://mapea4-sigc.juntadeandalucia.es/?wmcfile=callejero,cdau_satelite&controls=mouse,layerswitcher,overviewmap,scaleline,location&layers=WMS*Redes*http://www.ideandalucia.es/wms/mta400v_2008?*Redes_energeticas*true&getfeatureinfo=html"></iframe>
+<iframe height="350px" width="500px" src="https://mapea4-sigc.juntadeandalucia.es/?wmcfile=callejero,cdau_satelite&controls=mouse,layerswitcher,overviewmap,scaleline,location&layers=WMS*Redes*https://www.ideandalucia.es/wms/mta400v_2008?*Redes_energeticas*true&getfeatureinfo=html"></iframe>
 ```
 > :bulb: <a> En la mayoría de los mapas, puede utilizarse cualquier tamaño de iframe, pero para la correcta visualización y funcionamiento del mismo cuando hay bastantes controles, el tamaño mínimo de este iframe debe de ser width="600" height="400" </a>
 
@@ -28,7 +28,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
  <u>nombrePredefinido</u>: nombre de uno de los contextos predefinidos disponibles</td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?wmcfile=http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*mapa,cdau_satelite'>http://mapea4-sigc.juntadeandalucia.es/?wmcfile=http://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*mapa,cdau_satelite</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?wmcfile=https://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*mapa,cdau_satelite'>https://mapea4-sigc.juntadeandalucia.es/?wmcfile=https://www.callejerodeandalucia.es/wmc/context_cdau_callejero.xml*mapa,cdau_satelite</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>layers</b></td>
@@ -43,7 +43,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
  <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario </td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true'>http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*https://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true'>https://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*https://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>zoom</b></td>
@@ -54,7 +54,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
             <td>- <u>nivelZoom</u>: número entero que indica el nivel de zoom a aplicar
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?zoom=6</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?zoom=6'>https://mapea4-sigc.juntadeandalucia.es/?zoom=6</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>center</b></td>
@@ -145,7 +145,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
 - <u>unidades</u>: 'm' para metros y 'd' para grados
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Capa%20wms*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false&projection=EPSG:4326*d'>https://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Capa%20wms*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false&projection=EPSG:4326*d</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Capa%20wms*https://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false&projection=EPSG:4326*d'>https://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Capa%20wms*https://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false&projection=EPSG:4326*d</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>geosearch</b></td>
@@ -159,7 +159,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
   :bulb: Si no se indica un servicio/core distinto, se usará el de por defecto del SIGC
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?geosearch=http://geobusquedas-sigc.juntadeandalucia.es/*sigc*/search'>https://mapea4-sigc.juntadeandalucia.es/?geosearch=http://geobusquedas-sigc.juntadeandalucia.es/*sigc*/search</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea4-sigc.juntadeandalucia.es/?geosearch=https://geobusquedas-sigc.juntadeandalucia.es/*sigc*/search'>https://mapea4-sigc.juntadeandalucia.es/?geosearch=https://geobusquedas-sigc.juntadeandalucia.es/*sigc*/search</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>geosearchbylocation</b></td>
