@@ -103,9 +103,8 @@ M.style.Point({
     rotation: 0,                  // Giro del icono en radianes
     rotate: false,                // Activar rotacion con dispositivo
     offset: [0, 0],               // Desplazamiento en pixeles en los ejes x,y
-    color: 'blue',
     fill: '#8A0829',              // Color de relleno
-    gradientcolor: '#088A85',     // Color del borde
+    color: '#088A85',             // Color del borde
     gradient: true,               // Degradado entre color de borde e interior
     opacity: 0.5                  // Transparencia. 0(transparente)|1(opaco)
    }
