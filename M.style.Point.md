@@ -1,3 +1,5 @@
+> :warning: : A partir de la v6.1.0 de Mapea se desaconseja el uso de esta simbología Básica, y se recomienda el uso de la [Simbología Genérica](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic), que pasa a ser la oficial y cubre más escenarios respecto a la geometría de las capas. La migración de simbología Básica a Genérica es muy sencilla.
+
 ![point](https://raw.githubusercontent.com/wiki/sigcorporativo-ja/Mapea4/images/mind_map_point.png)
 
 La simbología que deseemos crear es la que establece qué parámetros son necesarios, sin que existan parámetros intrínsecamente obligatorios. Así por ejemplo, serían válidos todos los siguientes estilos:  
