@@ -1,6 +1,6 @@
 **WMTS** (**W**eb **M**ap **T**ile **S**ervice) es un [estándar OGC](http://www.opengeospatial.org/standards/wmts) para servir información geográfica en forma de tiles pregenerados a unas resoluciones específicas. Mapea permite visualizar este tipo de capas. 
 
-1.- Añadiéndolas como una cadena simialr al api rest:  
+1.- Añadiéndolas como una cadena similar al api rest:  
 ``` javascript
   mapajs = M.map({
     container: "map",
