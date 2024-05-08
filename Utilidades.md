@@ -58,6 +58,35 @@ v5.1.0+ Se puede además configurar Mapea para que los popups muestren un enlace
 M.Popup.options.takeMeThere = true;
 ```  
 
+v6.6.0+ Se puede definir el html que debe mostrarse en el contenido del popup mediante su atributo 'template', 
+así como en tiempo de construcción:  
+```javascript  
+const template = `
+<div><b>My custom popup</b></div>
+<div class="m-geojson-content">
+    {{#each features}}
+    <div id="{{id}}" class="result">
+        {{#each attributes}}
+        <ul>
+            <li class="key">{{key}}</li>
+            <ul>
+                <li class="value">{{{value}}}</li>
+            </ul>
+        </ul>
+        {{/each}}
+    </div>
+    <div class="m-separator"></div>
+    {{/each}}
+ </div>
+`
+let provincias = new M.layer.GeoJSON({
+  name: 'Provincias',
+  url: 'http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Provincias&maxFeatures=50&outputFormat=application/json',
+  extract: true,
+  template: template,
+});
+``` 
+
 doc API: [M.Popup](https://mapea4-sigc.juntadeandalucia.es/mapea/doc/module-M_Popup-Popup.html)  
 ***
 **Remote**
