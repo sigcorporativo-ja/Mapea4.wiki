@@ -32,7 +32,7 @@ Definido por una url, el servicio puede ofrecer una o muchas capas, individuales
 O combinación de ambos métodos, como [en este ejemplo funcional](https://jsfiddle.net/sigcJunta/8pxdf1ea/).  
 
 Donde:  
-* **url**: Url del servicio.
+* **url**: Url del servicio (v6.6.0+ Cambiarlo lanza una nueva petición de la capa)
 * **name**: Nombre de la capa en el servicio. Hasta la v6.2.0, **debe ser único en el mapa**, pero desde la v6.3.0 dos capas de un mismo servicio pueden tener el mismo name (es decir, se puede cargar dos veces la misma capa), ya que pasa a gestionarse internamente mediante un id.
 * **version**: _opcional_ versión del estándar a solicitar. Es recomendable especificarlo, **si no se especifica, se fija su valor a 1.1.0 en Mapea v6.2.0 y anteriores, y a la 1.3.0 en v6.3.0+**
 * **legend**: Nombre a mostrar en el árbol de contenidos, si usamos uno.  
