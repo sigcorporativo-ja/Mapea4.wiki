@@ -135,7 +135,7 @@ capa.setStyle(estiloSerializado);
 // O ser deserializado
 let estiloDeserializado = M.Style.deserialize(estiloSerializado);
 ```  
-El API REST de Mapea acepta un [estilo serializado como parámetro de las capas vectoriales](http://mapea4-sigc.juntadeandalucia.es/?wmcfile=mapa&layers=GeoJSON*Provincias*http%3A%2F%2Fgeostematicos-sigc.juntadeandalucia.es%2Fgeoserver%2Ftematicos%2Fows%3Fservice%3DWFS%26version%3D1.0.0%26request%3DGetFeature%26typeName%3Dtematicos%3AProvincias%26maxFeatures%3D50%26outputFormat%3Dapplication%252Fjson*true*eyJwYXJhbWV0ZXJzIjpbeyJmaWxsIjp7ImNvbG9yIjoicGluayIsIm9wYWNpdHkiOjAuNX0sInN0cm9rZSI6eyJjb2xvciI6IiNGRjAwMDAiLCJ3aWR0aCI6Mn19XSwiZGVzZXJpYWxpemVkTWV0aG9kIjoiKChzZXJpYWxpemVkUGFyYW1ldGVycykgPT4gTS5zdHlsZS5TaW1wbGUuZGVzZXJpYWxpemUoc2VyaWFsaXplZFBhcmFtZXRlcnMsICdNLnN0eWxlLlBvbHlnb24nKSkifQ==) . 
+El API REST de Mapea acepta un [estilo serializado como parámetro de las capas vectoriales](https://mapea4-sigc.juntadeandalucia.es/?wmcfile=mapa&layers=GeoJSON*Provincias*http%3A%2F%2Fgeostematicos-sigc.juntadeandalucia.es%2Fgeoserver%2Ftematicos%2Fows%3Fservice%3DWFS%26version%3D1.0.0%26request%3DGetFeature%26typeName%3Dtematicos%3AProvincias%26maxFeatures%3D50%26outputFormat%3Dapplication%252Fjson*true*eyJwYXJhbWV0ZXJzIjpbeyJmaWxsIjp7ImNvbG9yIjoicGluayIsIm9wYWNpdHkiOjAuNX0sInN0cm9rZSI6eyJjb2xvciI6IiNGRjAwMDAiLCJ3aWR0aCI6Mn19XSwiZGVzZXJpYWxpemVkTWV0aG9kIjoiKChzZXJpYWxpemVkUGFyYW1ldGVycykgPT4gTS5zdHlsZS5TaW1wbGUuZGVzZXJpYWxpemUoc2VyaWFsaXplZFBhcmFtZXRlcnMsICdNLnN0eWxlLlBvbHlnb24nKSkifQ==) . 
 
 
 
