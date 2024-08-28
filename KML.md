@@ -1,8 +1,6 @@
 **KML** (**K**eyhole **M**arkup **L**anguage)
 
-Las capas KML pueden ser estáticas o dinámicas
-* **estática**: fichero servido a través de un servidor de aplicaciones (p.ej. https://mapea4-sigc.juntadeandalucia.es/files/kml/museos_utf.kml)
-* **dinámica**: servicio que genera el KML al vuelo (p.ej. http://mapea-sigc.juntadeandalucia.es/sepim_server/api/datos/kml/1193/item/341) 
+Las capas KML pueden ser provistas desde urls, ya sean ficheros pregenerados alojados en la web, o servicios web que generan los datos al vuelo.
 
 Hay varias formas de añadir capas KML en Mapea:
 
@@ -10,15 +8,15 @@ Hay varias formas de añadir capas KML en Mapea:
 ``` javascript 
 mapajs = M.map({
 	      container:"map",
-          layers: ["KML*capaKML*https://mapea-sigc.juntadeandalucia.es/sepim_server/api/datos/kml/1273/item/329*true"]
+          layers: ["KML*Arboleda*https://mapea4-sigc.juntadeandalucia.es/files/kml/arbda_sing_se.kml*true"]
 	     });
 ```
 2.- Mediante los métodos addKML/addLayers:
 ``` javascript
 //modo objeto 
 mapajs.addKML(new M.layer.KML({
-                url: "https://mapea-sigc.juntadeandalucia.es/sepim_server/api/datos/kml/1273/item/329",
-                name: "capaKML",
+                url: "https://mapea4-sigc.juntadeandalucia.es/files/kml/arbda_sing_se.kml",
+                name: "Arboleda",
                 extract: true
               }));
 //modo cadena
