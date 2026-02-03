@@ -46,6 +46,7 @@ Mapea | Open Layers
 6.4.0 | 7.2.2  
 6.5.0, 6.6.0 | 8.1.0
 6.7.0 | 9.1.0  
+6.7.1 | 9.1.0  
 
 ## **API versiones Mapea disponibles**  
 Se puede obtener un json con todas las versiones existentes de Mapea y las rutas relativas de los recursos de cada una a través de la siguiente llamada:  
